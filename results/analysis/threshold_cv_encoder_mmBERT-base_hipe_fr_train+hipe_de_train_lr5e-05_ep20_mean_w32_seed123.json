@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed123",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.9970545,
+    0.5,
+    0.5,
+    0.5,
+    0.2823685
+  ],
+  "threshold_on_all_dev": 0.5,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9302325581395349,
+        "precision_literal": 0.9666666666666667,
+        "recall_literal": 0.9522388059701492,
+        "f1_literal": 0.9593984962406014,
+        "precision_metonymic": 0.7192982456140351,
+        "recall_metonymic": 0.7884615384615384,
+        "f1_metonymic": 0.7522935779816514,
+        "macro_f1": 0.8558460371111264
+      },
+      "cross_validated": {
+        "accuracy": 0.917312661498708,
+        "precision_literal": 0.954954954954955,
+        "recall_literal": 0.9492537313432836,
+        "f1_literal": 0.9520958083832336,
+        "precision_metonymic": 0.6851851851851852,
+        "recall_metonymic": 0.7115384615384616,
+        "f1_metonymic": 0.6981132075471698,
+        "macro_f1": 0.8251045079652017
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.8826530612244898,
+        "precision_literal": 0.9444444444444444,
+        "recall_literal": 0.9161676646706587,
+        "f1_literal": 0.9300911854103343,
+        "precision_metonymic": 0.5882352941176471,
+        "recall_metonymic": 0.6896551724137931,
+        "f1_metonymic": 0.6349206349206349,
+        "macro_f1": 0.7825059101654845
+      },
+      "cross_validated": {
+        "accuracy": 0.8826530612244898,
+        "precision_literal": 0.937246963562753,
+        "recall_literal": 0.9241516966067864,
+        "f1_literal": 0.9306532663316585,
+        "precision_metonymic": 0.5957446808510638,
+        "recall_metonymic": 0.6436781609195402,
+        "f1_metonymic": 0.6187845303867403,
+        "macro_f1": 0.7747188983591994
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8191759736383055,
+    "cross_validated": 0.7999117031622005
+  }
+}

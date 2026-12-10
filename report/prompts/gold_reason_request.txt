@@ -1,0 +1,8 @@
+Below is a passage from a historical newspaper. The annotators of HIPE-2020 labelled the place name between [TARGET] and [/TARGET] as literal.
+Which reason best explains that label? Answer with the number only.
+1. the place itself: where someone or something is, lives or happens; a territory, town, street or building as a location
+2. origin or destination: where someone or something comes from or goes to, including a nationality label (a rider's country in sports results) and a country as a market for goods
+3. the country or town as a whole: its situation, landscape, borders, history or population
+4. part of a name, title, heading or dateline, or a place after a title or office ('the king of X', 'the minister of X')
+
+Context: <training passage, name marked>

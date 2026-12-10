@@ -1,0 +1,41 @@
+[
+ {
+  "label": "LoRA 8B reason, then label vs LoRA 8B main (dev)",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456"
+  ]
+ },
+ {
+  "label": "LoRA 8B reason lists, label answer (control) vs LoRA 8B main (dev)",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed456"
+  ]
+ },
+ {
+  "label": "LoRA 8B reason, then label vs control with the same instructions (dev)",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_rlist_w64_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456"
+  ]
+ }
+]

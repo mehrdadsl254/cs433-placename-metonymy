@@ -1,0 +1,69 @@
+{
+  "model": "Qwen/Qwen3-14B",
+  "revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "train": [],
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "eval": [],
+  "final_test": [
+    "hipe_fr_test",
+    "hipe_de_test"
+  ],
+  "rank": 16,
+  "alpha": 32.0,
+  "lora_dropout": 0.05,
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "collection_line": true,
+  "lr": 0.0001,
+  "epochs": 2,
+  "patience": 1,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "eval_batch_size": 8,
+  "warmup": 0.05,
+  "class_weights": "none",
+  "max_words": 64,
+  "max_train": null,
+  "seed": 456,
+  "dtype": "auto",
+  "gradient_checkpointing": false,
+  "device": "auto",
+  "data_dir": null,
+  "run_name": "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456",
+  "output_dir": null,
+  "overwrite": false,
+  "save_adapter": false,
+  "load_adapter": "results/runs/llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_seed456",
+  "dry_run": false,
+  "instructions": "Instruction: Classify the marked place name as literal or metonymic.\nDefinitions:\nliteral = the place itself (territory, town, street, building, facility);\nmetonymic = the name stands for something associated with it, including political occurrences (a country or city acting as a government or administration), teams, or another location such as its station.",
+  "collections": {
+    "hipe_fr": "HIPE-2020, French historical newspapers",
+    "hipe_de": "HIPE-2020, German historical newspapers",
+    "hipe_en": "HIPE-2020, English historical newspapers",
+    "relocar": "ReLocaR, English Wikipedia",
+    "conll": "CoNLL-2003, English news"
+  },
+  "run_info": {
+    "time": "2026-12-02 05:10:01",
+    "python": "3.11.7",
+    "platform": "Linux-5.14.0-427.42.1.el9_4.x86_64-x86_64-with-glibc2.34",
+    "machine": "kl018",
+    "numpy": "2.2.6",
+    "torch": "2.9.1+cu126",
+    "transformers": "5.12.1",
+    "git_commit": "not a git repository"
+  },
+  "data_md5": {
+    "hipe_fr_dev": "085d866814efa9c5ec70178cfa0d14ba",
+    "hipe_de_dev": "5159207669893bef6db01c6ade18d2c8",
+    "hipe_fr_test": "2753afd07fc95f744b7b391747495dbe",
+    "hipe_de_test": "31145af5c3acc38527e29b9db58622f3"
+  }
+}

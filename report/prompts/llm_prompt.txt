@@ -1,0 +1,17 @@
+Instruction: Classify the marked place name as literal or metonymic.
+Definitions:
+literal = the place itself (territory, town, street, building, facility);
+metonymic = the name stands for something associated with it, including political occurrences (a country or city acting as a government or administration), teams, or another location such as its station.
+
+Examples:
+
+Context: <the least similar of the k training passages, name marked>
+Answer: <its gold label: literal or metonymic>
+
+[... k examples in all, the most similar last ...]
+
+Context: <the most similar training passage, name marked>
+Answer: <its gold label: literal or metonymic>
+
+Context: <passage: up to 64 tokens on each side of the [TARGET]name[/TARGET], within its article>
+Answer with one label: literal or metonymic.

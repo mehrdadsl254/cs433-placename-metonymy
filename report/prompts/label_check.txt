@@ -1,0 +1,37 @@
+You are checking the labels of a dataset of historical newspapers (HIPE-2020, French and German, 1790 to 2010). In each item one place name is marked like this: [TARGET]name[/TARGET]. Decide whether the marked name is literal or metonymic, following the rules below. The rules are a summary of how this dataset's annotators labelled their training data. They are narrower than everyday use, so follow them even when another reading feels natural.
+
+LITERAL: the place itself.
+- L1 location: where someone or something is, lives or happens; a territory, town, street or building as a location ("residing in Switzerland", "a fire in Basel").
+- L2 origin or destination: where someone or something comes from or goes to, including a nationality label (a rider's country in race results, "Zimmermann (Switzerland)").
+- L3 the place as a whole: its situation, landscape, borders, history or population ("the political situation of Switzerland", "the beauty of Switzerland", "the people of Madrid").
+- L4 part of a name, title, heading or dateline, or a place after a ruler's title ("the emperor of Russia", "Echoes from Switzerland" as a heading, "Berne, 12 May." as a dateline).
+
+METONYMIC: the name stands for something else.
+- M1 the state or its government acting: it decides, negotiates, signs, refuses, declares war, is a party to a treaty, an alliance or a war, or its administration, army or diplomats act ("France declared war", "the postal convention with Austria", "the alliance between France and Russia").
+- M2 a sports team named after the place ("Austria has not won an international match").
+- M3 another organisation or institution named by a place: a building or street standing for a ministry ("the Quai d'Orsay" for the French foreign ministry), a market place standing for its traders.
+- M4 another place linked to the name, such as its airport ("the plane landed at Cointrin", meaning Geneva's airport).
+
+MIXED: the annotators were not consistent on these, so give your best label and answer ambiguous: yes.
+- a country as a trading partner: the market, buyer or supplier of goods ("exports to England").
+- a town in a train timetable, or a town name standing for its railway station.
+- a place after a government office ("the Foreign Minister of France").
+
+How to answer:
+- One line per item, in exactly this format:
+  ID | label | confidence | ambiguous | rule | reason
+- label: literal or metonymic. confidence: high, medium or low. ambiguous: yes if both labels can be defended under the rules, otherwise no. rule: the code (L1 to L4, M1 to M4, or MIXED). reason: at most 15 words, in English.
+- Judge from the text and the rules only. Do not guess what the dataset says. Write nothing else: no introduction, no table, no summary.
+
+Example of the format:
+17 | metonymic | high | no | M1 | the country signs a treaty, so its government acts
+
+Each item also gives two possible readings of the marked name. Both are offered on purpose and neither is the answer: they only show what the question is. Decide with the rules.
+
+Items:
+
+ID: <number>
+Text: <passage, name marked>
+Two readings: literal = <a neutral literal reading>; metonymic = <a neutral metonymic reading>
+
+[... the other items ...]

@@ -1,0 +1,1526 @@
+{
+  "mmbert": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed456",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed789",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed2025"
+  ],
+  "runs": [
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_fr_dev_zeroshot_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_zeroshot_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_seed42"
+  ],
+  "without": null,
+  "sets": {
+    "hipe_fr_dev": {
+      "mentions": 774,
+      "metonymic": 104,
+      "mmbert_systematic_errors": 28,
+      "mmbert_seed_noise": 61,
+      "slices": {
+        "all": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 80.2,
+            "false_positives": 29.4,
+            "invalid": 0.0,
+            "predicted_metonymic": 109.6,
+            "recall": 0.7711538461538462,
+            "false_positive_rate": 0.043880597014925374
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 95.0,
+            "false_positives": 115.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 210.0,
+            "recall": 0.9134615384615384,
+            "false_positive_rate": 0.17164179104477612
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 93.0,
+            "false_positives": 87.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 180.0,
+            "recall": 0.8942307692307693,
+            "false_positive_rate": 0.12985074626865672
+          },
+          "GLM_zeroshot": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 90.0,
+            "false_positives": 149.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 239.0,
+            "recall": 0.8653846153846154,
+            "false_positive_rate": 0.22238805970149253
+          },
+          "GLM_k16sim": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 91.0,
+            "false_positives": 86.0,
+            "invalid": 13.0,
+            "predicted_metonymic": 177.0,
+            "recall": 0.875,
+            "false_positive_rate": 0.12835820895522387
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 104.0,
+            "literal": 670.0,
+            "found": 82.0,
+            "false_positives": 36.0,
+            "invalid": 4.0,
+            "predicted_metonymic": 118.0,
+            "recall": 0.7884615384615384,
+            "false_positive_rate": 0.05373134328358209
+          }
+        },
+        "metonymic-org": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 80.2,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 80.2,
+            "recall": 0.7862745098039216,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 93.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 93.0,
+            "recall": 0.9117647058823529,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 92.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 92.0,
+            "recall": 0.9019607843137255,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 88.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 88.0,
+            "recall": 0.8627450980392157,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 90.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 90.0,
+            "recall": 0.8823529411764706,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 102.0,
+            "literal": 0.0,
+            "found": 81.0,
+            "false_positives": 0.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 81.0,
+            "recall": 0.7941176470588235,
+            "false_positive_rate": null
+          }
+        },
+        "metonymic-loc": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 0.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 0.0,
+            "recall": 0.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 2.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 0.5,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 2.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 1.0,
+            "recall": 0.5,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 2.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 0.5,
+            "false_positive_rate": null
+          }
+        },
+        "before 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 10.2,
+            "false_positives": 1.6,
+            "invalid": 0.0,
+            "predicted_metonymic": 11.8,
+            "recall": 0.4434782608695652,
+            "false_positive_rate": 0.006956521739130435
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 17.0,
+            "false_positives": 8.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 25.0,
+            "recall": 0.7391304347826086,
+            "false_positive_rate": 0.034782608695652174
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 17.0,
+            "false_positives": 7.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 24.0,
+            "recall": 0.7391304347826086,
+            "false_positive_rate": 0.030434782608695653
+          },
+          "GLM_zeroshot": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 15.0,
+            "false_positives": 20.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 35.0,
+            "recall": 0.6521739130434783,
+            "false_positive_rate": 0.08695652173913043
+          },
+          "GLM_k16sim": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 17.0,
+            "false_positives": 10.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 27.0,
+            "recall": 0.7391304347826086,
+            "false_positive_rate": 0.043478260869565216
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 23.0,
+            "literal": 230.0,
+            "found": 14.0,
+            "false_positives": 2.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 16.0,
+            "recall": 0.6086956521739131,
+            "false_positive_rate": 0.008695652173913044
+          }
+        },
+        "from 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 70.0,
+            "false_positives": 27.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 97.8,
+            "recall": 0.8641975308641975,
+            "false_positive_rate": 0.06318181818181819
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 78.0,
+            "false_positives": 107.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 185.0,
+            "recall": 0.9629629629629629,
+            "false_positive_rate": 0.2431818181818182
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 76.0,
+            "false_positives": 80.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 156.0,
+            "recall": 0.9382716049382716,
+            "false_positive_rate": 0.18181818181818182
+          },
+          "GLM_zeroshot": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 75.0,
+            "false_positives": 129.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 204.0,
+            "recall": 0.9259259259259259,
+            "false_positive_rate": 0.29318181818181815
+          },
+          "GLM_k16sim": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 74.0,
+            "false_positives": 76.0,
+            "invalid": 10.0,
+            "predicted_metonymic": 150.0,
+            "recall": 0.9135802469135802,
+            "false_positive_rate": 0.17272727272727273
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 81.0,
+            "literal": 440.0,
+            "found": 68.0,
+            "false_positives": 34.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 102.0,
+            "recall": 0.8395061728395061,
+            "false_positive_rate": 0.07727272727272727
+          }
+        },
+        "name seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 73.2,
+            "false_positives": 26.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 100.0,
+            "recall": 0.8611764705882353,
+            "false_positive_rate": 0.07528089887640449
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 81.0,
+            "false_positives": 69.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 150.0,
+            "recall": 0.9529411764705882,
+            "false_positive_rate": 0.19382022471910113
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 81.0,
+            "false_positives": 60.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 141.0,
+            "recall": 0.9529411764705882,
+            "false_positive_rate": 0.16853932584269662
+          },
+          "GLM_zeroshot": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 76.0,
+            "false_positives": 91.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 167.0,
+            "recall": 0.8941176470588236,
+            "false_positive_rate": 0.2556179775280899
+          },
+          "GLM_k16sim": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 79.0,
+            "false_positives": 56.0,
+            "invalid": 10.0,
+            "predicted_metonymic": 135.0,
+            "recall": 0.9294117647058824,
+            "false_positive_rate": 0.15730337078651685
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 85.0,
+            "literal": 356.0,
+            "found": 73.0,
+            "false_positives": 28.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 101.0,
+            "recall": 0.8588235294117647,
+            "false_positive_rate": 0.07865168539325842
+          }
+        },
+        "name not seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 7.0,
+            "false_positives": 2.6,
+            "invalid": 0.0,
+            "predicted_metonymic": 9.6,
+            "recall": 0.3684210526315789,
+            "false_positive_rate": 0.008280254777070064
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 14.0,
+            "false_positives": 46.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 60.0,
+            "recall": 0.7368421052631579,
+            "false_positive_rate": 0.1464968152866242
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 12.0,
+            "false_positives": 27.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 39.0,
+            "recall": 0.631578947368421,
+            "false_positive_rate": 0.08598726114649681
+          },
+          "GLM_zeroshot": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 14.0,
+            "false_positives": 58.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 72.0,
+            "recall": 0.7368421052631579,
+            "false_positive_rate": 0.18471337579617833
+          },
+          "GLM_k16sim": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 12.0,
+            "false_positives": 30.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 42.0,
+            "recall": 0.631578947368421,
+            "false_positive_rate": 0.09554140127388536
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 19.0,
+            "literal": 314.0,
+            "found": 9.0,
+            "false_positives": 8.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 17.0,
+            "recall": 0.47368421052631576,
+            "false_positive_rate": 0.025477707006369428
+          }
+        },
+        "country or capital": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 53.8,
+            "false_positives": 20.2,
+            "invalid": 0.0,
+            "predicted_metonymic": 74.0,
+            "recall": 0.881967213114754,
+            "false_positive_rate": 0.11348314606741573
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 59.0,
+            "false_positives": 48.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 107.0,
+            "recall": 0.9672131147540983,
+            "false_positive_rate": 0.2696629213483146
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 59.0,
+            "false_positives": 41.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 100.0,
+            "recall": 0.9672131147540983,
+            "false_positive_rate": 0.2303370786516854
+          },
+          "GLM_zeroshot": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 53.0,
+            "false_positives": 58.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 111.0,
+            "recall": 0.8688524590163934,
+            "false_positive_rate": 0.3258426966292135
+          },
+          "GLM_k16sim": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 56.0,
+            "false_positives": 39.0,
+            "invalid": 7.0,
+            "predicted_metonymic": 95.0,
+            "recall": 0.9180327868852459,
+            "false_positive_rate": 0.21910112359550563
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 61.0,
+            "literal": 178.0,
+            "found": 52.0,
+            "false_positives": 19.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 71.0,
+            "recall": 0.8524590163934426,
+            "false_positive_rate": 0.10674157303370786
+          }
+        },
+        "other place": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 26.4,
+            "false_positives": 9.2,
+            "invalid": 0.0,
+            "predicted_metonymic": 35.6,
+            "recall": 0.613953488372093,
+            "false_positive_rate": 0.018699186991869916
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 36.0,
+            "false_positives": 67.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 103.0,
+            "recall": 0.8372093023255814,
+            "false_positive_rate": 0.13617886178861788
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 34.0,
+            "false_positives": 46.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 80.0,
+            "recall": 0.7906976744186046,
+            "false_positive_rate": 0.09349593495934959
+          },
+          "GLM_zeroshot": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 37.0,
+            "false_positives": 91.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 128.0,
+            "recall": 0.8604651162790697,
+            "false_positive_rate": 0.18495934959349594
+          },
+          "GLM_k16sim": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 35.0,
+            "false_positives": 47.0,
+            "invalid": 6.0,
+            "predicted_metonymic": 82.0,
+            "recall": 0.813953488372093,
+            "false_positive_rate": 0.09552845528455285
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 43.0,
+            "literal": 492.0,
+            "found": 30.0,
+            "false_positives": 17.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 47.0,
+            "recall": 0.6976744186046512,
+            "false_positive_rate": 0.034552845528455285
+          }
+        }
+      },
+      "agreement": {
+        "DeepSeek_zeroshot": {
+          "both_right": 630,
+          "only_mmbert": 94,
+          "only_run": 20,
+          "both_wrong": 30,
+          "oracle_accuracy": 0.9612403100775194
+        },
+        "DeepSeek_k16sim": {
+          "both_right": 657,
+          "only_mmbert": 67,
+          "only_run": 19,
+          "both_wrong": 31,
+          "oracle_accuracy": 0.9599483204134367
+        },
+        "GLM_zeroshot": {
+          "both_right": 591,
+          "only_mmbert": 133,
+          "only_run": 18,
+          "both_wrong": 32,
+          "oracle_accuracy": 0.958656330749354
+        },
+        "GLM_k16sim": {
+          "both_right": 646,
+          "only_mmbert": 78,
+          "only_run": 17,
+          "both_wrong": 33,
+          "oracle_accuracy": 0.9573643410852714
+        },
+        "GLM_k16sim_defnarrow": {
+          "both_right": 695,
+          "only_mmbert": 29,
+          "only_run": 19,
+          "both_wrong": 31,
+          "oracle_accuracy": 0.9599483204134367
+        }
+      },
+      "influential_documents": {
+        "DeepSeek_zeroshot": {
+          "difference": -0.10329048314413802,
+          "largest_moves": [
+            {
+              "document": "EXP-1998-09-14-a-i0215",
+              "difference_without": -0.05944508316682373,
+              "mentions": 38,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1948-02-10-a-i0122",
+              "difference_without": -0.11553929525230966,
+              "mentions": 36,
+              "metonymic": 18
+            },
+            {
+              "document": "GDL-1808-09-30-a-i0002",
+              "difference_without": -0.11515474894286037,
+              "mentions": 31,
+              "metonymic": 5
+            }
+          ]
+        },
+        "DeepSeek_k16sim": {
+          "difference": -0.06689617606574827,
+          "largest_moves": [
+            {
+              "document": "EXP-1998-09-14-a-i0215",
+              "difference_without": -0.04488715514073227,
+              "mentions": 38,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1968-10-30-a-i0144",
+              "difference_without": -0.05359390188570312,
+              "mentions": 15,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1808-09-30-a-i0002",
+              "difference_without": -0.07769589342572913,
+              "mentions": 31,
+              "metonymic": 5
+            }
+          ]
+        },
+        "GLM_zeroshot": {
+          "difference": -0.1617830250753567,
+          "largest_moves": [
+            {
+              "document": "EXP-1998-09-14-a-i0215",
+              "difference_without": -0.12519043562444454,
+              "mentions": 38,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1808-09-30-a-i0002",
+              "difference_without": -0.1740691691523929,
+              "mentions": 31,
+              "metonymic": 5
+            },
+            {
+              "document": "EXP-1998-10-29-a-i0116",
+              "difference_without": -0.16965726947023274,
+              "mentions": 30,
+              "metonymic": 6
+            }
+          ]
+        },
+        "GLM_k16sim": {
+          "difference": -0.07561137476603275,
+          "largest_moves": [
+            {
+              "document": "EXP-1998-09-14-a-i0215",
+              "difference_without": -0.05210016364735237,
+              "mentions": 38,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1808-09-30-a-i0002",
+              "difference_without": -0.08676910611554256,
+              "mentions": 31,
+              "metonymic": 5
+            },
+            {
+              "document": "GDL-1868-10-16-a-i0010",
+              "difference_without": -0.08361804758054159,
+              "mentions": 42,
+              "metonymic": 10
+            }
+          ]
+        },
+        "GLM_k16sim_defnarrow": {
+          "difference": -0.008162232553191595,
+          "largest_moves": [
+            {
+              "document": "GDL-1948-02-10-a-i0122",
+              "difference_without": 0.004605474004063526,
+              "mentions": 36,
+              "metonymic": 18
+            },
+            {
+              "document": "EXP-1968-02-23-a-i0262",
+              "difference_without": -0.020346450621649192,
+              "mentions": 22,
+              "metonymic": 0
+            },
+            {
+              "document": "GDL-1868-10-16-a-i0010",
+              "difference_without": -0.016570122111015162,
+              "mentions": 42,
+              "metonymic": 10
+            }
+          ]
+        }
+      }
+    },
+    "hipe_de_dev": {
+      "mentions": 588,
+      "metonymic": 87,
+      "mmbert_systematic_errors": 28,
+      "mmbert_seed_noise": 66,
+      "slices": {
+        "all": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 54.2,
+            "false_positives": 24.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 79.0,
+            "recall": 0.6229885057471265,
+            "false_positive_rate": 0.04950099800399202
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 67.0,
+            "false_positives": 58.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 125.0,
+            "recall": 0.7701149425287356,
+            "false_positive_rate": 0.1157684630738523
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 56.0,
+            "false_positives": 47.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 103.0,
+            "recall": 0.6436781609195402,
+            "false_positive_rate": 0.09381237524950099
+          },
+          "GLM_zeroshot": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 62.0,
+            "false_positives": 56.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 118.0,
+            "recall": 0.7126436781609196,
+            "false_positive_rate": 0.11177644710578842
+          },
+          "GLM_k16sim": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 56.0,
+            "false_positives": 61.0,
+            "invalid": 13.0,
+            "predicted_metonymic": 117.0,
+            "recall": 0.6436781609195402,
+            "false_positive_rate": 0.1217564870259481
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 87.0,
+            "literal": 501.0,
+            "found": 55.0,
+            "false_positives": 25.0,
+            "invalid": 15.0,
+            "predicted_metonymic": 80.0,
+            "recall": 0.632183908045977,
+            "false_positive_rate": 0.0499001996007984
+          }
+        },
+        "metonymic-org": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 53.2,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 53.2,
+            "recall": 0.7093333333333334,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 55.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 55.0,
+            "recall": 0.7333333333333333,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 54.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 54.0,
+            "recall": 0.72,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 52.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 52.0,
+            "recall": 0.6933333333333334,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 53.0,
+            "false_positives": 0.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 53.0,
+            "recall": 0.7066666666666667,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 75.0,
+            "literal": 0.0,
+            "found": 53.0,
+            "false_positives": 0.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 53.0,
+            "recall": 0.7066666666666667,
+            "false_positive_rate": null
+          }
+        },
+        "metonymic-loc": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 0.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 0.0,
+            "recall": 0.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 11.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 11.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 0.09090909090909091,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 9.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 9.0,
+            "recall": 0.8181818181818182,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 2.0,
+            "recall": 0.18181818181818182,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 2.0,
+            "recall": 0.18181818181818182,
+            "false_positive_rate": null
+          }
+        },
+        "metonymic-other": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 0.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 0.0,
+            "recall": 0.0,
+            "false_positive_rate": null
+          }
+        },
+        "before 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 9.0,
+            "false_positives": 10.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 19.8,
+            "recall": 0.6,
+            "false_positive_rate": 0.0432
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 12.0,
+            "false_positives": 34.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 46.0,
+            "recall": 0.8,
+            "false_positive_rate": 0.136
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 11.0,
+            "false_positives": 26.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 37.0,
+            "recall": 0.7333333333333333,
+            "false_positive_rate": 0.104
+          },
+          "GLM_zeroshot": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 10.0,
+            "false_positives": 33.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 43.0,
+            "recall": 0.6666666666666666,
+            "false_positive_rate": 0.132
+          },
+          "GLM_k16sim": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 9.0,
+            "false_positives": 30.0,
+            "invalid": 9.0,
+            "predicted_metonymic": 39.0,
+            "recall": 0.6,
+            "false_positive_rate": 0.12
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 7.0,
+            "false_positives": 14.0,
+            "invalid": 7.0,
+            "predicted_metonymic": 21.0,
+            "recall": 0.4666666666666667,
+            "false_positive_rate": 0.056
+          }
+        },
+        "from 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 45.2,
+            "false_positives": 14.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 59.2,
+            "recall": 0.6277777777777778,
+            "false_positive_rate": 0.055776892430278883
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 55.0,
+            "false_positives": 24.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 79.0,
+            "recall": 0.7638888888888888,
+            "false_positive_rate": 0.09561752988047809
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 45.0,
+            "false_positives": 21.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 66.0,
+            "recall": 0.625,
+            "false_positive_rate": 0.08366533864541832
+          },
+          "GLM_zeroshot": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 52.0,
+            "false_positives": 23.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 75.0,
+            "recall": 0.7222222222222222,
+            "false_positive_rate": 0.09163346613545817
+          },
+          "GLM_k16sim": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 47.0,
+            "false_positives": 31.0,
+            "invalid": 4.0,
+            "predicted_metonymic": 78.0,
+            "recall": 0.6527777777777778,
+            "false_positive_rate": 0.12350597609561753
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 72.0,
+            "literal": 251.0,
+            "found": 48.0,
+            "false_positives": 11.0,
+            "invalid": 8.0,
+            "predicted_metonymic": 59.0,
+            "recall": 0.6666666666666666,
+            "false_positive_rate": 0.043824701195219126
+          }
+        },
+        "name seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 34.6,
+            "false_positives": 17.4,
+            "invalid": 0.0,
+            "predicted_metonymic": 52.0,
+            "recall": 0.6653846153846155,
+            "false_positive_rate": 0.07044534412955465
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 34.0,
+            "false_positives": 36.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 70.0,
+            "recall": 0.6538461538461539,
+            "false_positive_rate": 0.145748987854251
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 30.0,
+            "false_positives": 29.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 59.0,
+            "recall": 0.5769230769230769,
+            "false_positive_rate": 0.11740890688259109
+          },
+          "GLM_zeroshot": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 33.0,
+            "false_positives": 33.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 66.0,
+            "recall": 0.6346153846153846,
+            "false_positive_rate": 0.13360323886639677
+          },
+          "GLM_k16sim": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 31.0,
+            "false_positives": 37.0,
+            "invalid": 8.0,
+            "predicted_metonymic": 68.0,
+            "recall": 0.5961538461538461,
+            "false_positive_rate": 0.14979757085020243
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 52.0,
+            "literal": 247.0,
+            "found": 29.0,
+            "false_positives": 13.0,
+            "invalid": 10.0,
+            "predicted_metonymic": 42.0,
+            "recall": 0.5576923076923077,
+            "false_positive_rate": 0.05263157894736842
+          }
+        },
+        "name not seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 19.6,
+            "false_positives": 7.4,
+            "invalid": 0.0,
+            "predicted_metonymic": 27.0,
+            "recall": 0.56,
+            "false_positive_rate": 0.02913385826771654
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 33.0,
+            "false_positives": 22.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 55.0,
+            "recall": 0.9428571428571428,
+            "false_positive_rate": 0.08661417322834646
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 26.0,
+            "false_positives": 18.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 44.0,
+            "recall": 0.7428571428571429,
+            "false_positive_rate": 0.07086614173228346
+          },
+          "GLM_zeroshot": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 29.0,
+            "false_positives": 23.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 52.0,
+            "recall": 0.8285714285714286,
+            "false_positive_rate": 0.09055118110236221
+          },
+          "GLM_k16sim": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 25.0,
+            "false_positives": 24.0,
+            "invalid": 5.0,
+            "predicted_metonymic": 49.0,
+            "recall": 0.7142857142857143,
+            "false_positive_rate": 0.09448818897637795
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 35.0,
+            "literal": 254.0,
+            "found": 26.0,
+            "false_positives": 12.0,
+            "invalid": 5.0,
+            "predicted_metonymic": 38.0,
+            "recall": 0.7428571428571429,
+            "false_positive_rate": 0.047244094488188976
+          }
+        },
+        "country or capital": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 30.0,
+            "false_positives": 15.2,
+            "invalid": 0.0,
+            "predicted_metonymic": 45.2,
+            "recall": 0.75,
+            "false_positive_rate": 0.1216
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 26.0,
+            "false_positives": 24.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 50.0,
+            "recall": 0.65,
+            "false_positive_rate": 0.192
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 26.0,
+            "false_positives": 18.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 44.0,
+            "recall": 0.65,
+            "false_positive_rate": 0.144
+          },
+          "GLM_zeroshot": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 26.0,
+            "false_positives": 17.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 43.0,
+            "recall": 0.65,
+            "false_positive_rate": 0.136
+          },
+          "GLM_k16sim": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 26.0,
+            "false_positives": 25.0,
+            "invalid": 5.0,
+            "predicted_metonymic": 51.0,
+            "recall": 0.65,
+            "false_positive_rate": 0.2
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 40.0,
+            "literal": 125.0,
+            "found": 25.0,
+            "false_positives": 10.0,
+            "invalid": 9.0,
+            "predicted_metonymic": 35.0,
+            "recall": 0.625,
+            "false_positive_rate": 0.08
+          }
+        },
+        "other place": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 24.2,
+            "false_positives": 9.6,
+            "invalid": 0.0,
+            "predicted_metonymic": 33.8,
+            "recall": 0.5148936170212766,
+            "false_positive_rate": 0.02553191489361702
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 41.0,
+            "false_positives": 34.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 75.0,
+            "recall": 0.8723404255319149,
+            "false_positive_rate": 0.09042553191489362
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 30.0,
+            "false_positives": 29.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 59.0,
+            "recall": 0.6382978723404256,
+            "false_positive_rate": 0.07712765957446809
+          },
+          "GLM_zeroshot": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 36.0,
+            "false_positives": 39.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 75.0,
+            "recall": 0.7659574468085106,
+            "false_positive_rate": 0.10372340425531915
+          },
+          "GLM_k16sim": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 30.0,
+            "false_positives": 36.0,
+            "invalid": 8.0,
+            "predicted_metonymic": 66.0,
+            "recall": 0.6382978723404256,
+            "false_positive_rate": 0.09574468085106383
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 47.0,
+            "literal": 376.0,
+            "found": 30.0,
+            "false_positives": 15.0,
+            "invalid": 6.0,
+            "predicted_metonymic": 45.0,
+            "recall": 0.6382978723404256,
+            "false_positive_rate": 0.0398936170212766
+          }
+        }
+      },
+      "agreement": {
+        "DeepSeek_zeroshot": {
+          "both_right": 475,
+          "only_mmbert": 55,
+          "only_run": 35,
+          "both_wrong": 23,
+          "oracle_accuracy": 0.9608843537414966
+        },
+        "DeepSeek_k16sim": {
+          "both_right": 485,
+          "only_mmbert": 45,
+          "only_run": 24,
+          "both_wrong": 34,
+          "oracle_accuracy": 0.9421768707482994
+        },
+        "GLM_zeroshot": {
+          "both_right": 469,
+          "only_mmbert": 61,
+          "only_run": 35,
+          "both_wrong": 23,
+          "oracle_accuracy": 0.9608843537414966
+        },
+        "GLM_k16sim": {
+          "both_right": 462,
+          "only_mmbert": 68,
+          "only_run": 22,
+          "both_wrong": 36,
+          "oracle_accuracy": 0.9387755102040817
+        },
+        "GLM_k16sim_defnarrow": {
+          "both_right": 491,
+          "only_mmbert": 39,
+          "only_run": 27,
+          "both_wrong": 31,
+          "oracle_accuracy": 0.9472789115646258
+        }
+      },
+      "influential_documents": {
+        "DeepSeek_zeroshot": {
+          "difference": -0.022046387802046152,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.07621339321673204,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1948-07-18-a-p0001",
+              "difference_without": 0.010277101519511889,
+              "mentions": 63,
+              "metonymic": 39
+            },
+            {
+              "document": "luxwort-1848-12-10-a-i0004",
+              "difference_without": -0.011600313718124533,
+              "mentions": 22,
+              "metonymic": 0
+            }
+          ]
+        },
+        "DeepSeek_k16sim": {
+          "difference": -0.04299237285320945,
+          "largest_moves": [
+            {
+              "document": "NZZ-1948-07-18-a-p0001",
+              "difference_without": -0.027340169556643423,
+              "mentions": 63,
+              "metonymic": 39
+            },
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.056760498016139804,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1928-07-06-a-p0001",
+              "difference_without": -0.03227821717124724,
+              "mentions": 30,
+              "metonymic": 0
+            }
+          ]
+        },
+        "GLM_zeroshot": {
+          "difference": -0.03857709747765525,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.0866404004692618,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1948-07-18-a-p0001",
+              "difference_without": 0.005089038925635392,
+              "mentions": 63,
+              "metonymic": 39
+            },
+            {
+              "document": "NZZ-1828-07-09-a-p0004",
+              "difference_without": -0.03054078025505058,
+              "mentions": 10,
+              "metonymic": 2
+            }
+          ]
+        },
+        "GLM_k16sim": {
+          "difference": -0.07681966087413927,
+          "largest_moves": [
+            {
+              "document": "NZZ-1948-07-18-a-p0001",
+              "difference_without": -0.055699584431896376,
+              "mentions": 63,
+              "metonymic": 39
+            },
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.09548442607423513,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1928-07-06-a-p0001",
+              "difference_without": -0.06857738786634537,
+              "mentions": 30,
+              "metonymic": 0
+            }
+          ]
+        },
+        "GLM_k16sim_defnarrow": {
+          "difference": -0.002491606138893543,
+          "largest_moves": [
+            {
+              "document": "NZZ-1948-07-18-a-p0001",
+              "difference_without": 0.016948082411641363,
+              "mentions": 63,
+              "metonymic": 39
+            },
+            {
+              "document": "NZZ-1838-06-04-a-p0004",
+              "difference_without": 0.012876687132955644,
+              "mentions": 32,
+              "metonymic": 4
+            },
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.016403662847283118,
+              "mentions": 22,
+              "metonymic": 12
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "backend": "api",
+  "dev": "hipe_fr_dev",
+  "context": "window",
+  "eval": [],
+  "final_test": [],
+  "train": [
+    "hipe_fr_train"
+  ],
+  "shots": 16,
+  "shot_selection": "similar",
+  "shot_balance": "half",
+  "seed": 42,
+  "max_words": 32,
+  "shot_max_words": null,
+  "batch_size": 4,
+  "dtype": "auto",
+  "device": "auto",
+  "data_dir": null,
+  "run_name": "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_effortlow_w32_seed42",
+  "output_dir": null,
+  "overwrite": true,
+  "dry_run": false,
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "api_key_file": "~/.rcp_api_key",
+  "api_cache": null,
+  "max_answer_tokens": 2048,
+  "reasoning_effort": "low",
+  "api_extra": {},
+  "instructions": "Instruction: Classify the marked place name as literal or metonymic.\nDefinitions:\nliteral = the place itself (territory, town, street, building, facility);\nmetonymic = the name stands for something associated with it, including political occurrences (a country or city acting as a government or administration), teams, or another location such as its station.",
+  "run_info": {
+    "time": "2026-11-26 05:25:52",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "machine": "dhlabsrv1",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  },
+  "data_md5": {
+    "hipe_fr_train": "d2bc73e5bdb819fa6f7dd4f24164883f",
+    "hipe_fr_dev": "085d866814efa9c5ec70178cfa0d14ba"
+  }
+}

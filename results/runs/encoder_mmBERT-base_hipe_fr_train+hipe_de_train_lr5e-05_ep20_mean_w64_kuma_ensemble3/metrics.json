@@ -1,0 +1,69 @@
+{
+  "system": "ensemble",
+  "members": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed456"
+  ],
+  "train_seconds": 707.8090541409329,
+  "device": "NVIDIA L40S",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.9047619047619048,
+      "precision_literal": 0.9354207436399217,
+      "recall_literal": 0.9540918163672655,
+      "f1_literal": 0.9446640316205533,
+      "precision_metonymic": 0.7012987012987013,
+      "recall_metonymic": 0.6206896551724138,
+      "f1_metonymic": 0.6585365853658537,
+      "macro_f1": 0.8016003084932035,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 2.3644925221851487,
+      "member_macro_f1": [
+        0.8272817192698498,
+        0.7965883335321484,
+        0.7856711915535446
+      ]
+    },
+    "hipe_en_dev": {
+      "accuracy": 0.9348958333333334,
+      "precision_literal": 0.9728997289972899,
+      "recall_literal": 0.9598930481283422,
+      "f1_literal": 0.9663526244952894,
+      "precision_metonymic": 0.0,
+      "recall_metonymic": 0.0,
+      "f1_metonymic": 0.0,
+      "macro_f1": 0.4831763122476447,
+      "mentions": 384,
+      "metonymic": 10,
+      "final_test": false,
+      "ms_per_mention": 1.6626956421532668,
+      "member_macro_f1": [
+        0.4845637583892618,
+        0.4817813765182186,
+        0.48387096774193544
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9418604651162791,
+      "precision_literal": 0.9671150971599403,
+      "recall_literal": 0.9656716417910448,
+      "f1_literal": 0.9663928304705004,
+      "precision_metonymic": 0.780952380952381,
+      "recall_metonymic": 0.7884615384615384,
+      "f1_metonymic": 0.7846889952153111,
+      "macro_f1": 0.8755409128429057,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 2.0661156255155033,
+      "member_macro_f1": [
+        0.8566224143254091,
+        0.8580163874281521,
+        0.8576640724993747
+      ]
+    }
+  }
+}

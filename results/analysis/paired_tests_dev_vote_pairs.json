@@ -1,0 +1,26 @@
+[
+ {
+  "label": "V1 vote of three families vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed2025"
+  ],
+  "runs": [
+   "vote3_mmBERT-lr2e-5+Qwen3-8B-lora-reasons+GLM-16shot-narrow"
+  ]
+ },
+ {
+  "label": "V2 vote of three families vs LoRA 8B reason, then label",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456"
+  ],
+  "runs": [
+   "vote3_mmBERT-lr2e-5+Qwen3-8B-lora-reasons+GLM-16shot-narrow"
+  ]
+ }
+]

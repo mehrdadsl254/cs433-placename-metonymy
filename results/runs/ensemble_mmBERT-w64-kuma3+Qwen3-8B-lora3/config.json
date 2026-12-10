@@ -1,0 +1,19 @@
+{
+  "run_name": "ensemble_mmBERT-w64-kuma3+Qwen3-8B-lora3",
+  "members": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed456",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "run_info": {
+    "time": "2026-12-01 15:31:48",
+    "python": "3.12.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "Mehrdads-MacBook-Air.local",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  }
+}

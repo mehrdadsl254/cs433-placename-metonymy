@@ -1,0 +1,150 @@
+{
+  "system": "encoder-finetuned",
+  "representation": "mean",
+  "context": "window, up to 64 tokens each side",
+  "source_tag": true,
+  "best_epoch": 6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2744993298260727,
+      "dev_macro_f1": 0.7668873708085642,
+      "train_seconds": 38.27897193888202,
+      "skipped_steps": 3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1488549018209364,
+      "dev_macro_f1": 0.693810051736881,
+      "train_seconds": 38.08277841703966,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08987608223026165,
+      "dev_macro_f1": 0.8269884698065273,
+      "train_seconds": 38.03280212311074,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.059324939430472894,
+      "dev_macro_f1": 0.8216280964017058,
+      "train_seconds": 38.11079408414662,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03786768676087863,
+      "dev_macro_f1": 0.7861180904522612,
+      "train_seconds": 38.117952295113355,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.026415003653375804,
+      "dev_macro_f1": 0.8311143769087694,
+      "train_seconds": 37.998850704636425,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.02375040267364369,
+      "dev_macro_f1": 0.8297416721470072,
+      "train_seconds": 38.0160133051686,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.018374337309743752,
+      "dev_macro_f1": 0.8198412698412698,
+      "train_seconds": 38.063309331890196,
+      "skipped_steps": 1
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.014097466967024602,
+      "dev_macro_f1": 0.7970769018789425,
+      "train_seconds": 37.937716227024794,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.009247432338166635,
+      "dev_macro_f1": 0.8193362661600543,
+      "train_seconds": 38.06261996459216,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.005993392762189272,
+      "dev_macro_f1": 0.8216237114212164,
+      "train_seconds": 38.02874920563772,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0038358783681519317,
+      "dev_macro_f1": 0.8181089743589745,
+      "train_seconds": 38.09217721410096,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 469.36116315890104,
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9405684754521964,
+      "precision_literal": 0.9727272727272728,
+      "recall_literal": 0.9582089552238806,
+      "f1_literal": 0.9654135338345864,
+      "precision_metonymic": 0.7543859649122807,
+      "recall_metonymic": 0.8269230769230769,
+      "f1_metonymic": 0.7889908256880734,
+      "macro_f1": 0.8772021797613299,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 0.5297406790778041,
+      "ms_per_mention": 0.6844194820126668
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8945578231292517,
+      "precision_literal": 0.9196940726577438,
+      "recall_literal": 0.9600798403193613,
+      "f1_literal": 0.9394531250000001,
+      "precision_metonymic": 0.6923076923076923,
+      "recall_metonymic": 0.5172413793103449,
+      "f1_metonymic": 0.5921052631578947,
+      "macro_f1": 0.7657791940789473,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 0.47970376908779144,
+      "ms_per_mention": 0.815822736543863
+    }
+  },
+  "peak_memory_mb": 10746.701171875,
+  "device": "NVIDIA L40S",
+  "fp16": true,
+  "parameters": {
+    "total": 306941186,
+    "trainable": 306941186
+  },
+  "tokens": {
+    "train": {
+      "mean": 94.47639403438777,
+      "max": 295,
+      "context_cut": 0
+    },
+    "hipe_fr_dev": {
+      "mean": 153.37209302325581,
+      "max": 206,
+      "context_cut": 0
+    },
+    "hipe_de_dev": {
+      "mean": 173.83503401360545,
+      "max": 248,
+      "context_cut": 0
+    }
+  }
+}

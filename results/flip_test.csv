@@ -1,0 +1,8 @@
+train,model,sentences,metonymic_under_semeval_label,metonymic_under_relocar_label,predicted_metonymic,share_predicted_metonymic,other_sentences,share_metonymic_other_gold,share_predicted_metonymic_other
+-,always literal,108,6,102,0,0.0,800,0.2263,0.0
+relocar,name only,108,6,102,76,0.7037,800,0.2263,0.6613
+relocar,context words,108,6,102,70,0.6481,800,0.2263,0.42
+semeval,name only,108,6,102,5,0.0463,800,0.2263,0.0525
+semeval,context words,108,6,102,58,0.537,800,0.2263,0.245
+conll,name only,108,6,102,39,0.3611,800,0.2263,0.275
+conll,context words,108,6,102,63,0.5833,800,0.2263,0.31

@@ -1,0 +1,64 @@
+run,set,run_macro_f1,reference_macro_f1,difference,low,high,share_run_better,interval_excludes_zero,invalid,runs,reference_seeds
+B1 LoRA 8B + English data vs LoRA 8B main,hipe_fr_test,0.8639,0.8267,0.0372,-0.0024,0.0625,0.966,False,0,3,3
+B1 LoRA 8B + English data vs LoRA 8B main,hipe_de_test,0.8764,0.8636,0.0128,-0.007,0.0312,0.907,False,0,3,3
+B1 LoRA 8B + English data vs LoRA 8B main,mean of hipe_fr_test and hipe_de_test,0.8701,0.8452,0.025,0.0024,0.041,0.985,True,0,3,3
+B1 LoRA 8B + collection line vs LoRA 8B + English data,hipe_fr_test,0.8674,0.8639,0.0035,-0.0067,0.0157,0.767,False,0,3,3
+B1 LoRA 8B + collection line vs LoRA 8B + English data,hipe_de_test,0.8752,0.8764,-0.0012,-0.0123,0.011,0.405,False,0,3,3
+B1 LoRA 8B + collection line vs LoRA 8B + English data,mean of hipe_fr_test and hipe_de_test,0.8713,0.8701,0.0012,-0.006,0.0099,0.626,False,0,3,3
+B1 LoRA 8B all layers vs LoRA 8B main,hipe_fr_test,0.8617,0.8267,0.0349,-0.0099,0.0631,0.931,False,0,3,3
+B1 LoRA 8B all layers vs LoRA 8B main,hipe_de_test,0.8627,0.8636,-0.0009,-0.0132,0.0146,0.453,False,0,3,3
+B1 LoRA 8B all layers vs LoRA 8B main,mean of hipe_fr_test and hipe_de_test,0.8622,0.8452,0.017,-0.006,0.0331,0.912,False,0,3,3
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,hipe_fr_test,0.6641,0.6263,0.0379,-0.0249,0.0894,0.897,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,hipe_de_test,0.7196,0.5854,0.1342,0.0531,0.2026,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,mean of hipe_fr_test and hipe_de_test,0.6919,0.6058,0.086,0.0351,0.1282,0.997,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w128,hipe_fr_test,0.6023,0.6701,-0.0678,-0.1226,0.0102,0.048,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w128,hipe_de_test,0.6542,0.7164,-0.0622,-0.2152,0.0805,0.344,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w128,mean of hipe_fr_test and hipe_de_test,0.6282,0.6933,-0.065,-0.1446,0.0192,0.1,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w32,hipe_fr_test,0.6474,0.6685,-0.0211,-0.0657,0.0298,0.208,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w32,hipe_de_test,0.7406,0.6985,0.0421,-0.0062,0.1252,0.957,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w32,mean of hipe_fr_test and hipe_de_test,0.694,0.6835,0.0105,-0.0203,0.0591,0.764,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w64,hipe_fr_test,0.6115,0.6418,-0.0303,-0.0984,0.063,0.302,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w64,hipe_de_test,0.7006,0.669,0.0316,-0.0561,0.117,0.774,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w64,mean of hipe_fr_test and hipe_de_test,0.6561,0.6554,0.0006,-0.0559,0.068,0.576,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_4shot_hipe_L_train_similar_w64,hipe_fr_test,0.6001,0.6415,-0.0414,-0.0885,0.0043,0.036,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_4shot_hipe_L_train_similar_w64,hipe_de_test,0.5941,0.6345,-0.0404,-0.0964,0.0379,0.168,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_4shot_hipe_L_train_similar_w64,mean of hipe_fr_test and hipe_de_test,0.5971,0.638,-0.0409,-0.078,0.0029,0.036,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_8shot_hipe_L_train_similar_w64,hipe_fr_test,0.6142,0.6042,0.0101,-0.0289,0.0619,0.67,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_8shot_hipe_L_train_similar_w64,hipe_de_test,0.6622,0.619,0.0432,-0.0193,0.1215,0.904,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_8shot_hipe_L_train_similar_w64,mean of hipe_fr_test and hipe_de_test,0.6382,0.6116,0.0266,-0.0098,0.0739,0.928,False,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,hipe_fr_test,0.656,0.5727,0.0833,0.0353,0.1277,0.998,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,hipe_de_test,0.7268,0.659,0.0678,0.0054,0.1392,0.982,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64,mean of hipe_fr_test and hipe_de_test,0.6914,0.6159,0.0755,0.0348,0.1194,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w128,hipe_fr_test,0.5626,0.4186,0.144,0.0898,0.1974,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w128,hipe_de_test,0.6451,0.3559,0.2892,0.2151,0.3555,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w128,mean of hipe_fr_test and hipe_de_test,0.6038,0.3872,0.2166,0.1733,0.2622,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w32,hipe_fr_test,0.5448,0.4152,0.1296,0.0871,0.1744,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w32,hipe_de_test,0.6098,0.4027,0.2071,0.1448,0.257,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w32,mean of hipe_fr_test and hipe_de_test,0.5773,0.409,0.1683,0.1298,0.2015,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w64,hipe_fr_test,0.5502,0.4226,0.1276,0.0883,0.1704,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w64,hipe_de_test,0.641,0.4148,0.2262,0.1548,0.2853,1.0,True,0,1,1
+B2 14B vs 8B: hipe_L_dev_zeroshot_w64,mean of hipe_fr_test and hipe_de_test,0.5956,0.4187,0.1769,0.1377,0.2151,1.0,True,0,1,1
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64,hipe_fr_test,0.8601,0.8674,-0.0072,-0.0288,0.0075,0.164,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64,hipe_de_test,0.8851,0.8752,0.0099,-0.024,0.0343,0.763,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64,mean of hipe_fr_test and hipe_de_test,0.8726,0.8713,0.0013,-0.0184,0.0152,0.541,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64,hipe_fr_test,0.8631,0.8639,-0.0008,-0.0161,0.0243,0.464,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64,hipe_de_test,0.8844,0.8764,0.008,-0.012,0.0285,0.813,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64,mean of hipe_fr_test and hipe_de_test,0.8738,0.8701,0.0036,-0.009,0.0186,0.719,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64,hipe_fr_test,0.8559,0.8267,0.0292,-0.0093,0.0508,0.921,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64,hipe_de_test,0.8659,0.8636,0.0022,-0.0289,0.0288,0.557,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64,mean of hipe_fr_test and hipe_de_test,0.8609,0.8452,0.0157,-0.0095,0.0339,0.878,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64,hipe_fr_test,0.8964,0.8617,0.0347,-0.0005,0.0567,0.974,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64,hipe_de_test,0.8671,0.8627,0.0044,-0.0223,0.0248,0.663,False,0,3,3
+B2 14B vs 8B: lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64,mean of hipe_fr_test and hipe_de_test,0.8818,0.8622,0.0196,-0.0035,0.0348,0.95,False,0,3,3
+B3 GLM full vs low thinking: zeroshot,hipe_fr_test,0.7159,0.6157,0.1003,0.0267,0.1522,1.0,True,3,1,1
+B3 GLM full vs low thinking: zeroshot,hipe_de_test,0.7992,0.7074,0.0919,0.0301,0.1484,0.999,True,1,1,1
+B3 GLM full vs low thinking: zeroshot,mean of hipe_fr_test and hipe_de_test,0.7575,0.6616,0.0961,0.0467,0.135,1.0,True,4,1,1
+B3 GLM full vs low thinking: zeroshot_defnarrow,hipe_fr_test,0.8201,0.6935,0.1266,0.0343,0.1887,1.0,True,2,1,1
+B3 GLM full vs low thinking: zeroshot_defnarrow,hipe_de_test,0.8379,0.8011,0.0368,-0.0083,0.0867,0.942,False,2,1,1
+B3 GLM full vs low thinking: zeroshot_defnarrow,mean of hipe_fr_test and hipe_de_test,0.829,0.7473,0.0817,0.031,0.1219,1.0,True,4,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar,hipe_fr_test,0.7627,0.6987,0.064,0.0253,0.1006,0.998,True,18,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar,hipe_de_test,0.8158,0.764,0.0519,0.0038,0.106,0.98,True,9,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar,mean of hipe_fr_test and hipe_de_test,0.7893,0.7313,0.0579,0.0268,0.0894,1.0,True,27,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar_defnarrow,hipe_fr_test,0.8362,0.7775,0.0587,0.0142,0.0891,0.994,True,16,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar_defnarrow,hipe_de_test,0.8505,0.7992,0.0513,0.0013,0.101,0.98,True,7,1,1
+B3 GLM full vs low thinking: 16shot_hipe_L_train_similar_defnarrow,mean of hipe_fr_test and hipe_de_test,0.8434,0.7883,0.055,0.0223,0.0846,1.0,True,23,1,1

@@ -1,0 +1,44 @@
+{
+  "run": "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_zeroshot_retry8192_w64_seed42",
+  "dev": [
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 33,
+  "fold_thresholds": [
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "threshold_on_all_dev": 0.5,
+  "sets": {
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.8673469387755102,
+        "precision_literal": 0.9568034557235421,
+        "recall_literal": 0.8842315369261478,
+        "f1_literal": 0.9190871369294606,
+        "precision_metonymic": 0.536,
+        "recall_metonymic": 0.7701149425287356,
+        "f1_metonymic": 0.6320754716981133,
+        "macro_f1": 0.7755813043137869
+      },
+      "cross_validated": {
+        "accuracy": 0.8673469387755102,
+        "precision_literal": 0.9568034557235421,
+        "recall_literal": 0.8842315369261478,
+        "f1_literal": 0.9190871369294606,
+        "precision_metonymic": 0.536,
+        "recall_metonymic": 0.7701149425287356,
+        "f1_metonymic": 0.6320754716981133,
+        "macro_f1": 0.7755813043137869
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.7755813043137869,
+    "cross_validated": 0.7755813043137869
+  }
+}

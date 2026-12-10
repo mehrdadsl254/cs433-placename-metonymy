@@ -1,0 +1,27 @@
+{
+  "run_name": "vote3_mmBERT-lr2e-5+Qwen3-8B-lora-reasons+GLM-16shot-narrow_final",
+  "families": [
+    [
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456"
+    ],
+    [
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456"
+    ],
+    [
+      "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42",
+      "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+    ]
+  ],
+  "run_info": {
+    "time": "2026-12-08 16:37:17",
+    "python": "3.12.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "tsf-516-wpa-1-201.epfl.ch",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  }
+}

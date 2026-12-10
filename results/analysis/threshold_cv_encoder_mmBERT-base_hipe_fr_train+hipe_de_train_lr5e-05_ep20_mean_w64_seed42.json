@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed42",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.8384125,
+    0.3396165,
+    0.37143099999999996,
+    0.37143099999999996,
+    0.37951250000000003
+  ],
+  "threshold_on_all_dev": 0.37143099999999996,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.937984496124031,
+        "precision_literal": 0.9614243323442137,
+        "recall_literal": 0.9671641791044776,
+        "f1_literal": 0.9642857142857142,
+        "precision_metonymic": 0.78,
+        "recall_metonymic": 0.75,
+        "f1_metonymic": 0.7647058823529411,
+        "macro_f1": 0.8644957983193277
+      },
+      "cross_validated": {
+        "accuracy": 0.9341085271317829,
+        "precision_literal": 0.9598811292719168,
+        "recall_literal": 0.9641791044776119,
+        "f1_literal": 0.9620253164556962,
+        "precision_metonymic": 0.7623762376237624,
+        "recall_metonymic": 0.7403846153846154,
+        "f1_metonymic": 0.751219512195122,
+        "macro_f1": 0.8566224143254091
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.9047619047619048,
+        "precision_literal": 0.927063339731286,
+        "recall_literal": 0.9640718562874252,
+        "f1_literal": 0.9452054794520548,
+        "precision_metonymic": 0.7313432835820896,
+        "recall_metonymic": 0.5632183908045977,
+        "f1_metonymic": 0.6363636363636364,
+        "macro_f1": 0.7907845579078456
+      },
+      "cross_validated": {
+        "accuracy": 0.8979591836734694,
+        "precision_literal": 0.9216061185468452,
+        "recall_literal": 0.9620758483033932,
+        "f1_literal": 0.9414062500000001,
+        "precision_metonymic": 0.7076923076923077,
+        "recall_metonymic": 0.5287356321839081,
+        "f1_metonymic": 0.6052631578947368,
+        "macro_f1": 0.7733347039473685
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8276401781135867,
+    "cross_validated": 0.8149785591363887
+  }
+}

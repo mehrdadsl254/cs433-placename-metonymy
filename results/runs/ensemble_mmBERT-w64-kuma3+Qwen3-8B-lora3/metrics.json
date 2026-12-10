@@ -1,0 +1,59 @@
+{
+  "system": "ensemble",
+  "members": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_kuma_seed456",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "train_seconds": 3591.6478961594403,
+  "device": "NVIDIA L40S",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.9115646258503401,
+      "precision_literal": 0.9376218323586745,
+      "recall_literal": 0.9600798403193613,
+      "f1_literal": 0.9487179487179488,
+      "precision_metonymic": 0.7333333333333333,
+      "recall_metonymic": 0.632183908045977,
+      "f1_metonymic": 0.6790123456790123,
+      "macro_f1": 0.8138651471984806,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 205.66497686822728,
+      "member_macro_f1": [
+        0.8272817192698498,
+        0.7965883335321484,
+        0.7856711915535446,
+        0.7974409448818898,
+        0.8168794767985051,
+        0.7733531326024455
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9328165374677002,
+      "precision_literal": 0.9584569732937686,
+      "recall_literal": 0.9641791044776119,
+      "f1_literal": 0.9613095238095237,
+      "precision_metonymic": 0.76,
+      "recall_metonymic": 0.7307692307692307,
+      "f1_metonymic": 0.7450980392156863,
+      "macro_f1": 0.853203781512605,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 183.2463725220932,
+      "member_macro_f1": [
+        0.8566224143254091,
+        0.8580163874281521,
+        0.8576640724993747,
+        0.8327818522940474,
+        0.82412432808967,
+        0.8471899899795493
+      ]
+    }
+  }
+}

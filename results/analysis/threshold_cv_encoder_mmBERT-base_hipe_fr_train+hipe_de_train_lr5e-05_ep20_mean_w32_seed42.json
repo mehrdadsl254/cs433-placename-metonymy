@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed42",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.7620035000000001,
+    0.7642755,
+    0.807288,
+    0.807288,
+    0.7642755
+  ],
+  "threshold_on_all_dev": 0.7642755,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9263565891472868,
+        "precision_literal": 0.9527326440177253,
+        "recall_literal": 0.9626865671641791,
+        "f1_literal": 0.9576837416481069,
+        "precision_metonymic": 0.7422680412371134,
+        "recall_metonymic": 0.6923076923076923,
+        "f1_metonymic": 0.7164179104477613,
+        "macro_f1": 0.8370508260479341
+      },
+      "cross_validated": {
+        "accuracy": 0.9250645994832042,
+        "precision_literal": 0.9486803519061584,
+        "recall_literal": 0.9656716417910448,
+        "f1_literal": 0.9571005917159764,
+        "precision_metonymic": 0.75,
+        "recall_metonymic": 0.6634615384615384,
+        "f1_metonymic": 0.7040816326530613,
+        "macro_f1": 0.8305911121845189
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.9098639455782312,
+        "precision_literal": 0.9534412955465587,
+        "recall_literal": 0.9401197604790419,
+        "f1_literal": 0.9467336683417085,
+        "precision_metonymic": 0.6808510638297872,
+        "recall_metonymic": 0.735632183908046,
+        "f1_metonymic": 0.7071823204419889,
+        "macro_f1": 0.8269579943918487
+      },
+      "cross_validated": {
+        "accuracy": 0.9217687074829932,
+        "precision_literal": 0.9504950495049505,
+        "recall_literal": 0.9580838323353293,
+        "f1_literal": 0.9542743538767395,
+        "precision_metonymic": 0.7469879518072289,
+        "recall_metonymic": 0.7126436781609196,
+        "f1_metonymic": 0.7294117647058824,
+        "macro_f1": 0.841843059291311
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8320044102198914,
+    "cross_validated": 0.836217085737915
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "system": "llm-8-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.0003372619394212961,
+  "shots": [
+    "hipe2020-v2.1:fr:GDL-1828-09-16-a-i0014:247-248",
+    "hipe2020-v2.1:fr:GDL-1938-10-03-a-i0027:828-829",
+    "hipe2020-v2.1:fr:EXP-1908-05-15-a-i0085:376-377",
+    "hipe2020-v2.1:fr:IMP-1928-02-20-a-i0091:697-701",
+    "hipe2020-v2.1:fr:GDL-1808-12-09-a-i0004:87-92",
+    "hipe2020-v2.1:fr:EXP-1968-05-07-a-i0151:6-8",
+    "hipe2020-v2.1:fr:GDL-1808-10-21-a-i0004:570-571",
+    "hipe2020-v2.1:fr:EXP-1948-12-13-a-i0153:690-691"
+  ],
+  "demonstrations": {
+    "k": 8,
+    "selection": "one fixed random set",
+    "metonymic": 1,
+    "languages": [
+      "fr"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.7157622739018088,
+      "precision_literal": 0.9828326180257511,
+      "recall_literal": 0.6835820895522388,
+      "f1_literal": 0.806338028169014,
+      "precision_metonymic": 0.3116883116883117,
+      "recall_metonymic": 0.9230769230769231,
+      "f1_metonymic": 0.4660194174757282,
+      "macro_f1": 0.6361787228223711,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "with_probability": 774,
+      "mean_label_mass": 0.9800575483136114,
+      "predict_seconds": 167.394,
+      "ms_per_mention": 216.27131782945736,
+      "mean_prompt_tokens": 1693.2687338501291,
+      "total_prompt_tokens": 1310590,
+      "total_completion_tokens": 3459,
+      "mean_reasoning_tokens": 0.6731266149870802,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 774,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

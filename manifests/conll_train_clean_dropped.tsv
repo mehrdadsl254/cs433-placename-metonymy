@@ -1,0 +1,301 @@
+id	target	reason
+conll_train_60	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_70	Sidek	metonymic, and the name is never a literal place in an English training file
+conll_train_114	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_148	Sabourin	metonymic, and the name is never a literal place in an English training file
+conll_train_154	Arafat	metonymic, and the name is never a literal place in an English training file
+conll_train_156	Reuters	metonymic, and the name is never a literal place in an English training file
+conll_train_160	Chechen Republic	metonymic, and the name is never a literal place in an English training file
+conll_train_192	AN	metonymic, and the name is never a literal place in an English training file
+conll_train_217	Rinaco Plus	metonymic, and the name is never a literal place in an English training file
+conll_train_224	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_238	Major	metonymic, and the name is never a literal place in an English training file
+conll_train_256	John Major	metonymic, and the name is never a literal place in an English training file
+conll_train_257	St. Matthew's	metonymic, and the name is never a literal place in an English training file
+conll_train_268	Foreign Affairs Department	metonymic, and the name is never a literal place in an English training file
+conll_train_308	Clarke	metonymic, and the name is never a literal place in an English training file
+conll_train_309	Cimicchi	metonymic, and the name is never a literal place in an English training file
+conll_train_383	Taipei	metonymic, and the name is never a literal place in an English training file
+conll_train_418	Sakakibara	metonymic, and the name is never a literal place in an English training file
+conll_train_422	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_427	Security Council	metonymic, and the name is never a literal place in an English training file
+conll_train_432	Bharatiya Janata Party	metonymic, and the name is never a literal place in an English training file
+conll_train_440	Alexis Blanc	metonymic, and the name is never a literal place in an English training file
+conll_train_483	MCI Communications Corporation	metonymic, and the name is never a literal place in an English training file
+conll_train_494	Moustapha Niasse	metonymic, and the name is never a literal place in an English training file
+conll_train_509	Carlos Ponce	metonymic, and the name is never a literal place in an English training file
+conll_train_531	Credit Suisse	metonymic, and the name is never a literal place in an English training file
+conll_train_541	Konstantin Chernyshev	metonymic, and the name is never a literal place in an English training file
+conll_train_559	Rashid	metonymic, and the name is never a literal place in an English training file
+conll_train_562	Victoria	metonymic, and the name is never a literal place in an English training file
+conll_train_571	Marlow	metonymic, and the name is never a literal place in an English training file
+conll_train_580	State Law and Order Restoration Council	metonymic, and the name is never a literal place in an English training file
+conll_train_581	Nihon Keizai Shimbun	metonymic, and the name is never a literal place in an English training file
+conll_train_582	NTT	metonymic, and the name is never a literal place in an English training file
+conll_train_622	National	metonymic, and the name is never a literal place in an English training file
+conll_train_625	European Union	metonymic, and the name is never a literal place in an English training file
+conll_train_640	House of Representatives	metonymic, and the name is never a literal place in an English training file
+conll_train_646	Cuo Dan	metonymic, and the name is never a literal place in an English training file
+conll_train_648	Institute of Policy Studies	metonymic, and the name is never a literal place in an English training file
+conll_train_649	Karin Kuster	metonymic, and the name is never a literal place in an English training file
+conll_train_691	Arafat	metonymic, and the name is never a literal place in an English training file
+conll_train_734	Padania	metonymic, and the name is never a literal place in an English training file
+conll_train_750	Whitewater	metonymic, and the name is never a literal place in an English training file
+conll_train_756	European Commission	metonymic, and the name is never a literal place in an English training file
+conll_train_781	Wales	metonymic, and the name is never a literal place in an English training file
+conll_train_787	PORTO	metonymic, and the name is never a literal place in an English training file
+conll_train_791	Economic Planning Agency	metonymic, and the name is never a literal place in an English training file
+conll_train_828	Honda Motor Co Ltd	metonymic, and the name is never a literal place in an English training file
+conll_train_829	Kenneth Clarke	metonymic, and the name is never a literal place in an English training file
+conll_train_862	SAN MARINO	metonymic, and the name is never a literal place in an English training file
+conll_train_864	Gatera	metonymic, and the name is never a literal place in an English training file
+conll_train_871	Karabuluts	metonymic, and the name is never a literal place in an English training file
+conll_train_891	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_920	S. Korea	metonymic, and the name is never a literal place in an English training file
+conll_train_951	House of Representatives	metonymic, and the name is never a literal place in an English training file
+conll_train_965	Italia	metonymic, and the name is never a literal place in an English training file
+conll_train_966	National Alliance	metonymic, and the name is never a literal place in an English training file
+conll_train_971	Osama el-Baz	metonymic, and the name is never a literal place in an English training file
+conll_train_974	Paul Justin	metonymic, and the name is never a literal place in an English training file
+conll_train_983	Crofts	metonymic, and the name is never a literal place in an English training file
+conll_train_1024	Movement for a Democratic Slovakia	metonymic, and the name is never a literal place in an English training file
+conll_train_1033	Reuters	metonymic, and the name is never a literal place in an English training file
+conll_train_1051	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_1092	Victoria	metonymic, and the name is never a literal place in an English training file
+conll_train_1122	Saxony	metonymic, and the name is never a literal place in an English training file
+conll_train_1133	Gaulieder	metonymic, and the name is never a literal place in an English training file
+conll_train_1143	Uzbekistan	metonymic, and the name is never a literal place in an English training file
+conll_train_1144	BBC	metonymic, and the name is never a literal place in an English training file
+conll_train_1146	Clarke	metonymic, and the name is never a literal place in an English training file
+conll_train_1163	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_1186	Mussolini	metonymic, and the name is never a literal place in an English training file
+conll_train_1225	NTT	metonymic, and the name is never a literal place in an English training file
+conll_train_1263	Grove	metonymic, and the name is never a literal place in an English training file
+conll_train_1265	Inge Kaul	metonymic, and the name is never a literal place in an English training file
+conll_train_1266	Wen Hui Bao	metonymic, and the name is never a literal place in an English training file
+conll_train_1277	Hyundai Heavy	metonymic, and the name is never a literal place in an English training file
+conll_train_1292	Shimer	metonymic, and the name is never a literal place in an English training file
+conll_train_1339	Eurotunnel	metonymic, and the name is never a literal place in an English training file
+conll_train_1359	Televisa	metonymic, and the name is never a literal place in an English training file
+conll_train_1371	Barrick	metonymic, and the name is never a literal place in an English training file
+conll_train_1411	Greenspan	metonymic, and the name is never a literal place in an English training file
+conll_train_1420	Mubarak	metonymic, and the name is never a literal place in an English training file
+conll_train_1443	Palestine Liberation Organisation	metonymic, and the name is never a literal place in an English training file
+conll_train_1449	World Trade Organisation	metonymic, and the name is never a literal place in an English training file
+conll_train_1460	Paul Crofts	metonymic, and the name is never a literal place in an English training file
+conll_train_1465	Dallas Cowboys	metonymic, and the name is never a literal place in an English training file
+conll_train_1478	NTT	metonymic, and the name is never a literal place in an English training file
+conll_train_1495	Veronica Brenner	metonymic, and the name is never a literal place in an English training file
+conll_train_1516	Arafat	metonymic, and the name is never a literal place in an English training file
+conll_train_1525	Colts	metonymic, and the name is never a literal place in an English training file
+conll_train_1527	Peters	metonymic, and the name is never a literal place in an English training file
+conll_train_1567	WALES	metonymic, and the name is never a literal place in an English training file
+conll_train_1591	Congo	metonymic, and the name is never a literal place in an English training file
+conll_train_1597	National University of Singapore	metonymic, and the name is never a literal place in an English training file
+conll_train_1601	BOJ	metonymic, and the name is never a literal place in an English training file
+conll_train_1614	Mickey Kantor	metonymic, and the name is never a literal place in an English training file
+conll_train_1628	Fraser	metonymic, and the name is never a literal place in an English training file
+conll_train_1642	EPA	metonymic, and the name is never a literal place in an English training file
+conll_train_1698	Federal Reserve	metonymic, and the name is never a literal place in an English training file
+conll_train_1735	Guenther Huber	metonymic, and the name is never a literal place in an English training file
+conll_train_1736	South Lebanon Army	metonymic, and the name is never a literal place in an English training file
+conll_train_1762	Rdainah	metonymic, and the name is never a literal place in an English training file
+conll_train_1764	Scalfaro	metonymic, and the name is never a literal place in an English training file
+conll_train_1781	Munich Re	metonymic, and the name is never a literal place in an English training file
+conll_train_1782	Tony	metonymic, and the name is never a literal place in an English training file
+conll_train_1784	Umar	metonymic, and the name is never a literal place in an English training file
+conll_train_1803	BOJ	metonymic, and the name is never a literal place in an English training file
+conll_train_1807	Gatera	metonymic, and the name is never a literal place in an English training file
+conll_train_1811	International Finance Bureau	metonymic, and the name is never a literal place in an English training file
+conll_train_1814	Meyers	metonymic, and the name is never a literal place in an English training file
+conll_train_1833	Wales	metonymic, and the name is never a literal place in an English training file
+conll_train_1834	New York Jets	metonymic, and the name is never a literal place in an English training file
+conll_train_1854	Congo	metonymic, and the name is never a literal place in an English training file
+conll_train_1895	Evelyne Leu	metonymic, and the name is never a literal place in an English training file
+conll_train_1904	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_1919	Sebastien Foucras	metonymic, and the name is never a literal place in an English training file
+conll_train_1932	Barrick	metonymic, and the name is never a literal place in an English training file
+conll_train_1946	Republika Srbska	metonymic, and the name is never a literal place in an English training file
+conll_train_1952	John Langmore	metonymic, and the name is never a literal place in an English training file
+conll_train_1955	CONGO	metonymic, and the name is never a literal place in an English training file
+conll_train_1995	FAROES	metonymic, and the name is never a literal place in an English training file
+conll_train_1996	Leszic Betcher	metonymic, and the name is never a literal place in an English training file
+conll_train_1997	Honda	metonymic, and the name is never a literal place in an English training file
+conll_train_2017	Yangon Institute of Technology	metonymic, and the name is never a literal place in an English training file
+conll_train_2022	Republic of Padania	metonymic, and the name is never a literal place in an English training file
+conll_train_2034	Dave MacEachern	metonymic, and the name is never a literal place in an English training file
+conll_train_2049	Pamela O'Neil	metonymic, and the name is never a literal place in an English training file
+conll_train_2093	Hisao Horinouchi	metonymic, and the name is never a literal place in an English training file
+conll_train_2119	Nats	metonymic, and the name is never a literal place in an English training file
+conll_train_2130	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_2131	Barrick	metonymic, and the name is never a literal place in an English training file
+conll_train_2132	Arafat	metonymic, and the name is never a literal place in an English training file
+conll_train_2139	Jim Bolger	metonymic, and the name is never a literal place in an English training file
+conll_train_2142	Faroe Islands	metonymic, and the name is never a literal place in an English training file
+conll_train_2156	Antonio Tartaglia	metonymic, and the name is never a literal place in an English training file
+conll_train_2168	General Assembly	metonymic, and the name is never a literal place in an English training file
+conll_train_2196	Reuters	metonymic, and the name is never a literal place in an English training file
+conll_train_2199	Taipei	metonymic, and the name is never a literal place in an English training file
+conll_train_2216	Derek da Cunha	metonymic, and the name is never a literal place in an English training file
+conll_train_2219	YIT	metonymic, and the name is never a literal place in an English training file
+conll_train_2223	Arafat	metonymic, and the name is never a literal place in an English training file
+conll_train_2243	Umar	metonymic, and the name is never a literal place in an English training file
+conll_train_2253	Munich Re	metonymic, and the name is never a literal place in an English training file
+conll_train_2267	Benito Mussolini	metonymic, and the name is never a literal place in an English training file
+conll_train_2271	Edwina Currie	metonymic, and the name is never a literal place in an English training file
+conll_train_2310	Horinouchi	metonymic, and the name is never a literal place in an English training file
+conll_train_2325	Norilsk	metonymic, and the name is never a literal place in an English training file
+conll_train_2359	Livshits	metonymic, and the name is never a literal place in an English training file
+conll_train_2423	Taisuke Tanaka	metonymic, and the name is never a literal place in an English training file
+conll_train_2458	Alexander Livshits	metonymic, and the name is never a literal place in an English training file
+conll_train_2468	Langmore	metonymic, and the name is never a literal place in an English training file
+conll_train_2472	Ponce	metonymic, and the name is never a literal place in an English training file
+conll_train_2490	Scalfaro	metonymic, and the name is never a literal place in an English training file
+conll_train_2499	Alessandra Mussolini	metonymic, and the name is never a literal place in an English training file
+conll_train_2520	League	metonymic, and the name is never a literal place in an English training file
+conll_train_2525	John Langmore	metonymic, and the name is never a literal place in an English training file
+conll_train_2554	Olympic Airways	metonymic, and the name is never a literal place in an English training file
+conll_train_2573	Nouakchott	metonymic, and the name is never a literal place in an English training file
+conll_train_2597	BOJ	metonymic, and the name is never a literal place in an English training file
+conll_train_2598	Republika Srpska	metonymic, and the name is never a literal place in an English training file
+conll_train_2600	YIT	metonymic, and the name is never a literal place in an English training file
+conll_train_2601	PLO	metonymic, and the name is never a literal place in an English training file
+conll_train_2618	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_2625	Aung San Suu Kyi	metonymic, and the name is never a literal place in an English training file
+conll_train_2627	Antoine Lahd	metonymic, and the name is never a literal place in an English training file
+conll_train_2634	Suharto	metonymic, and the name is never a literal place in an English training file
+conll_train_2667	Pierre Lueders	metonymic, and the name is never a literal place in an English training file
+conll_train_2766	Tauranaga	metonymic, and the name is never a literal place in an English training file
+conll_train_2777	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_2804	Kinshasa	metonymic, and the name is never a literal place in an English training file
+conll_train_2806	Bolger	metonymic, and the name is never a literal place in an English training file
+conll_train_2811	Hove	metonymic, and the name is never a literal place in an English training file
+conll_train_2834	Munich Re	metonymic, and the name is never a literal place in an English training file
+conll_train_2838	African Football Confederation	metonymic, and the name is never a literal place in an English training file
+conll_train_2841	Brian Shimer	metonymic, and the name is never a literal place in an English training file
+conll_train_2846	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_2854	Siti Hardianti Rukmana	metonymic, and the name is never a literal place in an English training file
+conll_train_2873	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_2880	Frantisek Gaulieder	metonymic, and the name is never a literal place in an English training file
+conll_train_2887	International Labour Organisation	metonymic, and the name is never a literal place in an English training file
+conll_train_2893	Supple	metonymic, and the name is never a literal place in an English training file
+conll_train_2899	Baruch Meyers	metonymic, and the name is never a literal place in an English training file
+conll_train_2901	State Law and Order Restoration Council	metonymic, and the name is never a literal place in an English training file
+conll_train_2917	Canada I	metonymic, and the name is never a literal place in an English training file
+conll_train_2929	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_2954	Gothenburg	metonymic, and the name is never a literal place in an English training file
+conll_train_2979	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_2994	TASR	metonymic, and the name is never a literal place in an English training file
+conll_train_2999	Jim Herberich	metonymic, and the name is never a literal place in an English training file
+conll_train_3007	Washington Redskins	metonymic, and the name is never a literal place in an English training file
+conll_train_3013	Commerce Ministry	metonymic, and the name is never a literal place in an English training file
+conll_train_3021	Mahammad Rashid	metonymic, and the name is never a literal place in an English training file
+conll_train_3033	Ahold NV	metonymic, and the name is never a literal place in an English training file
+conll_train_3038	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_3060	Paul Keating	metonymic, and the name is never a literal place in an English training file
+conll_train_3080	United Province	metonymic, and the name is never a literal place in an English training file
+conll_train_3089	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_3119	Lahd	metonymic, and the name is never a literal place in an English training file
+conll_train_3120	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_3127	Koram Bank	metonymic, and the name is never a literal place in an English training file
+conll_train_3130	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_3186	Lahd	metonymic, and the name is never a literal place in an English training file
+conll_train_3215	Bosnian-Croat Federation	metonymic, and the name is never a literal place in an English training file
+conll_train_3255	John Major	metonymic, and the name is never a literal place in an English training file
+conll_train_3260	League	metonymic, and the name is never a literal place in an English training file
+conll_train_3296	Laurie Brereton	metonymic, and the name is never a literal place in an English training file
+conll_train_3315	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_3356	PLO	metonymic, and the name is never a literal place in an English training file
+conll_train_3360	Northern League	metonymic, and the name is never a literal place in an English training file
+conll_train_3377	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_3379	Gaulieder	metonymic, and the name is never a literal place in an English training file
+conll_train_3380	Mines and Energy Ministry	metonymic, and the name is never a literal place in an English training file
+conll_train_3390	Wales	metonymic, and the name is never a literal place in an English training file
+conll_train_3431	Alan Greenspan	metonymic, and the name is never a literal place in an English training file
+conll_train_3444	Vladimir Meciar	metonymic, and the name is never a literal place in an English training file
+conll_train_3456	Gladishiva	metonymic, and the name is never a literal place in an English training file
+conll_train_3459	John Vance Langmore	metonymic, and the name is never a literal place in an English training file
+conll_train_3462	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_3507	Griqualand West	metonymic, and the name is never a literal place in an English training file
+conll_train_3534	Hintsa	metonymic, and the name is never a literal place in an English training file
+conll_train_3575	Bossi	metonymic, and the name is never a literal place in an English training file
+conll_train_3595	Camelot	metonymic, and the name is never a literal place in an English training file
+conll_train_3601	BOJ	metonymic, and the name is never a literal place in an English training file
+conll_train_3603	Ignacio Olascoaga Mugica	metonymic, and the name is never a literal place in an English training file
+conll_train_3620	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_3627	Bossi	metonymic, and the name is never a literal place in an English training file
+conll_train_3637	Norilsk	metonymic, and the name is never a literal place in an English training file
+conll_train_3647	Uzbekistan	metonymic, and the name is never a literal place in an English training file
+conll_train_3656	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_3682	San Marino	metonymic, and the name is never a literal place in an English training file
+conll_train_3744	Barrick	metonymic, and the name is never a literal place in an English training file
+conll_train_3750	Stefano Cimicchi	metonymic, and the name is never a literal place in an English training file
+conll_train_3757	Tan	metonymic, and the name is never a literal place in an English training file
+conll_train_3767	BBC	metonymic, and the name is never a literal place in an English training file
+conll_train_3772	Son Sen	metonymic, and the name is never a literal place in an English training file
+conll_train_3778	Yasuhito Kawashima	metonymic, and the name is never a literal place in an English training file
+conll_train_3794	BOJ	metonymic, and the name is never a literal place in an English training file
+conll_train_3828	Barrick	metonymic, and the name is never a literal place in an English training file
+conll_train_3856	Mr Yen	metonymic, and the name is never a literal place in an English training file
+conll_train_3861	SAN MARINO	metonymic, and the name is never a literal place in an English training file
+conll_train_3882	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_3883	S. Korea	metonymic, and the name is never a literal place in an English training file
+conll_train_3885	Nukaya	metonymic, and the name is never a literal place in an English training file
+conll_train_3916	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_3930	SLA	metonymic, and the name is never a literal place in an English training file
+conll_train_3938	San Marino	metonymic, and the name is never a literal place in an English training file
+conll_train_3960	Umberto Bossi	metonymic, and the name is never a literal place in an English training file
+conll_train_4002	Bill Jordan	metonymic, and the name is never a literal place in an English training file
+conll_train_4014	Garrett Hines	metonymic, and the name is never a literal place in an English training file
+conll_train_4018	Ahold	metonymic, and the name is never a literal place in an English training file
+conll_train_4037	Matsushita	metonymic, and the name is never a literal place in an English training file
+conll_train_4078	Supple	metonymic, and the name is never a literal place in an English training file
+conll_train_4091	GRIQUALAND WEST	metonymic, and the name is never a literal place in an English training file
+conll_train_4110	Uttar Pradesh	metonymic, and the name is never a literal place in an English training file
+conll_train_4126	SLORC	metonymic, and the name is never a literal place in an English training file
+conll_train_4136	Randy Jones	metonymic, and the name is never a literal place in an English training file
+conll_train_4155	NTT	metonymic, and the name is never a literal place in an English training file
+conll_train_4169	Nippon Telegraph and Telephone Corp	metonymic, and the name is never a literal place in an English training file
+conll_train_4190	Halverson	metonymic, and the name is never a literal place in an English training file
+conll_train_4203	Kesers	metonymic, and the name is never a literal place in an English training file
+conll_train_4216	Wall St	metonymic, and the name is never a literal place in an English training file
+conll_train_4222	Reuters	metonymic, and the name is never a literal place in an English training file
+conll_train_4233	Tan Kong Yam	metonymic, and the name is never a literal place in an English training file
+conll_train_4290	Bosnia-Hercegovina	metonymic, and the name is never a literal place in an English training file
+conll_train_4320	International Confederation of Free Trade Unions	metonymic, and the name is never a literal place in an English training file
+conll_train_4334	Kinshasa	metonymic, and the name is never a literal place in an English training file
+conll_train_4342	SLA	metonymic, and the name is never a literal place in an English training file
+conll_train_4353	Scalfaro	metonymic, and the name is never a literal place in an English training file
+conll_train_4355	Burns	metonymic, and the name is never a literal place in an English training file
+conll_train_4372	Nelson Mandela	metonymic, and the name is never a literal place in an English training file
+conll_train_4399	Krasnoyarsk	metonymic, and the name is never a literal place in an English training file
+conll_train_4492	Bre-X	metonymic, and the name is never a literal place in an English training file
+conll_train_4494	Diouf	metonymic, and the name is never a literal place in an English training file
+conll_train_4497	Tunbridge Wells	metonymic, and the name is never a literal place in an English training file
+conll_train_4503	Reuters	metonymic, and the name is never a literal place in an English training file
+conll_train_4508	Jim Harbaugh	metonymic, and the name is never a literal place in an English training file
+conll_train_4510	United Nations	metonymic, and the name is never a literal place in an English training file
+conll_train_4520	Supple	metonymic, and the name is never a literal place in an English training file
+conll_train_4525	Clarke	metonymic, and the name is never a literal place in an English training file
+conll_train_4535	Republika Srbska	metonymic, and the name is never a literal place in an English training file
+conll_train_4546	Netanyahu	metonymic, and the name is never a literal place in an English training file
+conll_train_4549	Desmond Supple	metonymic, and the name is never a literal place in an English training file
+conll_train_4597	Boutros-Ghali	metonymic, and the name is never a literal place in an English training file
+conll_train_4602	Boutros-Ghali	metonymic, and the name is never a literal place in an English training file
+conll_train_4614	Foucras	metonymic, and the name is never a literal place in an English training file
+conll_train_4621	Michael Grove	metonymic, and the name is never a literal place in an English training file
+conll_train_4637	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_4645	Uzbekistan	metonymic, and the name is never a literal place in an English training file
+conll_train_4649	Sakakibara	metonymic, and the name is never a literal place in an English training file
+conll_train_4743	Netanyahu	metonymic, and the name is never a literal place in an English training file
+conll_train_4754	Eagles	metonymic, and the name is never a literal place in an English training file
+conll_train_4759	Victoria	metonymic, and the name is never a literal place in an English training file
+conll_train_4771	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_4791	Wales	metonymic, and the name is never a literal place in an English training file
+conll_train_4816	Eagles	metonymic, and the name is never a literal place in an English training file
+conll_train_4839	West Indies	metonymic, and the name is never a literal place in an English training file
+conll_train_4846	EPA	metonymic, and the name is never a literal place in an English training file
+conll_train_4857	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_4942	Jeff Bean	metonymic, and the name is never a literal place in an English training file
+conll_train_4946	WTO	metonymic, and the name is never a literal place in an English training file
+conll_train_4959	Croatia-Yugoslavia	metonymic, and the name is never a literal place in an English training file

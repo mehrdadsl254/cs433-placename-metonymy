@@ -1,0 +1,47 @@
+{
+  "model": "zai-org/GLM-5.3-Flash",
+  "backend": "api",
+  "dev": "hipe_de_dev",
+  "context": "window",
+  "eval": [],
+  "final_test": [],
+  "train": [
+    "hipe_de_train"
+  ],
+  "shots": 16,
+  "shot_selection": "similar",
+  "shot_balance": "half",
+  "definition": "narrow",
+  "base_rate_from": null,
+  "seed": 42,
+  "max_words": 64,
+  "shot_max_words": null,
+  "batch_size": 4,
+  "dtype": "auto",
+  "device": "auto",
+  "data_dir": null,
+  "run_name": "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_seed42",
+  "output_dir": null,
+  "overwrite": true,
+  "dry_run": false,
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "api_key_file": "~/.rcp_api_key",
+  "api_cache": "logs/api_cache/llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_w64_seed42.jsonl",
+  "max_answer_tokens": 2048,
+  "retry_cut_off": 8192,
+  "reasoning_effort": null,
+  "api_extra": {},
+  "instructions": "Instruction: Classify the marked place name as literal or metonymic.\nDefinitions:\nliteral = the place itself: a territory, town, street, building or facility, including where something is, happens, comes from or goes, and the country or town as a whole (its situation, landscape or borders), a nationality label, or a place inside a title;\nmetonymic = the name stands for an organisation: mostly the state as a political, diplomatic or military actor (its government, administration, army or diplomats, for instance a country that decides, negotiates, signs, or is a party to a treaty or a war), or a sports team; or the name stands for another place, such as its station or airport.",
+  "run_info": {
+    "time": "2026-11-26 20:51:36",
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-42-generic-x86_64-with-glibc2.39",
+    "machine": "dhlabsrv1",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  },
+  "data_md5": {
+    "hipe_de_train": "d9938bafea1b90643d25c625e2b93cc5",
+    "hipe_de_dev": "5159207669893bef6db01c6ade18d2c8"
+  }
+}

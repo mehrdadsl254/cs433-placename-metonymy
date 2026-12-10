@@ -1,0 +1,104 @@
+[
+  {
+    "set": "hipe_fr_dev",
+    "from": 32,
+    "to": 64,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0106,
+    "low": -0.0256,
+    "high": 0.0444,
+    "share_better": 0.696,
+    "interval_excludes_zero": false
+  },
+  {
+    "set": "hipe_fr_dev",
+    "from": 32,
+    "to": 128,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0175,
+    "low": 0.0029,
+    "high": 0.0307,
+    "share_better": 0.988,
+    "interval_excludes_zero": true
+  },
+  {
+    "set": "hipe_fr_dev",
+    "from": 64,
+    "to": 128,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0069,
+    "low": -0.0286,
+    "high": 0.0426,
+    "share_better": 0.684,
+    "interval_excludes_zero": false
+  },
+  {
+    "set": "hipe_de_dev",
+    "from": 32,
+    "to": 64,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0047,
+    "low": -0.015,
+    "high": 0.0443,
+    "share_better": 0.641,
+    "interval_excludes_zero": false
+  },
+  {
+    "set": "hipe_de_dev",
+    "from": 32,
+    "to": 128,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0145,
+    "low": -0.0023,
+    "high": 0.0405,
+    "share_better": 0.949,
+    "interval_excludes_zero": false
+  },
+  {
+    "set": "hipe_de_dev",
+    "from": 64,
+    "to": 128,
+    "seeds": [
+      42,
+      123,
+      456,
+      789,
+      2025
+    ],
+    "difference": 0.0098,
+    "low": -0.0258,
+    "high": 0.0264,
+    "share_better": 0.758,
+    "interval_excludes_zero": false
+  }
+]

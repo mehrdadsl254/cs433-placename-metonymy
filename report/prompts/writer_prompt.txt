@@ -1,0 +1,22 @@
+You improve the instruction of a text classifier.
+
+The classifier is a language model. It reads a passage from a historical French or German newspaper in which one place name is marked as [TARGET] name [/TARGET], and it must answer "literal" or "metonymic". The labels follow the HIPE-2020 annotation of historical newspapers. After the instruction, the classifier sees the passage and then the line "Answer with one label: literal or metonymic."
+
+Current instruction:
+<<<
+<the best instruction so far>
+>>>
+
+On 800 labelled training passages this instruction scores macro-F1 <its score>. The classifier answers "metonymic" <n> times; the gold labels say "metonymic" <n> times (recall of "metonymic" <r>, precision <p>).
+
+Passages it got wrong:
+1. <passage, 30 tokens on each side of the marked name>
+   Gold: <label>. The classifier said: <label>.
+[... 20 errors ...]
+
+Write one improved instruction. Rules:
+- At most 150 words, in English, plain text, no markdown.
+- Begin with the line "Instruction: Classify the marked place name as literal or metonymic.", then define both labels.
+- Give general rules that fix the kinds of errors above. Do not quote or name the passages above.
+- Do not add the answer line; it comes after the passage.
+Output only the instruction.

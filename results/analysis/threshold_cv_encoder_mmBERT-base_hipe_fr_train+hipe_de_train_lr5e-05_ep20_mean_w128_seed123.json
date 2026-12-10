@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w128_seed123",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.944993,
+    0.8740155000000001,
+    0.8723675,
+    0.8740155000000001,
+    0.8740155000000001
+  ],
+  "threshold_on_all_dev": 0.8740155000000001,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9418604651162791,
+        "precision_literal": 0.9643387815750372,
+        "recall_literal": 0.9686567164179104,
+        "f1_literal": 0.9664929262844378,
+        "precision_metonymic": 0.7920792079207921,
+        "recall_metonymic": 0.7692307692307693,
+        "f1_metonymic": 0.7804878048780488,
+        "macro_f1": 0.8734903655812434
+      },
+      "cross_validated": {
+        "accuracy": 0.9470284237726099,
+        "precision_literal": 0.9618208516886931,
+        "recall_literal": 0.9776119402985075,
+        "f1_literal": 0.9696521095484826,
+        "precision_metonymic": 0.8387096774193549,
+        "recall_metonymic": 0.75,
+        "f1_metonymic": 0.7918781725888324,
+        "macro_f1": 0.8807651410686574
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.8979591836734694,
+        "precision_literal": 0.9332023575638507,
+        "recall_literal": 0.9481037924151696,
+        "f1_literal": 0.9405940594059407,
+        "precision_metonymic": 0.6708860759493671,
+        "recall_metonymic": 0.6091954022988506,
+        "f1_metonymic": 0.6385542168674698,
+        "macro_f1": 0.7895741381367052
+      },
+      "cross_validated": {
+        "accuracy": 0.9081632653061225,
+        "precision_literal": 0.9323017408123792,
+        "recall_literal": 0.9620758483033932,
+        "f1_literal": 0.9469548133595285,
+        "precision_metonymic": 0.7323943661971831,
+        "recall_metonymic": 0.5977011494252874,
+        "f1_metonymic": 0.6582278481012659,
+        "macro_f1": 0.8025913307303971
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8315322518589743,
+    "cross_validated": 0.8416782358995273
+  }
+}

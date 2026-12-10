@@ -1,0 +1,60 @@
+{
+  "system": "llm-8-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.00030805799178779125,
+  "shots": [
+    "hipe2020-v2.1:de:NZZ-1878-02-06-b-p0001:70-71",
+    "hipe2020-v2.1:de:NZZ-1798-09-22-a-p0001:220-221",
+    "hipe2020-v2.1:de:NZZ-1898-06-10-c-p0001:1828-1829",
+    "hipe2020-v2.1:de:NZZ-1878-08-18-a-p0002:344-345",
+    "hipe2020-v2.1:de:luxwort-1878-11-27-a-i0006:2-5",
+    "hipe2020-v2.1:de:NZZ-1878-08-23-b-p0001:309-310",
+    "hipe2020-v2.1:de:NZZ-1908-10-08-b-p0001:1304-1305",
+    "hipe2020-v2.1:de:NZZ-1828-09-24-a-p0003:243-245"
+  ],
+  "demonstrations": {
+    "k": 8,
+    "selection": "one fixed random set",
+    "metonymic": 4,
+    "languages": [
+      "de"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.7346938775510204,
+      "precision_literal": 0.96,
+      "recall_literal": 0.718562874251497,
+      "f1_literal": 0.8219178082191781,
+      "precision_metonymic": 0.3380281690140845,
+      "recall_metonymic": 0.8275862068965517,
+      "f1_metonymic": 0.48000000000000004,
+      "macro_f1": 0.6509589041095891,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "with_probability": 588,
+      "mean_label_mass": 0.9761132005794135,
+      "predict_seconds": 196.085,
+      "ms_per_mention": 333.4778911564626,
+      "mean_prompt_tokens": 1884.1360544217687,
+      "total_prompt_tokens": 1107872,
+      "total_completion_tokens": 3281,
+      "mean_reasoning_tokens": 1.8554421768707483,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 588,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "system": "llm-zero-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.0002734831068664789,
+  "shots": [],
+  "demonstrations": {
+    "k": 0,
+    "selection": "one fixed random set",
+    "metonymic": 0,
+    "languages": []
+  },
+  "context": "window, up to 64 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.8410852713178295,
+      "precision_literal": 0.8656914893617021,
+      "recall_literal": 0.9716417910447761,
+      "f1_literal": 0.9156118143459916,
+      "precision_metonymic": 0.0,
+      "recall_metonymic": 0.0,
+      "f1_metonymic": 0.0,
+      "macro_f1": 0.4578059071729958,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "invalid": 15,
+      "cut_off": 0,
+      "asked_again_after_cut_off": 0,
+      "with_probability": 759,
+      "mean_label_mass": 0.9474265106006264,
+      "predict_seconds": 110.33200000000001,
+      "ms_per_mention": 142.54780361757108,
+      "mean_prompt_tokens": 287.7596899224806,
+      "total_prompt_tokens": 222726,
+      "total_completion_tokens": 3175,
+      "mean_reasoning_tokens": 0.0,
+      "models_returned": [
+        "xlr8harder/talkie-1930-13b-it-tf"
+      ]
+    }
+  },
+  "new_api_calls": 774,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 16,
+  "retry_cut_off_tokens": null,
+  "extra_request_fields": {}
+}

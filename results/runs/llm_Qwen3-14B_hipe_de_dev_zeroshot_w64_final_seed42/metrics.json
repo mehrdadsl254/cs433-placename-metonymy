@@ -1,0 +1,73 @@
+{
+  "system": "llm-zero-shot",
+  "mode": "full-label scoring (one forward pass per label, no generation)",
+  "load_seconds": 12.116890571080148,
+  "shots": [],
+  "demonstrations": {
+    "k": 0,
+    "selection": "one fixed random set",
+    "metonymic": 0,
+    "languages": []
+  },
+  "context": "window, up to 64 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.7602040816326531,
+      "precision_literal": 0.9368932038834952,
+      "recall_literal": 0.7704590818363274,
+      "f1_literal": 0.845564074479737,
+      "precision_metonymic": 0.3465909090909091,
+      "recall_metonymic": 0.7011494252873564,
+      "f1_metonymic": 0.46387832699619774,
+      "macro_f1": 0.6547212007379674,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 64.14996628696099,
+      "ms_per_mention": 109.09858212068195,
+      "mean_prompt_tokens": 311.3061224489796,
+      "total_prompt_tokens": 183048,
+      "mean_label_mass": 0.9998158540238028,
+      "min_label_mass": 0.9771037388928655
+    },
+    "hipe_de_test": {
+      "accuracy": 0.7008403361344537,
+      "precision_literal": 0.9141274238227147,
+      "recall_literal": 0.6918238993710691,
+      "f1_literal": 0.7875894988066826,
+      "precision_metonymic": 0.3717948717948718,
+      "recall_metonymic": 0.7372881355932204,
+      "f1_metonymic": 0.4943181818181818,
+      "macro_f1": 0.6409538403124322,
+      "mentions": 595,
+      "metonymic": 118,
+      "final_test": true,
+      "predict_seconds": 64.88217038288713,
+      "ms_per_mention": 109.04566450905399,
+      "mean_prompt_tokens": 311.0201680672269,
+      "total_prompt_tokens": 185057,
+      "mean_label_mass": 0.9999307340540724,
+      "min_label_mass": 0.9934996359155683
+    }
+  },
+  "backend": "hf",
+  "dtype": "float16",
+  "parameters": 14768307200,
+  "chat_template": true,
+  "model_commit": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "label_tokens": [
+    [
+      "literal"
+    ],
+    [
+      "met",
+      "onym",
+      "ic"
+    ]
+  ],
+  "peak_memory_mb": 28628.26171875,
+  "device": "NVIDIA L40S"
+}

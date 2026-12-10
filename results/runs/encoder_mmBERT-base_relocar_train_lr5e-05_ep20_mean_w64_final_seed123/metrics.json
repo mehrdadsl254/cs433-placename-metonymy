@@ -1,0 +1,155 @@
+{
+  "system": "encoder-finetuned",
+  "representation": "mean",
+  "context": "window, up to 64 tokens each side",
+  "source_tag": false,
+  "masked_train_passages": 0,
+  "dataset_heads": null,
+  "init_from": "results/runs/encoder_mmBERT-base_relocar_train_lr5e-05_ep20_mean_w64_seed123/model.pt",
+  "init_from_run": "encoder_mmBERT-base_relocar_train_lr5e-05_ep20_mean_w64_seed123",
+  "predict_only": true,
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.48221717388228036,
+      "dev_macro_f1": 0.805120775170374,
+      "train_seconds": 2.5949755660258234,
+      "skipped_steps": 4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14287566266615281,
+      "dev_macro_f1": 0.6727314284374715,
+      "train_seconds": 2.459094380028546,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.07473781257056433,
+      "dev_macro_f1": 0.7532873550880206,
+      "train_seconds": 2.4671540576964617,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0326289001163373,
+      "dev_macro_f1": 0.6874097046699053,
+      "train_seconds": 2.455187401268631,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.029902897805531018,
+      "dev_macro_f1": 0.7634422253432465,
+      "train_seconds": 2.4588626800104976,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02661480332623493,
+      "dev_macro_f1": 0.7048568757307825,
+      "train_seconds": 2.464669156819582,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.02132358686481673,
+      "dev_macro_f1": 0.690189466923571,
+      "train_seconds": 2.4582491908222437,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 24.362201835028827,
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9121447028423773,
+      "precision_literal": 0.963076923076923,
+      "recall_literal": 0.9343283582089552,
+      "f1_literal": 0.9484848484848485,
+      "precision_metonymic": 0.6451612903225806,
+      "recall_metonymic": 0.7692307692307693,
+      "f1_metonymic": 0.7017543859649122,
+      "macro_f1": 0.8251196172248804,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 0.6804816476069391,
+      "ms_per_mention": 0.8791752553061228
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8724489795918368,
+      "precision_literal": 0.9570815450643777,
+      "recall_literal": 0.8902195608782435,
+      "f1_literal": 0.922440537745605,
+      "precision_metonymic": 0.5491803278688525,
+      "recall_metonymic": 0.7701149425287356,
+      "f1_metonymic": 0.6411483253588516,
+      "macro_f1": 0.7817944315522283,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 0.4643126386217773,
+      "ms_per_mention": 0.7896473445948593
+    },
+    "hipe_fr_test": {
+      "accuracy": 0.9121779859484778,
+      "precision_literal": 0.9453333333333334,
+      "recall_literal": 0.9542395693135935,
+      "f1_literal": 0.9497655726724714,
+      "precision_metonymic": 0.6730769230769231,
+      "recall_metonymic": 0.6306306306306306,
+      "f1_metonymic": 0.6511627906976745,
+      "macro_f1": 0.8004641816850729,
+      "mentions": 854,
+      "metonymic": 111,
+      "final_test": true,
+      "predict_seconds": 0.5523974597454071,
+      "ms_per_mention": 0.6468354329571512
+    },
+    "hipe_de_test": {
+      "accuracy": 0.8739495798319328,
+      "precision_literal": 0.9610091743119266,
+      "recall_literal": 0.8784067085953878,
+      "f1_literal": 0.9178532311062431,
+      "precision_metonymic": 0.6352201257861635,
+      "recall_metonymic": 0.8559322033898306,
+      "f1_metonymic": 0.7292418772563177,
+      "macro_f1": 0.8235475541812805,
+      "mentions": 595,
+      "metonymic": 118,
+      "final_test": true,
+      "predict_seconds": 0.45382483629509807,
+      "ms_per_mention": 0.7627308173026858
+    }
+  },
+  "peak_memory_mb": 1768.306640625,
+  "device": "NVIDIA L40S",
+  "fp16": true,
+  "parameters": {
+    "total": 306941186,
+    "trainable": 306941186
+  },
+  "tokens": {
+    "hipe_fr_dev": {
+      "mean": 150.37209302325581,
+      "max": 203,
+      "context_cut": 0
+    },
+    "hipe_de_dev": {
+      "mean": 170.83503401360545,
+      "max": 245,
+      "context_cut": 0
+    },
+    "hipe_fr_test": {
+      "mean": 152.01639344262296,
+      "max": 185,
+      "context_cut": 0
+    },
+    "hipe_de_test": {
+      "mean": 168.88571428571427,
+      "max": 212,
+      "context_cut": 0
+    }
+  }
+}

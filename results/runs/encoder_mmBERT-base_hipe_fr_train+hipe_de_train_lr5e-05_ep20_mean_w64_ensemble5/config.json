@@ -1,0 +1,18 @@
+{
+  "run_name": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_ensemble5",
+  "members": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed456",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed789",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed2025"
+  ],
+  "run_info": {
+    "time": "2026-11-29 12:36:41",
+    "python": "3.12.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "Mehrdads-MacBook-Air.local",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  }
+}

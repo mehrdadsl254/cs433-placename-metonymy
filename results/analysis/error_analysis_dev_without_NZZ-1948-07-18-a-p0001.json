@@ -1,0 +1,806 @@
+{
+  "mmbert": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed456",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed789",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed2025"
+  ],
+  "runs": [
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_fr_dev_zeroshot_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_zeroshot_retry8192_w64_seed42",
+    "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_seed42",
+    "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_seed42"
+  ],
+  "without": "NZZ-1948-07-18-a-p0001",
+  "sets": {
+    "hipe_de_dev": {
+      "mentions": 525,
+      "metonymic": 48,
+      "mmbert_systematic_errors": 24,
+      "mmbert_seed_noise": 42,
+      "slices": {
+        "all": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 24.8,
+            "false_positives": 19.6,
+            "invalid": 0.0,
+            "predicted_metonymic": 44.4,
+            "recall": 0.5166666666666667,
+            "false_positive_rate": 0.04109014675052411
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 43.0,
+            "false_positives": 57.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 100.0,
+            "recall": 0.8958333333333334,
+            "false_positive_rate": 0.11949685534591195
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 31.0,
+            "false_positives": 44.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 75.0,
+            "recall": 0.6458333333333334,
+            "false_positive_rate": 0.09224318658280922
+          },
+          "GLM_zeroshot": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 40.0,
+            "false_positives": 52.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 92.0,
+            "recall": 0.8333333333333334,
+            "false_positive_rate": 0.1090146750524109
+          },
+          "GLM_k16sim": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 31.0,
+            "false_positives": 53.0,
+            "invalid": 11.0,
+            "predicted_metonymic": 84.0,
+            "recall": 0.6458333333333334,
+            "false_positive_rate": 0.1111111111111111
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 48.0,
+            "literal": 477.0,
+            "found": 29.0,
+            "false_positives": 23.0,
+            "invalid": 11.0,
+            "predicted_metonymic": 52.0,
+            "recall": 0.6041666666666666,
+            "false_positive_rate": 0.04821802935010482
+          }
+        },
+        "metonymic-org": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 23.8,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 23.8,
+            "recall": 0.6611111111111111,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 31.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 31.0,
+            "recall": 0.8611111111111112,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 29.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 29.0,
+            "recall": 0.8055555555555556,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 30.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 30.0,
+            "recall": 0.8333333333333334,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 28.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 28.0,
+            "recall": 0.7777777777777778,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 36.0,
+            "literal": 0.0,
+            "found": 27.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 27.0,
+            "recall": 0.75,
+            "false_positive_rate": null
+          }
+        },
+        "metonymic-loc": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 0.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 0.0,
+            "recall": 0.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 11.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 11.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 0.09090909090909091,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 9.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 9.0,
+            "recall": 0.8181818181818182,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 2.0,
+            "recall": 0.18181818181818182,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 11.0,
+            "literal": 0.0,
+            "found": 2.0,
+            "false_positives": 0.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 2.0,
+            "recall": 0.18181818181818182,
+            "false_positive_rate": null
+          }
+        },
+        "metonymic-other": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_zeroshot": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 1.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 1.0,
+            "literal": 0.0,
+            "found": 0.0,
+            "false_positives": 0.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 0.0,
+            "recall": 0.0,
+            "false_positive_rate": null
+          }
+        },
+        "before 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 9.0,
+            "false_positives": 10.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 19.8,
+            "recall": 0.6,
+            "false_positive_rate": 0.0432
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 12.0,
+            "false_positives": 34.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 46.0,
+            "recall": 0.8,
+            "false_positive_rate": 0.136
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 11.0,
+            "false_positives": 26.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 37.0,
+            "recall": 0.7333333333333333,
+            "false_positive_rate": 0.104
+          },
+          "GLM_zeroshot": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 10.0,
+            "false_positives": 33.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 43.0,
+            "recall": 0.6666666666666666,
+            "false_positive_rate": 0.132
+          },
+          "GLM_k16sim": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 9.0,
+            "false_positives": 30.0,
+            "invalid": 9.0,
+            "predicted_metonymic": 39.0,
+            "recall": 0.6,
+            "false_positive_rate": 0.12
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 15.0,
+            "literal": 250.0,
+            "found": 7.0,
+            "false_positives": 14.0,
+            "invalid": 7.0,
+            "predicted_metonymic": 21.0,
+            "recall": 0.4666666666666667,
+            "false_positive_rate": 0.056
+          }
+        },
+        "from 1900": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 15.8,
+            "false_positives": 8.8,
+            "invalid": 0.0,
+            "predicted_metonymic": 24.6,
+            "recall": 0.4787878787878788,
+            "false_positive_rate": 0.03876651982378855
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 31.0,
+            "false_positives": 23.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 54.0,
+            "recall": 0.9393939393939394,
+            "false_positive_rate": 0.1013215859030837
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 20.0,
+            "false_positives": 18.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 38.0,
+            "recall": 0.6060606060606061,
+            "false_positive_rate": 0.07929515418502203
+          },
+          "GLM_zeroshot": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 30.0,
+            "false_positives": 19.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 49.0,
+            "recall": 0.9090909090909091,
+            "false_positive_rate": 0.08370044052863436
+          },
+          "GLM_k16sim": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 22.0,
+            "false_positives": 23.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 45.0,
+            "recall": 0.6666666666666666,
+            "false_positive_rate": 0.1013215859030837
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 33.0,
+            "literal": 227.0,
+            "found": 22.0,
+            "false_positives": 9.0,
+            "invalid": 4.0,
+            "predicted_metonymic": 31.0,
+            "recall": 0.6666666666666666,
+            "false_positive_rate": 0.039647577092511016
+          }
+        },
+        "name seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 17.8,
+            "false_positives": 15.2,
+            "invalid": 0.0,
+            "predicted_metonymic": 33.0,
+            "recall": 0.6137931034482759,
+            "false_positive_rate": 0.06523605150214593
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 25.0,
+            "false_positives": 36.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 61.0,
+            "recall": 0.8620689655172413,
+            "false_positive_rate": 0.15450643776824036
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 20.0,
+            "false_positives": 29.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 49.0,
+            "recall": 0.6896551724137931,
+            "false_positive_rate": 0.12446351931330472
+          },
+          "GLM_zeroshot": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 25.0,
+            "false_positives": 31.0,
+            "invalid": 2.0,
+            "predicted_metonymic": 56.0,
+            "recall": 0.8620689655172413,
+            "false_positive_rate": 0.13304721030042918
+          },
+          "GLM_k16sim": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 21.0,
+            "false_positives": 33.0,
+            "invalid": 7.0,
+            "predicted_metonymic": 54.0,
+            "recall": 0.7241379310344828,
+            "false_positive_rate": 0.14163090128755365
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 29.0,
+            "literal": 233.0,
+            "found": 18.0,
+            "false_positives": 12.0,
+            "invalid": 8.0,
+            "predicted_metonymic": 30.0,
+            "recall": 0.6206896551724138,
+            "false_positive_rate": 0.05150214592274678
+          }
+        },
+        "name not seen in train": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 7.0,
+            "false_positives": 4.4,
+            "invalid": 0.0,
+            "predicted_metonymic": 11.4,
+            "recall": 0.3684210526315789,
+            "false_positive_rate": 0.018032786885245903
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 18.0,
+            "false_positives": 21.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 39.0,
+            "recall": 0.9473684210526315,
+            "false_positive_rate": 0.0860655737704918
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 11.0,
+            "false_positives": 15.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 26.0,
+            "recall": 0.5789473684210527,
+            "false_positive_rate": 0.06147540983606557
+          },
+          "GLM_zeroshot": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 15.0,
+            "false_positives": 21.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 36.0,
+            "recall": 0.7894736842105263,
+            "false_positive_rate": 0.0860655737704918
+          },
+          "GLM_k16sim": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 10.0,
+            "false_positives": 20.0,
+            "invalid": 4.0,
+            "predicted_metonymic": 30.0,
+            "recall": 0.5263157894736842,
+            "false_positive_rate": 0.08196721311475409
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 19.0,
+            "literal": 244.0,
+            "found": 11.0,
+            "false_positives": 11.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 22.0,
+            "recall": 0.5789473684210527,
+            "false_positive_rate": 0.045081967213114756
+          }
+        },
+        "country or capital": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 13.6,
+            "false_positives": 11.4,
+            "invalid": 0.0,
+            "predicted_metonymic": 25.0,
+            "recall": 0.6799999999999999,
+            "false_positive_rate": 0.10178571428571428
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 16.0,
+            "false_positives": 24.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 40.0,
+            "recall": 0.8,
+            "false_positive_rate": 0.21428571428571427
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 15.0,
+            "false_positives": 18.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 33.0,
+            "recall": 0.75,
+            "false_positive_rate": 0.16071428571428573
+          },
+          "GLM_zeroshot": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 16.0,
+            "false_positives": 16.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 32.0,
+            "recall": 0.8,
+            "false_positive_rate": 0.14285714285714285
+          },
+          "GLM_k16sim": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 15.0,
+            "false_positives": 22.0,
+            "invalid": 5.0,
+            "predicted_metonymic": 37.0,
+            "recall": 0.75,
+            "false_positive_rate": 0.19642857142857142
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 20.0,
+            "literal": 112.0,
+            "found": 14.0,
+            "false_positives": 9.0,
+            "invalid": 7.0,
+            "predicted_metonymic": 23.0,
+            "recall": 0.7,
+            "false_positive_rate": 0.08035714285714286
+          }
+        },
+        "other place": {
+          "mmBERT (5 seeds)": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 11.2,
+            "false_positives": 8.2,
+            "invalid": 0.0,
+            "predicted_metonymic": 19.4,
+            "recall": 0.39999999999999997,
+            "false_positive_rate": 0.022465753424657533
+          },
+          "DeepSeek_zeroshot": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 27.0,
+            "false_positives": 33.0,
+            "invalid": 0.0,
+            "predicted_metonymic": 60.0,
+            "recall": 0.9642857142857143,
+            "false_positive_rate": 0.09041095890410959
+          },
+          "DeepSeek_k16sim": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 16.0,
+            "false_positives": 26.0,
+            "invalid": 1.0,
+            "predicted_metonymic": 42.0,
+            "recall": 0.5714285714285714,
+            "false_positive_rate": 0.07123287671232877
+          },
+          "GLM_zeroshot": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 24.0,
+            "false_positives": 36.0,
+            "invalid": 3.0,
+            "predicted_metonymic": 60.0,
+            "recall": 0.8571428571428571,
+            "false_positive_rate": 0.09863013698630137
+          },
+          "GLM_k16sim": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 16.0,
+            "false_positives": 31.0,
+            "invalid": 6.0,
+            "predicted_metonymic": 47.0,
+            "recall": 0.5714285714285714,
+            "false_positive_rate": 0.08493150684931507
+          },
+          "GLM_k16sim_defnarrow": {
+            "metonymic": 28.0,
+            "literal": 365.0,
+            "found": 15.0,
+            "false_positives": 14.0,
+            "invalid": 4.0,
+            "predicted_metonymic": 29.0,
+            "recall": 0.5357142857142857,
+            "false_positive_rate": 0.038356164383561646
+          }
+        }
+      },
+      "agreement": {
+        "DeepSeek_zeroshot": {
+          "both_right": 438,
+          "only_mmbert": 45,
+          "only_run": 25,
+          "both_wrong": 17,
+          "oracle_accuracy": 0.9676190476190476
+        },
+        "DeepSeek_k16sim": {
+          "both_right": 448,
+          "only_mmbert": 35,
+          "only_run": 15,
+          "both_wrong": 27,
+          "oracle_accuracy": 0.9485714285714286
+        },
+        "GLM_zeroshot": {
+          "both_right": 437,
+          "only_mmbert": 46,
+          "only_run": 25,
+          "both_wrong": 17,
+          "oracle_accuracy": 0.9676190476190476
+        },
+        "GLM_k16sim": {
+          "both_right": 432,
+          "only_mmbert": 51,
+          "only_run": 12,
+          "both_wrong": 30,
+          "oracle_accuracy": 0.9428571428571428
+        },
+        "GLM_k16sim_defnarrow": {
+          "both_right": 458,
+          "only_mmbert": 25,
+          "only_run": 15,
+          "both_wrong": 27,
+          "oracle_accuracy": 0.9485714285714286
+        }
+      },
+      "influential_documents": {
+        "DeepSeek_zeroshot": {
+          "difference": 0.010277101519511889,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.07524671701747909,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1948-12-30-a-p0002",
+              "difference_without": 0.022933152100093057,
+              "mentions": 18,
+              "metonymic": 5
+            },
+            {
+              "document": "NZZ-1928-07-06-a-p0001",
+              "difference_without": 0.022435355143163305,
+              "mentions": 30,
+              "metonymic": 0
+            }
+          ]
+        },
+        "DeepSeek_k16sim": {
+          "difference": -0.027340169556643423,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.05306213599852716,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1928-07-06-a-p0001",
+              "difference_without": -0.014270027238622252,
+              "mentions": 30,
+              "metonymic": 0
+            },
+            {
+              "document": "NZZ-1838-06-04-a-p0004",
+              "difference_without": -0.017632027901542058,
+              "mentions": 32,
+              "metonymic": 4
+            }
+          ]
+        },
+        "GLM_zeroshot": {
+          "difference": 0.005089038925635392,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.07032531342779458,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1838-06-04-a-p0004",
+              "difference_without": 0.019528725687389947,
+              "mentions": 32,
+              "metonymic": 4
+            },
+            {
+              "document": "NZZ-1828-07-09-a-p0004",
+              "difference_without": 0.019207396235372265,
+              "mentions": 10,
+              "metonymic": 2
+            }
+          ]
+        },
+        "GLM_k16sim": {
+          "difference": -0.055699584431896376,
+          "largest_moves": [
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.08910681756784,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "NZZ-1838-06-04-a-p0004",
+              "difference_without": -0.040937191822620456,
+              "mentions": 32,
+              "metonymic": 4
+            },
+            {
+              "document": "NZZ-1828-07-09-a-p0004",
+              "difference_without": -0.04514122477605598,
+              "mentions": 10,
+              "metonymic": 2
+            }
+          ]
+        },
+        "GLM_k16sim_defnarrow": {
+          "difference": 0.016948082411641363,
+          "largest_moves": [
+            {
+              "document": "NZZ-1838-06-04-a-p0004",
+              "difference_without": 0.045441831949466494,
+              "mentions": 32,
+              "metonymic": 4
+            },
+            {
+              "document": "NZZ-1908-06-12-d-p0001",
+              "difference_without": -0.00781741086398946,
+              "mentions": 22,
+              "metonymic": 12
+            },
+            {
+              "document": "luxwort-1938-08-10-a-i0029",
+              "difference_without": 0.010731978655053043,
+              "mentions": 4,
+              "metonymic": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

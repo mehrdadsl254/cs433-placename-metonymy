@@ -1,0 +1,13 @@
+run,set,run_macro_f1,reference_macro_f1,difference,low,high,share_run_better,interval_excludes_zero,invalid,runs,reference_seeds
+T1 Qwen8B zero-shot: thinking vs no thinking,hipe_fr_test,0.6271,0.4226,0.2045,0.1483,0.2577,1.0,True,0,1,1
+T1 Qwen8B zero-shot: thinking vs no thinking,hipe_de_test,0.7097,0.4148,0.295,0.2262,0.354,1.0,True,0,1,1
+T1 Qwen8B zero-shot: thinking vs no thinking,mean of hipe_fr_test and hipe_de_test,0.6684,0.4187,0.2497,0.2017,0.2882,1.0,True,0,1,1
+T2 Qwen8B zero-shot thinking vs mmBERT,hipe_fr_test,0.6271,0.8337,-0.2067,-0.2775,-0.164,0.0,True,0,1,5
+T2 Qwen8B zero-shot thinking vs mmBERT,hipe_de_test,0.7097,0.858,-0.1483,-0.2137,-0.0817,0.0,True,0,1,5
+T2 Qwen8B zero-shot thinking vs mmBERT,mean of hipe_fr_test and hipe_de_test,0.6684,0.8458,-0.1775,-0.2283,-0.1372,0.0,True,0,1,5
+T1 Qwen8B 16 similar: thinking vs no thinking,hipe_fr_test,0.732,0.6418,0.0902,0.033,0.1387,0.998,True,1,1,1
+T1 Qwen8B 16 similar: thinking vs no thinking,hipe_de_test,0.7352,0.669,0.0661,0.0187,0.1132,0.997,True,1,1,1
+T1 Qwen8B 16 similar: thinking vs no thinking,mean of hipe_fr_test and hipe_de_test,0.7336,0.6554,0.0781,0.0446,0.1117,1.0,True,2,1,1
+T2 Qwen8B 16 similar thinking vs mmBERT,hipe_fr_test,0.732,0.8337,-0.1017,-0.1606,-0.0674,0.0,True,1,1,5
+T2 Qwen8B 16 similar thinking vs mmBERT,hipe_de_test,0.7352,0.858,-0.1228,-0.1698,-0.0833,0.0,True,1,1,5
+T2 Qwen8B 16 similar thinking vs mmBERT,mean of hipe_fr_test and hipe_de_test,0.7336,0.8458,-0.1123,-0.151,-0.0844,0.0,True,2,1,5

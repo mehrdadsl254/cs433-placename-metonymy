@@ -1,0 +1,18 @@
+% Shared by report.tex and report_acl.tex.
+\section{Paired bootstrap test}\label{app:bootstrap}
+
+Every interval in this report compares a system $A$ with a reference $B$ (fine-tuned mmBERT unless stated) on the same mentions, with a percentile bootstrap over articles \citep{koehn2004bootstrap} (\texttt{scripts/paired\_tests.py}).
+
+\textbf{One language.} The test set of a language has $n$ articles: 43 in French and 48 in German (43 and 33 on dev). A system with $k$ seeds gives $k$ predictions per mention ($k=1$ for prompted and API systems). One draw $b$ goes as follows.
+(1) Pick $n$ articles at random with replacement; each comes with all its mentions, and an article picked twice counts twice.
+(2) On the mentions drawn, compute the macro-F1 of each seed of $A$ and average over its seeds, giving $F^{(b)}_A$; do the same for $B$ on the same mentions, giving $F^{(b)}_B$.
+(3) Keep $\Delta^{(b)} = F^{(b)}_A - F^{(b)}_B$.
+We make 2,000 draws.
+
+\textbf{Two languages.} French and German are drawn independently, and draw $b$ of the mean is $\frac{1}{2}(\Delta^{(b)}_{\mathrm{FR}} + \Delta^{(b)}_{\mathrm{DE}})$.
+
+\textbf{What we report.} The difference itself is computed on the full sets (mean of French and German, seeds averaged), as in the tables. Its 95\% interval runs from the 2.5th to the 97.5th percentile of the 2,000 drawn differences. An interval that excludes zero (marked $^*$) is a clear difference; otherwise we can't tell. An unusable answer counts as wrong, as in the scores.
+
+\textbf{Why articles.} Mentions of one article share a topic, a period, an OCR quality and often the same name, so they are not independent. Resampling single mentions would treat them as independent and give intervals that are too narrow.
+
+\textbf{What it does not cover.} The interval shows how much the difference depends on which articles happen to be in the test set. It does not include the noise of training again with other seeds, so it is too narrow for single runs. We compute about 250 intervals without correcting for multiple comparisons: when two systems are equally good, about one comparison in twenty still excludes zero by chance \citep{dror2018hitchhiker}, so one clear difference on its own is weak evidence.

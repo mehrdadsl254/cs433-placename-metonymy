@@ -1,0 +1,53 @@
+{
+  "system": "llm-16-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.006457551848143339,
+  "shots": [],
+  "demonstrations": {
+    "k": 16,
+    "selection": "similar training mentions (TF-IDF), per mention",
+    "metonymic": 3.65,
+    "languages": [
+      "de"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.8656462585034014,
+      "precision_literal": 0.9359504132231405,
+      "recall_literal": 0.9041916167664671,
+      "f1_literal": 0.9197969543147209,
+      "precision_metonymic": 0.5436893203883495,
+      "recall_metonymic": 0.6436781609195402,
+      "f1_metonymic": 0.5894736842105264,
+      "macro_f1": 0.7546353192626236,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "invalid": 1,
+      "cut_off": 1,
+      "asked_again_after_cut_off": 16,
+      "with_probability": 587,
+      "mean_label_mass": 0.9999989745297113,
+      "predict_seconds": 5307.311,
+      "ms_per_mention": 9026.03911564626,
+      "mean_prompt_tokens": 3750.675170068027,
+      "total_prompt_tokens": 2266695,
+      "total_completion_tokens": 213803,
+      "mean_reasoning_tokens": 304.5374149659864,
+      "models_returned": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+      ]
+    }
+  },
+  "new_api_calls": 16,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "retry_cut_off_tokens": 8192,
+  "extra_request_fields": {}
+}

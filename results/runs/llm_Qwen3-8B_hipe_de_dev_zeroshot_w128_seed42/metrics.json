@@ -1,0 +1,54 @@
+{
+  "system": "llm-zero-shot",
+  "mode": "full-label scoring (one forward pass per label, no generation)",
+  "load_seconds": 7.917129524052143,
+  "shots": [],
+  "demonstrations": {
+    "k": 0,
+    "selection": "one fixed random set",
+    "metonymic": 0,
+    "languages": []
+  },
+  "context": "window, up to 128 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.42857142857142855,
+      "precision_literal": 0.9459459459459459,
+      "recall_literal": 0.34930139720558884,
+      "f1_literal": 0.5102040816326531,
+      "precision_metonymic": 0.19106699751861042,
+      "recall_metonymic": 0.8850574712643678,
+      "f1_metonymic": 0.3142857142857143,
+      "macro_f1": 0.4122448979591837,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 54.91655983123928,
+      "ms_per_mention": 93.39550991707361,
+      "mean_prompt_tokens": 501.0034013605442,
+      "total_prompt_tokens": 294590,
+      "mean_label_mass": 0.9999771228759325,
+      "min_label_mass": 0.9902973543204784
+    }
+  },
+  "backend": "hf",
+  "dtype": "float16",
+  "parameters": 8190735360,
+  "chat_template": true,
+  "model_commit": "b968826d9c46dd6066d109eabc6255188de91218",
+  "label_tokens": [
+    [
+      "literal"
+    ],
+    [
+      "met",
+      "onym",
+      "ic"
+    ]
+  ],
+  "peak_memory_mb": 16234.234375,
+  "device": "NVIDIA L40S"
+}

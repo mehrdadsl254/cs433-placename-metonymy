@@ -1,0 +1,95 @@
+{
+  "system": "llm-lora",
+  "mode": "full-label scoring (one forward pass per label, no generation)",
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.523377964421858,
+      "dev_macro_f1": 0.6036520359962763,
+      "train_seconds": 36.43245804589242,
+      "optimizer_steps": 13,
+      "seconds_per_step": 2.8024967727609553,
+      "dev_seconds": 148.60557777015492,
+      "skipped_steps": 3
+    }
+  ],
+  "train_seconds": 185.12237478420138,
+  "estimated_minutes_per_epoch_all_data": 14.10590042289681,
+  "dev_scoring_minutes": 2.476759629502582,
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "layers": 160
+  },
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "context": "window, up to 64 tokens each side",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.8423772609819121,
+      "precision_literal": 0.8936781609195402,
+      "recall_literal": 0.9283582089552239,
+      "f1_literal": 0.910688140556369,
+      "precision_metonymic": 0.38461538461538464,
+      "recall_metonymic": 0.28846153846153844,
+      "f1_metonymic": 0.32967032967032966,
+      "macro_f1": 0.6201792351133494,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 79.75934395287186,
+      "ms_per_mention": 103.04824800112644,
+      "mean_prompt_tokens": 274.75064599483204,
+      "total_prompt_tokens": 212657,
+      "mean_label_mass": 0.9999968730309587,
+      "min_label_mass": 0.9950124338987734
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8486394557823129,
+      "precision_literal": 0.8691756272401434,
+      "recall_literal": 0.9680638722554891,
+      "f1_literal": 0.9159584513692163,
+      "precision_metonymic": 0.4666666666666667,
+      "recall_metonymic": 0.16091954022988506,
+      "f1_metonymic": 0.23931623931623933,
+      "macro_f1": 0.5776373453427278,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 69.32798233022913,
+      "ms_per_mention": 117.90473185413119,
+      "mean_prompt_tokens": 311.3061224489796,
+      "total_prompt_tokens": 183048,
+      "mean_label_mass": 0.9999429909147307,
+      "min_label_mass": 0.9778880143288858
+    }
+  },
+  "backend": "hf",
+  "dtype": "float16",
+  "parameters": {
+    "total": 14789278720,
+    "trainable": 20971520
+  },
+  "chat_template": true,
+  "model_commit": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "label_tokens": [
+    [
+      "literal"
+    ],
+    [
+      "met",
+      "onym",
+      "ic"
+    ]
+  ],
+  "peak_memory_mb": 29686.796875,
+  "device": "NVIDIA L40S",
+  "fp16": true
+}

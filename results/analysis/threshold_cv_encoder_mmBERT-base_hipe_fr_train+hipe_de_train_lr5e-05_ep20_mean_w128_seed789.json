@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w128_seed789",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.6691255,
+    0.5,
+    0.5,
+    0.5,
+    0.6084875000000001
+  ],
+  "threshold_on_all_dev": 0.5,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9289405684754521,
+        "precision_literal": 0.9752704791344667,
+        "recall_literal": 0.9417910447761194,
+        "f1_literal": 0.9582384206529991,
+        "precision_metonymic": 0.6929133858267716,
+        "recall_metonymic": 0.8461538461538461,
+        "f1_metonymic": 0.761904761904762,
+        "macro_f1": 0.8600715912788806
+      },
+      "cross_validated": {
+        "accuracy": 0.9263565891472868,
+        "precision_literal": 0.9708141321044547,
+        "recall_literal": 0.9432835820895522,
+        "f1_literal": 0.9568508705526115,
+        "precision_metonymic": 0.6910569105691057,
+        "recall_metonymic": 0.8173076923076923,
+        "f1_metonymic": 0.7488986784140969,
+        "macro_f1": 0.8528747744833542
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.9064625850340136,
+        "precision_literal": 0.9442231075697212,
+        "recall_literal": 0.9461077844311377,
+        "f1_literal": 0.9451645064805583,
+        "precision_metonymic": 0.686046511627907,
+        "recall_metonymic": 0.6781609195402298,
+        "f1_metonymic": 0.6820809248554913,
+        "macro_f1": 0.8136227156680248
+      },
+      "cross_validated": {
+        "accuracy": 0.9047619047619048,
+        "precision_literal": 0.9388560157790927,
+        "recall_literal": 0.9500998003992016,
+        "f1_literal": 0.9444444444444444,
+        "precision_metonymic": 0.691358024691358,
+        "recall_metonymic": 0.6436781609195402,
+        "f1_metonymic": 0.6666666666666666,
+        "macro_f1": 0.8055555555555556
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8368471534734527,
+    "cross_validated": 0.8292151650194549
+  }
+}

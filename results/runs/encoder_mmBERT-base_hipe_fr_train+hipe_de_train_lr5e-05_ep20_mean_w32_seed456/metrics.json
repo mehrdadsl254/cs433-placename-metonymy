@@ -1,0 +1,134 @@
+{
+  "system": "encoder-finetuned",
+  "representation": "mean",
+  "context": "window, up to 32 tokens each side",
+  "best_epoch": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2752513652420695,
+      "dev_macro_f1": 0.8079139299673611,
+      "train_seconds": 31.185558832017705,
+      "skipped_steps": 3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.12082369018589695,
+      "dev_macro_f1": 0.787233290005394,
+      "train_seconds": 30.625924226013012,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.06097714796323878,
+      "dev_macro_f1": 0.7587099178552972,
+      "train_seconds": 30.685889679007232,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.040883236582000326,
+      "dev_macro_f1": 0.7990176444547505,
+      "train_seconds": 30.706696835928597,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.022551983695465853,
+      "dev_macro_f1": 0.804509170802164,
+      "train_seconds": 30.65497371298261,
+      "skipped_steps": 1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.006523193940039399,
+      "dev_macro_f1": 0.7815416277829623,
+      "train_seconds": 30.714674287009984,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0008561512579008375,
+      "dev_macro_f1": 0.7945194206714945,
+      "train_seconds": 30.88346688693855,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 227.8848766949959,
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9354005167958657,
+      "precision_literal": 0.9492753623188406,
+      "recall_literal": 0.9776119402985075,
+      "f1_literal": 0.9632352941176471,
+      "precision_metonymic": 0.8214285714285714,
+      "recall_metonymic": 0.6634615384615384,
+      "f1_metonymic": 0.7340425531914893,
+      "macro_f1": 0.8486389236545682,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 0.8832797339418903,
+      "ms_per_mention": 1.1411882867466283
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8945578231292517,
+      "precision_literal": 0.9133709981167608,
+      "recall_literal": 0.9680638722554891,
+      "f1_literal": 0.939922480620155,
+      "precision_metonymic": 0.7192982456140351,
+      "recall_metonymic": 0.47126436781609193,
+      "f1_metonymic": 0.5694444444444444,
+      "macro_f1": 0.7546834625322998,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 0.7401145549956709,
+      "ms_per_mention": 1.2586982227817534
+    },
+    "hipe_en_dev": {
+      "accuracy": 0.9557291666666666,
+      "precision_literal": 0.9734748010610079,
+      "recall_literal": 0.9812834224598931,
+      "f1_literal": 0.9773635153129161,
+      "precision_metonymic": 0.0,
+      "recall_metonymic": 0.0,
+      "f1_metonymic": 0.0,
+      "macro_f1": 0.48868175765645805,
+      "mentions": 384,
+      "metonymic": 10,
+      "final_test": false,
+      "predict_seconds": 0.3969931770116091,
+      "ms_per_mention": 1.033836398467732
+    }
+  },
+  "peak_memory_mb": 8075.36376953125,
+  "device": "Quadro RTX 8000",
+  "fp16": true,
+  "parameters": {
+    "total": 306941186,
+    "trainable": 306941186
+  },
+  "tokens": {
+    "train": {
+      "mean": 83.54504038103127,
+      "max": 160,
+      "context_cut": 0
+    },
+    "hipe_fr_dev": {
+      "mean": 79.01550387596899,
+      "max": 124,
+      "context_cut": 0
+    },
+    "hipe_de_dev": {
+      "mean": 89.35374149659864,
+      "max": 141,
+      "context_cut": 0
+    },
+    "hipe_en_dev": {
+      "mean": 70.32552083333333,
+      "max": 94,
+      "context_cut": 0
+    }
+  }
+}

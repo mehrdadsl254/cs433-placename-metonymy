@@ -1,0 +1,4 @@
+train,model,settings,test,mentions,metonymic,macro_f1,macro_f1_low,macro_f1_high,f1_metonymic,accuracy
+-,always literal,,hipe_de_dev,588,87,0.4601,0.4246,0.4858,0.0,0.852
+hipe_de_train,name only,,hipe_de_dev,588,87,0.5885,0.5082,0.6576,0.2623,0.8469
+hipe_de_train,context words,lambda=0.0001,hipe_de_dev,588,87,0.6952,0.5533,0.7667,0.495,0.8265

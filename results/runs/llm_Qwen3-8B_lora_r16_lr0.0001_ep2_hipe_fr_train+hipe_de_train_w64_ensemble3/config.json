@@ -1,0 +1,16 @@
+{
+  "run_name": "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_ensemble3",
+  "members": [
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "run_info": {
+    "time": "2026-12-01 15:31:48",
+    "python": "3.12.8",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "Mehrdads-MacBook-Air.local",
+    "numpy": "2.2.6",
+    "git_commit": "not a git repository"
+  }
+}

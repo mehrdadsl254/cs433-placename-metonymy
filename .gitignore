@@ -1,0 +1,27 @@
+# Never in Git: corpus files and anything built from them (the lab's data rules)
+data/
+# Model weights and API keys
+*.pt
+*.safetensors
+.env
+# Private notes and course files
+notes/
+IDEAS_AND_PLAN.md
+project2_description.pdf
+# Local environments, logs and caches
+.venv-test/
+logs/
+__pycache__/
+.DS_Store
+# Report build files, Overleaf zips and their unzipped copies (the report sources stay)
+*.zip
+report_overleaf/
+report_acl_overleaf/
+report/*.pdf
+report/*.aux
+report/*.bbl
+report/*.blg
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out

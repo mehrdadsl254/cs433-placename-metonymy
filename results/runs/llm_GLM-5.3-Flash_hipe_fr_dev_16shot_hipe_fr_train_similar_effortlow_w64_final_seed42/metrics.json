@@ -1,0 +1,82 @@
+{
+  "system": "llm-16-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.005003270925953984,
+  "shots": [],
+  "demonstrations": {
+    "k": 16,
+    "selection": "similar training mentions (TF-IDF), per mention",
+    "metonymic": 3.32,
+    "languages": [
+      "fr"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.7855297157622739,
+      "precision_literal": 0.9790874524714829,
+      "recall_literal": 0.7686567164179104,
+      "f1_literal": 0.8612040133779265,
+      "precision_metonymic": 0.375,
+      "recall_metonymic": 0.8942307692307693,
+      "f1_metonymic": 0.5284090909090909,
+      "macro_f1": 0.6948065521435087,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "asked_again_after_cut_off": 0,
+      "with_probability": 774,
+      "mean_label_mass": 0.9377958954418646,
+      "predict_seconds": 230.248,
+      "ms_per_mention": 297.4780361757106,
+      "mean_prompt_tokens": 3154.729974160207,
+      "total_prompt_tokens": 2441761,
+      "total_completion_tokens": 3092,
+      "mean_reasoning_tokens": 0.35400516795865633,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    },
+    "hipe_fr_test": {
+      "accuracy": 0.8091334894613583,
+      "precision_literal": 0.9617834394904459,
+      "recall_literal": 0.8129205921938089,
+      "f1_literal": 0.8811086797957696,
+      "precision_metonymic": 0.38495575221238937,
+      "recall_metonymic": 0.7837837837837838,
+      "f1_metonymic": 0.516320474777448,
+      "macro_f1": 0.6987145772866088,
+      "mentions": 854,
+      "metonymic": 111,
+      "final_test": true,
+      "invalid": 0,
+      "cut_off": 0,
+      "asked_again_after_cut_off": 0,
+      "with_probability": 854,
+      "mean_label_mass": 0.933035960364659,
+      "predict_seconds": 2065.278,
+      "ms_per_mention": 2418.35831381733,
+      "mean_prompt_tokens": 3164.314988290398,
+      "total_prompt_tokens": 2702325,
+      "total_completion_tokens": 3339,
+      "mean_reasoning_tokens": 0.3805620608899297,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 854,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "retry_cut_off_tokens": null,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_seed123",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.8213969999999999,
+    0.44785600000000003,
+    0.8052155000000001,
+    0.8052155000000001,
+    0.8052155000000001
+  ],
+  "threshold_on_all_dev": 0.8052155000000001,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9302325581395349,
+        "precision_literal": 0.963855421686747,
+        "recall_literal": 0.9552238805970149,
+        "f1_literal": 0.9595202398800599,
+        "precision_metonymic": 0.7272727272727273,
+        "recall_metonymic": 0.7692307692307693,
+        "f1_metonymic": 0.7476635514018691,
+        "macro_f1": 0.8535918956409645
+      },
+      "cross_validated": {
+        "accuracy": 0.9354005167958657,
+        "precision_literal": 0.9599406528189911,
+        "recall_literal": 0.9656716417910448,
+        "f1_literal": 0.9627976190476191,
+        "precision_metonymic": 0.77,
+        "recall_metonymic": 0.7403846153846154,
+        "f1_metonymic": 0.7549019607843137,
+        "macro_f1": 0.8588497899159664
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.8945578231292517,
+        "precision_literal": 0.9329388560157791,
+        "recall_literal": 0.9441117764471058,
+        "f1_literal": 0.9384920634920635,
+        "precision_metonymic": 0.654320987654321,
+        "recall_metonymic": 0.6091954022988506,
+        "f1_metonymic": 0.6309523809523809,
+        "macro_f1": 0.7847222222222222
+      },
+      "cross_validated": {
+        "accuracy": 0.8979591836734694,
+        "precision_literal": 0.9248554913294798,
+        "recall_literal": 0.9580838323353293,
+        "f1_literal": 0.9411764705882353,
+        "precision_metonymic": 0.6956521739130435,
+        "recall_metonymic": 0.5517241379310345,
+        "f1_metonymic": 0.6153846153846154,
+        "macro_f1": 0.7782805429864253
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8191570589315933,
+    "cross_validated": 0.8185651664511959
+  }
+}

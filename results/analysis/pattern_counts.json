@@ -1,0 +1,134 @@
+{
+  "train": {
+    "fr": {
+      "none": [
+        2825,
+        420
+      ],
+      "trade": [
+        71,
+        21
+      ],
+      "dateline": [
+        119,
+        3
+      ],
+      "office: royalty": [
+        35,
+        0
+      ],
+      "office: military": [
+        4,
+        0
+      ],
+      "office: government": [
+        33,
+        1
+      ],
+      "timetable": [
+        1,
+        0
+      ],
+      "office: money": [
+        1,
+        0
+      ]
+    },
+    "de": {
+      "none": [
+        1577,
+        296
+      ],
+      "office: government": [
+        16,
+        7
+      ],
+      "dateline": [
+        84,
+        1
+      ],
+      "trade": [
+        40,
+        20
+      ],
+      "office: royalty": [
+        16,
+        0
+      ],
+      "office: money": [
+        1,
+        1
+      ],
+      "timetable": [
+        5,
+        0
+      ],
+      "office: military": [
+        1,
+        0
+      ]
+    }
+  },
+  "dev": {
+    "fr": {
+      "none": [
+        710,
+        98
+      ],
+      "dateline": [
+        30,
+        1
+      ],
+      "office: government": [
+        6,
+        1
+      ],
+      "trade": [
+        17,
+        3
+      ],
+      "office: royalty": [
+        7,
+        0
+      ],
+      "office: church": [
+        1,
+        1
+      ],
+      "office: military": [
+        3,
+        0
+      ]
+    },
+    "de": {
+      "none": [
+        528,
+        77
+      ],
+      "dateline": [
+        33,
+        0
+      ],
+      "office: royalty": [
+        4,
+        0
+      ],
+      "office: government": [
+        5,
+        3
+      ],
+      "trade": [
+        10,
+        0
+      ],
+      "timetable": [
+        7,
+        6
+      ],
+      "office: military": [
+        1,
+        1
+      ]
+    }
+  }
+}

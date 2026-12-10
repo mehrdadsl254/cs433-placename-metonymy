@@ -1,0 +1,150 @@
+{
+  "system": "encoder-finetuned",
+  "representation": "mean",
+  "context": "window, up to 64 tokens each side",
+  "source_tag": false,
+  "best_epoch": 6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4255600623132673,
+      "dev_macro_f1": 0.8258776074928043,
+      "train_seconds": 18.54922683397308,
+      "skipped_steps": 4
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.21421965320643951,
+      "dev_macro_f1": 0.8222850996020848,
+      "train_seconds": 18.18597019603476,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11028033868695046,
+      "dev_macro_f1": 0.7840095149993392,
+      "train_seconds": 18.1747275730595,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.07201362985769633,
+      "dev_macro_f1": 0.8119755857623471,
+      "train_seconds": 18.181704285088927,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.02054970800468224,
+      "dev_macro_f1": 0.8101037924684082,
+      "train_seconds": 18.202731885947287,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.013218700752314898,
+      "dev_macro_f1": 0.8315760699781317,
+      "train_seconds": 18.105924990028143,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00695162464835644,
+      "dev_macro_f1": 0.8103915933177654,
+      "train_seconds": 18.227259477134794,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0010168262591948092,
+      "dev_macro_f1": 0.8158782361258239,
+      "train_seconds": 18.19839016813785,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 5.105099280129836e-06,
+      "dev_macro_f1": 0.817781360188143,
+      "train_seconds": 18.20534967724234,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.9357294386195974e-06,
+      "dev_macro_f1": 0.817781360188143,
+      "train_seconds": 18.112480031792074,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.4601211942877997e-06,
+      "dev_macro_f1": 0.8196758932354187,
+      "train_seconds": 18.09631366888061,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.3221152442851994e-06,
+      "dev_macro_f1": 0.8196758932354187,
+      "train_seconds": 18.208517122082412,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 230.50819886336103,
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9289405684754521,
+      "precision_literal": 0.9680365296803652,
+      "recall_literal": 0.9492537313432836,
+      "f1_literal": 0.9585531273549359,
+      "precision_metonymic": 0.7094017094017094,
+      "recall_metonymic": 0.7980769230769231,
+      "f1_metonymic": 0.7511312217194571,
+      "macro_f1": 0.8548421745371966,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 0.5214560297317803,
+      "ms_per_mention": 0.6737158006870546
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8996598639455783,
+      "precision_literal": 0.942,
+      "recall_literal": 0.9401197604790419,
+      "f1_literal": 0.941058941058941,
+      "precision_metonymic": 0.6590909090909091,
+      "recall_metonymic": 0.6666666666666666,
+      "f1_metonymic": 0.6628571428571428,
+      "macro_f1": 0.8019580419580419,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 0.4702091538347304,
+      "ms_per_mention": 0.7996754316917184
+    }
+  },
+  "peak_memory_mb": 10637.5244140625,
+  "device": "NVIDIA L40S",
+  "fp16": true,
+  "parameters": {
+    "total": 306941186,
+    "trainable": 306941186
+  },
+  "tokens": {
+    "train": {
+      "mean": 159.3949057775937,
+      "max": 292,
+      "context_cut": 0
+    },
+    "hipe_fr_dev": {
+      "mean": 150.37209302325581,
+      "max": 203,
+      "context_cut": 0
+    },
+    "hipe_de_dev": {
+      "mean": 170.83503401360545,
+      "max": 245,
+      "context_cut": 0
+    }
+  }
+}

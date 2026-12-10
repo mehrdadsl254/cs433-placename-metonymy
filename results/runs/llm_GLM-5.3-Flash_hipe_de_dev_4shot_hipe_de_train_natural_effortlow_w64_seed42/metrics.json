@@ -1,0 +1,56 @@
+{
+  "system": "llm-4-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.0002640720922499895,
+  "shots": [
+    "hipe2020-v2.1:de:NZZ-1928-03-23-h-p0002:345-346",
+    "hipe2020-v2.1:de:NZZ-1798-09-22-a-p0001:220-221",
+    "hipe2020-v2.1:de:luxwort-1878-11-27-a-i0006:2-5",
+    "hipe2020-v2.1:de:NZZ-1828-09-24-a-p0003:243-245"
+  ],
+  "demonstrations": {
+    "k": 4,
+    "selection": "one fixed random set",
+    "metonymic": 1,
+    "languages": [
+      "de"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.7414965986394558,
+      "precision_literal": 0.9266503667481663,
+      "recall_literal": 0.7564870259481038,
+      "f1_literal": 0.8329670329670329,
+      "precision_metonymic": 0.31843575418994413,
+      "recall_metonymic": 0.6551724137931034,
+      "f1_metonymic": 0.4285714285714286,
+      "macro_f1": 0.6307692307692307,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "with_probability": 588,
+      "mean_label_mass": 0.9692739228470141,
+      "predict_seconds": 119.491,
+      "ms_per_mention": 203.21598639455783,
+      "mean_prompt_tokens": 1025.1360544217687,
+      "total_prompt_tokens": 602780,
+      "total_completion_tokens": 2669,
+      "mean_reasoning_tokens": 0.9302721088435374,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 588,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

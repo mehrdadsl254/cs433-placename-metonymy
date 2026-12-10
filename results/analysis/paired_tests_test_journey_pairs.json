@@ -1,0 +1,80 @@
+[
+ {
+  "label": "J1 Qwen8B zero-shot: GLM-written instruction vs guide",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "J2 Qwen8B guide: 16 similar vs zero-shot",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "J3 Qwen8B: LoRA vs 16 similar prompt",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "J4 GLM full zero-shot: narrow vs guide definition",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_retry8192_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_defnarrow_retry8192_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "J5 GLM full narrow: 16 similar vs zero-shot",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_defnarrow_retry8192_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "J6 Qwen8B 16 similar: GLM-written instruction vs guide",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "J7 GLM full 16 similar: narrow vs guide definition",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+  ]
+ }
+]

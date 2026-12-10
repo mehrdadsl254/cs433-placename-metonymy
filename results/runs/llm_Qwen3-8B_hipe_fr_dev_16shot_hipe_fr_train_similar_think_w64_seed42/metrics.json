@@ -1,0 +1,84 @@
+{
+  "system": "llm-16-shot",
+  "mode": "thinking: the reasoning is sampled (Qwen3 model card settings), then full-label scoring after it (one forward pass per label); no </think> within the token limit means invalid, counted as wrong",
+  "load_seconds": 62.295617727097124,
+  "shots": [],
+  "demonstrations": {
+    "k": 16,
+    "selection": "similar training mentions (TF-IDF), per mention",
+    "metonymic": 3.32,
+    "languages": [
+      "fr"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "definition": "shared",
+  "base_rate_percent": null,
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.8307493540051679,
+      "precision_literal": 0.9454545454545454,
+      "recall_literal": 0.8537313432835821,
+      "f1_literal": 0.8972549019607844,
+      "precision_metonymic": 0.42011834319526625,
+      "recall_metonymic": 0.6826923076923077,
+      "f1_metonymic": 0.5201465201465202,
+      "macro_f1": 0.7087007110536523,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "ended_early": 0,
+      "with_label_scores": 774,
+      "predict_seconds": 17521.491705867928,
+      "ms_per_mention": 22637.586183291896,
+      "mean_prompt_tokens": 3309.621447028424,
+      "total_prompt_tokens": 2561647,
+      "mean_reasoning_tokens": 645.343669250646,
+      "max_reasoning_tokens": 3624,
+      "total_reasoning_tokens": 499496,
+      "mean_label_mass": 0.9941595412960258,
+      "min_label_mass": 0.2684702750695953
+    }
+  },
+  "backend": "hf",
+  "dtype": "float16",
+  "parameters": 8190735360,
+  "chat_template": true,
+  "model_commit": "b968826d9c46dd6066d109eabc6255188de91218",
+  "thinking": {
+    "max_new_tokens": 4096,
+    "batch_size": 16,
+    "seed": 42,
+    "sampling": {
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20
+    },
+    "label_ids": [
+      [
+        35785
+      ],
+      [
+        4059,
+        7831,
+        292
+      ]
+    ]
+  },
+  "label_tokens": [
+    [
+      "literal"
+    ],
+    [
+      "met",
+      "onym",
+      "ic"
+    ]
+  ],
+  "peak_memory_mb": 33249.68408203125,
+  "device": "NVIDIA L40S"
+}

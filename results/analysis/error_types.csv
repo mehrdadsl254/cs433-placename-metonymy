@@ -1,0 +1,32 @@
+type,language,direction,group,mentions
+ambiguous,de,control,control,5
+ambiguous,de,false alarm,error,4
+ambiguous,de,false alarm,"error, read before",3
+ambiguous,de,missed metonymic,error,8
+ambiguous,fr,control,control,3
+ambiguous,fr,false alarm,error,1
+ambiguous,fr,false alarm,"error, read before",3
+ambiguous,fr,missed metonymic,error,10
+clear,de,control,control,12
+clear,de,false alarm,error,3
+clear,de,false alarm,"error, read before",1
+clear,de,missed metonymic,error,3
+clear,de,missed metonymic,"error, read before",1
+clear,fr,control,control,9
+clear,fr,missed metonymic,error,3
+gold doubtful,de,false alarm,error,1
+gold doubtful,de,missed metonymic,error,2
+gold doubtful,de,missed metonymic,"error, read before",1
+gold doubtful,fr,false alarm,error,3
+gold doubtful,fr,false alarm,"error, read before",2
+gold doubtful,fr,missed metonymic,error,1
+pattern inconsistent,de,control,control,1
+pattern inconsistent,de,missed metonymic,error,4
+pattern inconsistent,de,missed metonymic,"error, read before",3
+pattern inconsistent,fr,false alarm,error,1
+pattern inconsistent,fr,false alarm,"error, read before",2
+pattern inconsistent,fr,missed metonymic,"error, read before",2
+pattern rare,fr,missed metonymic,"error, read before",1
+rare class,de,missed metonymic,error,5
+rare class,de,missed metonymic,"error, read before",1
+rare class,fr,missed metonymic,error,2

@@ -1,0 +1,50 @@
+{
+  "system": "ensemble",
+  "members": [
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed42",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed123",
+    "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_seed456"
+  ],
+  "train_seconds": 2883.8388420185074,
+  "device": "NVIDIA L40S",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.9047619047619048,
+      "precision_literal": 0.9337231968810916,
+      "recall_literal": 0.9560878243512974,
+      "f1_literal": 0.9447731755424063,
+      "precision_metonymic": 0.7066666666666667,
+      "recall_metonymic": 0.6091954022988506,
+      "f1_metonymic": 0.6543209876543209,
+      "macro_f1": 0.7995470815983636,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 203.30048434604214,
+      "member_macro_f1": [
+        0.7974409448818898,
+        0.8168794767985051,
+        0.7733531326024455
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9263565891472868,
+      "precision_literal": 0.9500734214390602,
+      "recall_literal": 0.9656716417910448,
+      "f1_literal": 0.9578090303478904,
+      "precision_metonymic": 0.7526881720430108,
+      "recall_metonymic": 0.6730769230769231,
+      "f1_metonymic": 0.7106598984771574,
+      "macro_f1": 0.8342344644125239,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 181.18025689657767,
+      "member_macro_f1": [
+        0.8327818522940474,
+        0.82412432808967,
+        0.8471899899795493
+      ]
+    }
+  }
+}

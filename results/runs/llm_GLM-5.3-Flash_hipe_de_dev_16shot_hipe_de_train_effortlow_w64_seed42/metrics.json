@@ -1,0 +1,68 @@
+{
+  "system": "llm-16-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.0004111540038138628,
+  "shots": [
+    "hipe2020-v2.1:de:NZZ-1868-10-11-a-p0005:356-357",
+    "hipe2020-v2.1:de:NZZ-1828-09-24-a-p0003:243-245",
+    "hipe2020-v2.1:de:NZZ-1828-05-21-a-p0002:279-281",
+    "hipe2020-v2.1:de:NZZ-1828-05-21-a-p0002:282-283",
+    "hipe2020-v2.1:de:NZZ-1798-09-22-a-p0001:220-221",
+    "hipe2020-v2.1:de:NZZ-1878-02-06-b-p0001:105-106",
+    "hipe2020-v2.1:de:NZZ-1898-06-10-c-p0001:1781-1782",
+    "hipe2020-v2.1:de:luxwort-1948-08-27-a-i0008:578-579",
+    "hipe2020-v2.1:de:NZZ-1848-01-05-a-p0002:0-1",
+    "hipe2020-v2.1:de:NZZ-1948-07-19-c-p0002:42-43",
+    "hipe2020-v2.1:de:NZZ-1878-08-23-b-p0001:309-310",
+    "hipe2020-v2.1:de:NZZ-1868-10-11-a-p0005:657-658",
+    "hipe2020-v2.1:de:luxwort-1878-11-27-a-i0006:2-5",
+    "hipe2020-v2.1:de:NZZ-1868-05-04-a-p0001:573-574",
+    "hipe2020-v2.1:de:luxwort-1938-09-05-a-i0012:87-88",
+    "hipe2020-v2.1:de:NZZ-1828-05-21-a-p0002:133-137"
+  ],
+  "demonstrations": {
+    "k": 16,
+    "selection": "one fixed random set",
+    "metonymic": 8,
+    "languages": [
+      "de"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.7908163265306123,
+      "precision_literal": 0.9565217391304348,
+      "recall_literal": 0.7904191616766467,
+      "f1_literal": 0.8655737704918033,
+      "precision_metonymic": 0.39655172413793105,
+      "recall_metonymic": 0.7931034482758621,
+      "f1_metonymic": 0.5287356321839081,
+      "macro_f1": 0.6971547013378556,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "with_probability": 588,
+      "mean_label_mass": 0.8532908545374905,
+      "predict_seconds": 211.137,
+      "ms_per_mention": 359.0765306122449,
+      "mean_prompt_tokens": 3393.1360544217687,
+      "total_prompt_tokens": 1995164,
+      "total_completion_tokens": 4940,
+      "mean_reasoning_tokens": 4.795918367346939,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 588,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "system": "ensemble",
+  "members": [
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed42",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed123",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed456",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed789",
+    "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w32_seed2025"
+  ],
+  "train_seconds": 1543.1936744658742,
+  "device": "Quadro RTX 8000",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.9030612244897959,
+      "precision_literal": 0.944,
+      "recall_literal": 0.9421157684630739,
+      "f1_literal": 0.9430569430569431,
+      "precision_metonymic": 0.6704545454545454,
+      "recall_metonymic": 0.6781609195402298,
+      "f1_metonymic": 0.6742857142857143,
+      "macro_f1": 0.8086713286713287,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 5.8463444388043895,
+      "member_macro_f1": [
+        0.8269579943918487,
+        0.7825059101654845,
+        0.7546834625322998,
+        0.8086379574611039,
+        0.7920330905494111
+      ]
+    },
+    "hipe_en_dev": {
+      "accuracy": 0.9479166666666666,
+      "precision_literal": 0.9732620320855615,
+      "recall_literal": 0.9732620320855615,
+      "f1_literal": 0.9732620320855615,
+      "precision_metonymic": 0.0,
+      "recall_metonymic": 0.0,
+      "f1_metonymic": 0.0,
+      "macro_f1": 0.48663101604278075,
+      "mentions": 384,
+      "metonymic": 10,
+      "final_test": false,
+      "ms_per_mention": 4.803823718551333,
+      "member_macro_f1": [
+        0.48936170212765956,
+        0.4852546916890081,
+        0.48868175765645805,
+        0.4817813765182186,
+        0.4845637583892618
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9354005167958657,
+      "precision_literal": 0.9613095238095238,
+      "recall_literal": 0.9641791044776119,
+      "f1_literal": 0.96274217585693,
+      "precision_metonymic": 0.7647058823529411,
+      "recall_metonymic": 0.75,
+      "f1_metonymic": 0.7572815533980582,
+      "macro_f1": 0.8600118646274941,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 5.291057873465535,
+      "member_macro_f1": [
+        0.8370508260479341,
+        0.8558460371111264,
+        0.8486389236545682,
+        0.8385636862649023,
+        0.8449703264094955
+      ]
+    }
+  }
+}

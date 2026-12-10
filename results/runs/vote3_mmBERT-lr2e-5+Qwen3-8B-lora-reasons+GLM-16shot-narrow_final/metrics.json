@@ -1,0 +1,143 @@
+{
+  "system": "vote",
+  "families": [
+    [
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456"
+    ],
+    [
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456"
+    ],
+    [
+      "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42",
+      "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+    ]
+  ],
+  "train_seconds": 6105.2813925589435,
+  "device": "several devices",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.9115646258503401,
+      "precision_literal": 0.9376218323586745,
+      "recall_literal": 0.9600798403193613,
+      "f1_literal": 0.9487179487179488,
+      "precision_metonymic": 0.7333333333333333,
+      "recall_metonymic": 0.632183908045977,
+      "f1_metonymic": 0.6790123456790123,
+      "macro_f1": 0.8138651471984806,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 15795.737241045417,
+      "family_macro_f1": [
+        0.7937,
+        0.8199,
+        0.8011
+      ],
+      "families_split": 72,
+      "invalid_counted_literal": 15,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456",
+        "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+      ]
+    },
+    "hipe_de_test": {
+      "accuracy": 0.9277310924369748,
+      "precision_literal": 0.9597457627118644,
+      "recall_literal": 0.949685534591195,
+      "f1_literal": 0.9546891464699684,
+      "precision_metonymic": 0.8048780487804879,
+      "recall_metonymic": 0.8389830508474576,
+      "f1_metonymic": 0.8215767634854773,
+      "macro_f1": 0.8881329549777228,
+      "mentions": 595,
+      "metonymic": 118,
+      "final_test": true,
+      "ms_per_mention": 13142.703848507746,
+      "family_macro_f1": [
+        0.8777,
+        0.8613,
+        0.8502
+      ],
+      "families_split": 65,
+      "invalid_counted_literal": 7,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456",
+        "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42"
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9444444444444444,
+      "precision_literal": 0.9658246656760773,
+      "recall_literal": 0.9701492537313433,
+      "f1_literal": 0.9679821295606851,
+      "precision_metonymic": 0.801980198019802,
+      "recall_metonymic": 0.7788461538461539,
+      "f1_metonymic": 0.7902439024390243,
+      "macro_f1": 0.8791130159998547,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 11039.381893096675,
+      "family_macro_f1": [
+        0.8589,
+        0.8804,
+        0.8475
+      ],
+      "families_split": 62,
+      "invalid_counted_literal": 4,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456",
+        "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42"
+      ]
+    },
+    "hipe_fr_test": {
+      "accuracy": 0.9437939110070258,
+      "precision_literal": 0.9689608636977058,
+      "recall_literal": 0.9663526244952894,
+      "f1_literal": 0.967654986522911,
+      "precision_metonymic": 0.7787610619469026,
+      "recall_metonymic": 0.7927927927927928,
+      "f1_metonymic": 0.7857142857142857,
+      "macro_f1": 0.8766846361185984,
+      "mentions": 854,
+      "metonymic": 111,
+      "final_test": true,
+      "ms_per_mention": 16159.06350611267,
+      "family_macro_f1": [
+        0.8899,
+        0.8068,
+        0.8385
+      ],
+      "families_split": 78,
+      "invalid_counted_literal": 16,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_final_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_final_seed456",
+        "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42"
+      ]
+    }
+  }
+}

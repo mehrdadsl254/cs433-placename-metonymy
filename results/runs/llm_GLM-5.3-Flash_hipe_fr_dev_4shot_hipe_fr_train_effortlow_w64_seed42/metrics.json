@@ -1,0 +1,55 @@
+{
+  "system": "llm-4-shot",
+  "mode": "written answer at temperature 0, parsed into literal / metonymic / invalid (invalid counts as wrong); P(metonymic) from the top log-probs at the answer's first word",
+  "load_seconds": 0.00032791891135275364,
+  "shots": [
+    "hipe2020-v2.1:fr:EXP-1948-12-13-a-i0153:690-691",
+    "hipe2020-v2.1:fr:GDL-1938-10-03-a-i0027:859-860",
+    "hipe2020-v2.1:fr:IMP-1928-02-20-a-i0091:697-701",
+    "hipe2020-v2.1:fr:EXP-1928-10-25-a-i0006:326-327"
+  ],
+  "demonstrations": {
+    "k": 4,
+    "metonymic": 2,
+    "languages": [
+      "fr"
+    ]
+  },
+  "context": "window, up to 64 tokens each side",
+  "prompt_md5": "98bbef7017ce203594645cd23df52c1b",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.689922480620155,
+      "precision_literal": 0.9799107142857143,
+      "recall_literal": 0.655223880597015,
+      "f1_literal": 0.7853309481216458,
+      "precision_metonymic": 0.29141104294478526,
+      "recall_metonymic": 0.9134615384615384,
+      "f1_metonymic": 0.4418604651162791,
+      "macro_f1": 0.6135957066189625,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "invalid": 0,
+      "cut_off": 0,
+      "with_probability": 774,
+      "mean_label_mass": 0.9869257709920266,
+      "predict_seconds": 200.965,
+      "ms_per_mention": 259.6447028423773,
+      "mean_prompt_tokens": 1042.2687338501291,
+      "total_prompt_tokens": 806716,
+      "total_completion_tokens": 3044,
+      "mean_reasoning_tokens": 0.09043927648578812,
+      "models_returned": [
+        "zai-org/GLM-5.3-Flash"
+      ]
+    }
+  },
+  "new_api_calls": 774,
+  "backend": "api",
+  "api_base": "https://inference.rcp.epfl.ch/v1",
+  "max_answer_tokens": 2048,
+  "extra_request_fields": {
+    "reasoning_effort": "low"
+  }
+}

@@ -1,0 +1,12 @@
+system,seeds,precision_met_fr,recall_met_fr,precision_met_de,recall_met_de,precision_met_mean,recall_met_mean,macro_f1_mean,run
+"Qwen3-8B prompted, guide, no examples",1,0.1503,0.6486,0.2511,0.9831,0.2007,0.8158,0.4187,llm_Qwen3-8B_hipe_L_dev_zeroshot_w64
+"Qwen3-8B prompted, GLM instruction, no examples",1,0.2429,0.3063,0.4717,0.4237,0.3573,0.365,0.6158,llm_Qwen3-8B_hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64
+"Qwen3-8B prompted, 16 similar",1,0.3707,0.3874,0.4818,0.4492,0.4263,0.4183,0.6554,llm_Qwen3-8B_hipe_L_dev_16shot_hipe_L_train_similar_w64
+Qwen3-8B LoRA,3,0.7397,0.6577,0.7804,0.7825,0.7601,0.7201,0.8452,llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64
+Qwen3-8B LoRA + English,3,0.7725,0.7538,0.8047,0.7994,0.7886,0.7766,0.8701,llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64
+mmBERT main,5,0.7806,0.6486,0.7739,0.7763,0.7772,0.7125,0.8459,encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64
+"GLM low, no examples",1,0.2857,0.5766,0.4783,0.6525,0.382,0.6146,0.6615,llm_GLM-5.3-Flash_hipe_L_dev_zeroshot_effortlow_w64
+"GLM full, no examples",1,0.4081,0.8198,0.6104,0.7966,0.5092,0.8082,0.7576,llm_GLM-5.3-Flash_hipe_L_dev_zeroshot_retry8192_w64
+"GLM full, narrow, no examples",1,0.6138,0.8018,0.7045,0.7881,0.6592,0.795,0.829,llm_GLM-5.3-Flash_hipe_L_dev_zeroshot_defnarrow_retry8192_w64
+"GLM full, narrow, 16 similar",1,0.6885,0.7568,0.7252,0.8051,0.7069,0.7809,0.8433,llm_GLM-5.3-Flash_hipe_L_dev_16shot_hipe_L_train_similar_defnarrow_retry8192_w64
+"DeepSeek, no examples",1,0.5025,0.9099,0.6415,0.8644,0.572,0.8872,0.8063,llm_DeepSeek-V4.1-Flash-1017_hipe_L_dev_zeroshot_retry8192_w64

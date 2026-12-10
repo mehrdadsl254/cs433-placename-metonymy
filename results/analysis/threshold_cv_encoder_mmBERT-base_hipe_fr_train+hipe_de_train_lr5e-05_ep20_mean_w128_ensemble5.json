@@ -1,0 +1,67 @@
+{
+  "run": "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w128_ensemble5",
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "folds": 5,
+  "documents": 76,
+  "fold_thresholds": [
+    0.6202615,
+    0.3880485,
+    0.4935665,
+    0.511334,
+    0.4935665
+  ],
+  "threshold_on_all_dev": 0.4935665,
+  "sets": {
+    "hipe_fr_dev": {
+      "at_0.5": {
+        "accuracy": 0.9470284237726099,
+        "precision_literal": 0.9673105497771174,
+        "recall_literal": 0.9716417910447761,
+        "f1_literal": 0.9694713328369323,
+        "precision_metonymic": 0.8118811881188119,
+        "recall_metonymic": 0.7884615384615384,
+        "f1_metonymic": 0.8,
+        "macro_f1": 0.8847356664184662
+      },
+      "cross_validated": {
+        "accuracy": 0.9354005167958657,
+        "precision_literal": 0.9613095238095238,
+        "recall_literal": 0.9641791044776119,
+        "f1_literal": 0.96274217585693,
+        "precision_metonymic": 0.7647058823529411,
+        "recall_metonymic": 0.75,
+        "f1_metonymic": 0.7572815533980582,
+        "macro_f1": 0.8600118646274941
+      }
+    },
+    "hipe_de_dev": {
+      "at_0.5": {
+        "accuracy": 0.9166666666666666,
+        "precision_literal": 0.94140625,
+        "recall_literal": 0.9620758483033932,
+        "f1_literal": 0.9516288252714709,
+        "precision_metonymic": 0.75,
+        "recall_metonymic": 0.6551724137931034,
+        "f1_metonymic": 0.6993865030674846,
+        "macro_f1": 0.8255076641694777
+      },
+      "cross_validated": {
+        "accuracy": 0.9064625850340136,
+        "precision_literal": 0.9321705426356589,
+        "recall_literal": 0.9600798403193613,
+        "f1_literal": 0.9459193706981318,
+        "precision_metonymic": 0.7222222222222222,
+        "recall_metonymic": 0.5977011494252874,
+        "f1_metonymic": 0.6540880503144655,
+        "macro_f1": 0.8000037105062987
+      }
+    }
+  },
+  "mean_macro_f1": {
+    "at_0.5": 0.8551216652939719,
+    "cross_validated": 0.8300077875668964
+  }
+}

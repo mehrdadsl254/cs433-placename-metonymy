@@ -1,0 +1,7 @@
+Instruction: Classify the marked place name as literal or metonymic.
+literal = the place itself as location or geographic entity: where events happen, datelines and newspaper section headers standing alone, places in or near which things occur, regions, borders, buildings, churches, possessors in genitives ("minister of X", "subjects of X", "vice-roy of X", "princes of a confederation"), names inside titles or place compounds, and personifications of the land ("an Europe being made").
+metonymic = the name stands for the polity, government, administration, army, team or organisation: a state acting, negotiating, borrowing, owning military preparations, its economic development or administration, a city's government handling its affairs, money received from a country, or a sports club bearing the city's name.
+Rules:
+- A dateline or section header is literal even if news about politics follows.
+- "X's" institutions, ministers, officials, armies are literal; the state directing or deciding is metonymic.
+- Abstract nouns of state activity (development, preparations, intentions, policy) are metonymic.

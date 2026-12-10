@@ -1,0 +1,15 @@
+# Python 3.12. Versions tested together on 18 Nov 2026 (80 tests pass on 29 Nov 2026).
+# The API backend of llm_classify.py uses only Python's standard library.
+# transformers 5.12.x as in the lab's impresso-ner-training: mmBERT models saved
+# with transformers 5 (e.g. the Impresso mmBERT) need it.
+# PyTorch is installed separately, with the build that fits the machine:
+#   Mac:         pip install torch==2.9.1
+#   lab server:  pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+# (server/setup_env.sh does this for the server.)
+transformers==5.12.1
+huggingface_hub==1.33.0
+tokenizers==0.22.1
+safetensors==0.7.0
+numpy==2.2.6
+scipy==1.16.3
+matplotlib==3.10.8

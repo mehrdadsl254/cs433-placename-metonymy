@@ -1,0 +1,65 @@
+{
+  "model": "jhu-clsp/mmBERT-base",
+  "tokenizer": null,
+  "train": [
+    "hipe_fr_train",
+    "hipe_de_train"
+  ],
+  "dev": [
+    "hipe_fr_dev",
+    "hipe_de_dev"
+  ],
+  "eval": [
+    "relocar_test",
+    "conll_test"
+  ],
+  "final_test": [],
+  "freeze_encoder": false,
+  "representation": "mean",
+  "max_words": 64,
+  "context": "window",
+  "max_length": 512,
+  "lr": 5e-05,
+  "schedule": "cosine",
+  "epochs": 20,
+  "patience": 6,
+  "batch_size": 32,
+  "eval_batch_size": 64,
+  "warmup": 0.1,
+  "weight_decay": 0.0,
+  "dropout": 0.1,
+  "class_weights": "none",
+  "seed": 42,
+  "max_train": null,
+  "device": "auto",
+  "no_fp16": false,
+  "attn": "sdpa",
+  "compile": false,
+  "data_dir": null,
+  "run_name": "encoder_mmBERT-base_hipe_only_eval_english_w64_seed42",
+  "output_dir": null,
+  "overwrite": false,
+  "save_model": false,
+  "dry_run": false,
+  "source_tag": false,
+  "init_from": null,
+  "predict_only": false,
+  "run_info": {
+    "time": "2026-12-01 14:06:17",
+    "python": "3.11.7",
+    "platform": "Linux-5.14.0-427.42.1.el9_4.x86_64-x86_64-with-glibc2.34",
+    "machine": "kl007",
+    "numpy": "2.2.6",
+    "torch": "2.9.1+cu126",
+    "transformers": "5.12.1",
+    "git_commit": "not a git repository"
+  },
+  "data_md5": {
+    "hipe_fr_train": "d2bc73e5bdb819fa6f7dd4f24164883f",
+    "hipe_de_train": "d9938bafea1b90643d25c625e2b93cc5",
+    "hipe_fr_dev": "085d866814efa9c5ec70178cfa0d14ba",
+    "hipe_de_dev": "5159207669893bef6db01c6ade18d2c8",
+    "relocar_test": "6a86f7620f4785bf4e4b28d57ced5823",
+    "conll_test": "0a996abdc97e931f0b777c61443ea6b2"
+  }
+}

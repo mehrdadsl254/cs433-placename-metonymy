@@ -1,0 +1,83 @@
+{
+  "system": "vote",
+  "families": [
+    [
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed42",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed123",
+      "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed456"
+    ],
+    [
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+      "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456"
+    ],
+    [
+      "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_seed42",
+      "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_seed42"
+    ]
+  ],
+  "train_seconds": 5935.2742495741695,
+  "device": "several devices",
+  "sets": {
+    "hipe_de_dev": {
+      "accuracy": 0.923469387755102,
+      "precision_literal": 0.9418604651162791,
+      "recall_literal": 0.9700598802395209,
+      "f1_literal": 0.9557522123893806,
+      "precision_metonymic": 0.7916666666666666,
+      "recall_metonymic": 0.6551724137931034,
+      "f1_metonymic": 0.7169811320754716,
+      "macro_f1": 0.8363666722324261,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "ms_per_mention": 15790.768305009447,
+      "family_macro_f1": [
+        0.821,
+        0.8199,
+        0.8011
+      ],
+      "families_split": 71,
+      "invalid_counted_literal": 15,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456",
+        "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_seed42"
+      ]
+    },
+    "hipe_fr_dev": {
+      "accuracy": 0.9444444444444444,
+      "precision_literal": 0.9658246656760773,
+      "recall_literal": 0.9701492537313433,
+      "f1_literal": 0.9679821295606851,
+      "precision_metonymic": 0.801980198019802,
+      "recall_metonymic": 0.7788461538461539,
+      "f1_metonymic": 0.7902439024390243,
+      "macro_f1": 0.8791130159998547,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "ms_per_mention": 11037.467198139355,
+      "family_macro_f1": [
+        0.8679,
+        0.8804,
+        0.8475
+      ],
+      "families_split": 63,
+      "invalid_counted_literal": 4,
+      "runs": [
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed42",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed123",
+        "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr2e-05_ep20_mean_w64_seed456",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed123",
+        "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed456",
+        "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_seed42"
+      ]
+    }
+  }
+}

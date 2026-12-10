@@ -1,0 +1,52 @@
+[
+ {
+  "label": "T1 Qwen8B zero-shot: thinking vs no thinking",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_think_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_think_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "T2 Qwen8B zero-shot thinking vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_think_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_think_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "T1 Qwen8B 16 similar: thinking vs no thinking",
+  "reference": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_think_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_think_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "T2 Qwen8B 16 similar thinking vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_think_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_think_w64_final_seed42"
+  ]
+ }
+]

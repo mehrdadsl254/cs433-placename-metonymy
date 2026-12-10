@@ -1,0 +1,7 @@
+train,model,settings,test,mentions,metonymic,macro_f1,macro_f1_low,macro_f1_high,f1_metonymic,accuracy
+-,always literal,,hipe_fr_dev,774,104,0.464,0.4448,0.4797,0.0,0.8656
+-,always literal,,hipe_fr_test,854,111,0.4652,0.4357,0.4853,0.0,0.87
+hipe_fr_train,name only,,hipe_fr_dev,774,104,0.5465,0.4841,0.6325,0.1739,0.8527
+hipe_fr_train,name only,,hipe_fr_test,854,111,0.4838,0.4523,0.5298,0.0462,0.8548
+hipe_fr_train,context words,lambda=0.0001,hipe_fr_dev,774,104,0.6758,0.6032,0.7349,0.4621,0.8165
+hipe_fr_train,context words,lambda=0.0001,hipe_fr_test,854,111,0.6685,0.6026,0.7193,0.4337,0.8349

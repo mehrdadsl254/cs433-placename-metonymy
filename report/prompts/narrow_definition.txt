@@ -1,0 +1,4 @@
+Instruction: Classify the marked place name as literal or metonymic.
+Definitions:
+literal = the place itself: a territory, town, street, building or facility, including where something is, happens, comes from or goes, and the country or town as a whole (its situation, landscape or borders), a nationality label, or a place inside a title;
+metonymic = the name stands for an organisation: mostly the state as a political, diplomatic or military actor (its government, administration, army or diplomats, for instance a country that decides, negotiates, signs, or is a party to a treaty or a war), or a sports team; or the name stands for another place, such as its station or airport.

@@ -1,0 +1,183 @@
+{
+  "system": "llm-lora",
+  "mode": "reason, then label: every '<reason>, so <label>' answer scored whole (one forward pass per reason, no generation); P(label) = sum over that label's reasons",
+  "best_epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.301316172820485,
+      "dev_macro_f1": 0.8273621928543212,
+      "train_seconds": 487.08205366693437,
+      "optimizer_steps": 302,
+      "seconds_per_step": 1.6128544823408424,
+      "dev_seconds": 429.9985051881522,
+      "skipped_steps": 5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5959004443422167,
+      "dev_macro_f1": 0.8515127607869709,
+      "train_seconds": 480.74176411982626,
+      "optimizer_steps": 302,
+      "seconds_per_step": 1.59186014609214,
+      "dev_seconds": 428.35838456172496,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 1826.338523211889,
+  "load_adapter": "results/runs/llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42/adapter.pt",
+  "trained_in": "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_reasons_w64_seed42",
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "layers": 144
+  },
+  "prompt_md5": "d50eb46b4d7552568fe11c424aa642ef",
+  "context": "window, up to 64 tokens each side",
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9431524547803618,
+      "precision_literal": 0.9643916913946587,
+      "recall_literal": 0.9701492537313433,
+      "f1_literal": 0.9672619047619048,
+      "precision_metonymic": 0.8,
+      "recall_metonymic": 0.7692307692307693,
+      "f1_metonymic": 0.7843137254901961,
+      "macro_f1": 0.8757878151260504,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 228.81011221394874,
+      "ms_per_mention": 295.6203000180216,
+      "mean_prompt_tokens": 342.75064599483204,
+      "total_prompt_tokens": 265289,
+      "mean_label_mass": 0.9975029596908066,
+      "min_label_mass": 0.6764033168999719,
+      "predicted_reasons": {
+        "place": 439,
+        "origin": 106,
+        "whole": 41,
+        "name": 81,
+        "state": 85,
+        "team": 22,
+        "organisation": 0,
+        "other_place": 0
+      }
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.9166666666666666,
+      "precision_literal": 0.9362934362934363,
+      "recall_literal": 0.9680638722554891,
+      "f1_literal": 0.9519136408243376,
+      "precision_metonymic": 0.7714285714285715,
+      "recall_metonymic": 0.6206896551724138,
+      "f1_metonymic": 0.6878980891719746,
+      "macro_f1": 0.8199058649981561,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 193.39775662007742,
+      "ms_per_mention": 328.90774935387316,
+      "mean_prompt_tokens": 379.3061224489796,
+      "total_prompt_tokens": 223032,
+      "mean_label_mass": 0.9978534456043174,
+      "min_label_mass": 0.8303165928008706,
+      "predicted_reasons": {
+        "place": 380,
+        "origin": 32,
+        "whole": 45,
+        "name": 57,
+        "state": 73,
+        "team": 0,
+        "organisation": 1,
+        "other_place": 0
+      }
+    },
+    "hipe_fr_test": {
+      "accuracy": 0.9250585480093677,
+      "precision_literal": 0.9461235216819974,
+      "recall_literal": 0.9690444145356663,
+      "f1_literal": 0.9574468085106383,
+      "precision_metonymic": 0.7526881720430108,
+      "recall_metonymic": 0.6306306306306306,
+      "f1_metonymic": 0.6862745098039216,
+      "macro_f1": 0.8218606591572799,
+      "mentions": 854,
+      "metonymic": 111,
+      "final_test": true,
+      "predict_seconds": 253.64189645298757,
+      "ms_per_mention": 297.00456259132034,
+      "mean_prompt_tokens": 345.1885245901639,
+      "total_prompt_tokens": 294791,
+      "mean_label_mass": 0.9987771362006304,
+      "min_label_mass": 0.9785627032820798,
+      "predicted_reasons": {
+        "place": 534,
+        "origin": 75,
+        "whole": 23,
+        "name": 113,
+        "state": 106,
+        "team": 2,
+        "organisation": 1,
+        "other_place": 0
+      }
+    },
+    "hipe_de_test": {
+      "accuracy": 0.907563025210084,
+      "precision_literal": 0.9470338983050848,
+      "recall_literal": 0.9371069182389937,
+      "f1_literal": 0.9420442571127503,
+      "precision_metonymic": 0.7560975609756098,
+      "recall_metonymic": 0.788135593220339,
+      "f1_metonymic": 0.7717842323651453,
+      "macro_f1": 0.8569142447389477,
+      "mentions": 595,
+      "metonymic": 118,
+      "final_test": true,
+      "predict_seconds": 196.09661316103302,
+      "ms_per_mention": 329.57413976644204,
+      "mean_prompt_tokens": 379.0201680672269,
+      "total_prompt_tokens": 225517,
+      "mean_label_mass": 0.9984584845548599,
+      "min_label_mass": 0.9427267622377813,
+      "predicted_reasons": {
+        "place": 355,
+        "origin": 21,
+        "whole": 23,
+        "name": 70,
+        "state": 126,
+        "team": 0,
+        "organisation": 0,
+        "other_place": 0
+      }
+    }
+  },
+  "backend": "hf",
+  "dtype": "float16",
+  "parameters": {
+    "total": 8206070784,
+    "trainable": 15335424
+  },
+  "chat_template": true,
+  "model_commit": "b968826d9c46dd6066d109eabc6255188de91218",
+  "reasons": [
+    "the place itself, so literal",
+    "origin or destination, so literal",
+    "the country or town as a whole, so literal",
+    "part of a name, title or dateline, so literal",
+    "the state or government acting, so metonymic",
+    "a sports team, so metonymic",
+    "another organisation, so metonymic",
+    "another place, such as its station, so metonymic"
+  ],
+  "peak_memory_mb": 16061.89013671875,
+  "device": "NVIDIA L40S",
+  "fp16": true
+}

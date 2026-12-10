@@ -1,0 +1,9 @@
+Instruction: Classify the marked place name as literal or metonymic.
+Definitions:
+literal = the place itself (territory, town, street, building, facility);
+metonymic = the name stands for something associated with it, including political occurrences (a country or city acting as a government or administration), teams, or another location such as its station.
+Reasons for literal: the place itself; origin or destination; the country or town as a whole; part of a name, title or dateline.
+Reasons for metonymic: the state or government acting; a sports team; another organisation; another place, such as its station.
+
+Context: <passage: up to 64 tokens on each side of the [TARGET]name[/TARGET], within its article>
+Answer with one reason from the list and its label, as: <reason>, so <label>.

@@ -1,0 +1,247 @@
+[
+ {
+  "label": "B1 LoRA 8B + English data vs LoRA 8B main",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B1 LoRA 8B + collection line vs LoRA 8B + English data",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B1 LoRA 8B all layers vs LoRA 8B main",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_16shot_hipe_de_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_16shot_hipe_fr_train_similar_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w128",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w128_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w128_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_16shot_hipe_de_train_similar_w128_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_16shot_hipe_fr_train_similar_w128_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w32",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w32_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w32_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_16shot_hipe_de_train_similar_w32_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_16shot_hipe_fr_train_similar_w32_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_16shot_hipe_L_train_similar_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_16shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_16shot_hipe_fr_train_similar_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_4shot_hipe_L_train_similar_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_4shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_4shot_hipe_fr_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_4shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_4shot_hipe_fr_train_similar_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_8shot_hipe_L_train_similar_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_8shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_8shot_hipe_fr_train_similar_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_8shot_hipe_de_train_similar_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_8shot_hipe_fr_train_similar_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_zeroshot_w128",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w128_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w128_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_zeroshot_w128_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_zeroshot_w128_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_zeroshot_w32",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w32_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w32_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_zeroshot_w32_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_zeroshot_w32_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: hipe_L_dev_zeroshot_w64",
+  "reference": [
+   "llm_Qwen3-8B_hipe_de_dev_zeroshot_w64_final_seed42",
+   "llm_Qwen3-8B_hipe_fr_dev_zeroshot_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_hipe_de_dev_zeroshot_w64_final_seed42",
+   "llm_Qwen3-14B_hipe_fr_dev_zeroshot_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B2 14B vs 8B: lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "B3 GLM full vs low thinking: zeroshot",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_effortlow_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_effortlow_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_retry8192_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B3 GLM full vs low thinking: zeroshot_defnarrow",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_defnarrow_effortlow_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_defnarrow_effortlow_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_zeroshot_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_zeroshot_defnarrow_retry8192_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B3 GLM full vs low thinking: 16shot_hipe_L_train_similar",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_effortlow_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_effortlow_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_final_seed42"
+  ]
+ },
+ {
+  "label": "B3 GLM full vs low thinking: 16shot_hipe_L_train_similar_defnarrow",
+  "reference": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_effortlow_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_effortlow_w64_final_seed42"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_final_seed42",
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_final_seed42"
+  ]
+ }
+]

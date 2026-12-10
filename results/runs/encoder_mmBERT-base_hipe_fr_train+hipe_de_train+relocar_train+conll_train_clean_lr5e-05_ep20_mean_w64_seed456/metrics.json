@@ -1,0 +1,129 @@
+{
+  "system": "encoder-finetuned",
+  "representation": "mean",
+  "context": "window, up to 64 tokens each side",
+  "source_tag": false,
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.27407305307776914,
+      "dev_macro_f1": 0.8023336816440265,
+      "train_seconds": 37.73922386998311,
+      "skipped_steps": 3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.14920781348834783,
+      "dev_macro_f1": 0.8217318422925899,
+      "train_seconds": 37.572736121714115,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.09764139613023065,
+      "dev_macro_f1": 0.8341249543295579,
+      "train_seconds": 37.563868020195514,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05410143032144206,
+      "dev_macro_f1": 0.8271127366609294,
+      "train_seconds": 37.63901826320216,
+      "skipped_steps": 1
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.038719631616891716,
+      "dev_macro_f1": 0.795999302515861,
+      "train_seconds": 37.69488912913948,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0276138871511228,
+      "dev_macro_f1": 0.8163818853082503,
+      "train_seconds": 37.55197929404676,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.019978713803315076,
+      "dev_macro_f1": 0.8260075167226144,
+      "train_seconds": 37.56247941497713,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.013537997495381355,
+      "dev_macro_f1": 0.8218379139095252,
+      "train_seconds": 37.6502637937665,
+      "skipped_steps": 0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.011201830543787325,
+      "dev_macro_f1": 0.818045259892515,
+      "train_seconds": 37.530061673838645,
+      "skipped_steps": 0
+    }
+  ],
+  "train_seconds": 347.86192090576515,
+  "sets": {
+    "hipe_fr_dev": {
+      "accuracy": 0.9366925064599483,
+      "precision_literal": 0.96274217585693,
+      "recall_literal": 0.9641791044776119,
+      "f1_literal": 0.9634601043997018,
+      "precision_metonymic": 0.7669902912621359,
+      "recall_metonymic": 0.7596153846153846,
+      "f1_metonymic": 0.7632850241545893,
+      "macro_f1": 0.8633725642771455,
+      "mentions": 774,
+      "metonymic": 104,
+      "final_test": false,
+      "predict_seconds": 0.5216005020774901,
+      "ms_per_mention": 0.6739024574644574
+    },
+    "hipe_de_dev": {
+      "accuracy": 0.8996598639455783,
+      "precision_literal": 0.9384920634920635,
+      "recall_literal": 0.9441117764471058,
+      "f1_literal": 0.9412935323383085,
+      "precision_metonymic": 0.6666666666666666,
+      "recall_metonymic": 0.6436781609195402,
+      "f1_metonymic": 0.6549707602339181,
+      "macro_f1": 0.7981321462861133,
+      "mentions": 588,
+      "metonymic": 87,
+      "final_test": false,
+      "predict_seconds": 0.4699732610024512,
+      "ms_per_mention": 0.7992742534055293
+    }
+  },
+  "peak_memory_mb": 10664.23486328125,
+  "device": "NVIDIA L40S",
+  "fp16": true,
+  "parameters": {
+    "total": 306941186,
+    "trainable": 306941186
+  },
+  "tokens": {
+    "train": {
+      "mean": 91.37893036952597,
+      "max": 292,
+      "context_cut": 0
+    },
+    "hipe_fr_dev": {
+      "mean": 150.37209302325581,
+      "max": 203,
+      "context_cut": 0
+    },
+    "hipe_de_dev": {
+      "mean": 170.83503401360545,
+      "max": 245,
+      "context_cut": 0
+    }
+  }
+}

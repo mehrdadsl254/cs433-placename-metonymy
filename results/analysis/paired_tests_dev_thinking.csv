@@ -1,0 +1,7 @@
+run,set,run_macro_f1,reference_macro_f1,difference,low,high,share_run_better,interval_excludes_zero,invalid,runs,reference_seeds
+"Qwen3-8B thinking vs no thinking, zero-shot w64 (dev)",hipe_fr_dev,0.6551,0.4391,0.216,0.1495,0.2872,1.0,True,0,1,1
+"Qwen3-8B thinking vs no thinking, zero-shot w64 (dev)",hipe_de_dev,0.6675,0.4582,0.2093,0.1311,0.2655,1.0,True,0,1,1
+"Qwen3-8B thinking vs no thinking, zero-shot w64 (dev)",mean of hipe_fr_dev and hipe_de_dev,0.6613,0.4486,0.2127,0.1577,0.2595,1.0,True,0,1,1
+"Qwen3-8B thinking vs no thinking, 16 similar w64 (dev)",hipe_fr_dev,0.7087,0.6731,0.0356,-0.0135,0.0836,0.919,False,0,1,1
+"Qwen3-8B thinking vs no thinking, 16 similar w64 (dev)",hipe_de_dev,0.7245,0.6936,0.0308,-0.0166,0.1565,0.887,False,0,1,1
+"Qwen3-8B thinking vs no thinking, 16 similar w64 (dev)",mean of hipe_fr_dev and hipe_de_dev,0.7166,0.6834,0.0332,0.0001,0.1023,0.975,True,0,1,1

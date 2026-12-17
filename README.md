@@ -49,38 +49,36 @@ All 62 systems, with paired bootstrap intervals against mmBERT, are in
 Data, notes, logs and API keys are kept out of Git (`.gitignore`); the data
 section below says how to get the data.
 
-## History
+## Additional tools and analyses
 
-- **Added 25 Nov:** `llm_classify.py --backend api`, for a model behind an
-  OpenAI-compatible API (GLM-5.3-Flash on EPFL's RCP). Tested against a fake
-  service and on made-up passages; not run on HIPE yet.
-- **Added 29 Nov** (unit-tested on made-up data; nothing trained with it yet;
-  the ensemble and the cross-validated threshold were run on the saved dev
-  predictions, in `results/runs/*_ensemble5/` and `results/analysis/`):
-  training mmBERT with the English benchmarks next to HIPE (`--source-tag`,
-  two stages with `--init-from`), predicting from saved weights
-  (`--predict-only`, `--load-adapter`), LoRA with both dev sets and a pinned
-  model commit (`--revision`), a seed ensemble and a cross-validated threshold
-  (`analyze_runs.py`). Commands: `RUNS.md`, step 8b.
-- **Added 26 Nov:** three opt-in options for `llm_classify.py --backend api`.
-  `--retry-cut-off` asks again, with more room, any answer that was cut off.
-  `--definition narrow` and `--base-rate-from` are prompt ablations. The
-  shared prompt is unchanged (see RUNS.md step 3b).
-- **Added 16 Dec:** the new test set built by Group 3 (Impresso articles outside HIPE, annotated by
-  the three groups): `scripts/prepare_impresso.py` converts it (the data stays out of Git),
-  the systems were fixed before any score (`results/analysis/impresso_pairs.json`), and
-  `scripts/impresso_results.py` scores them. Commands: `RUNS.md`, step 11.
-- **Added 16 Dec:** the effect of English data inside each family (each system with
-  ReLocaR and CoNLL against its own model without them), on test and dev:
-  `results/analysis/english_pairs.json` and `paired_tests_{test,dev}_english.csv`.
-  Analysis only, after the freeze; commands: `RUNS.md`, end of step 8b.
-- **Added 8 Dec:** `analyze_runs.py vote`, a majority vote of three systems
-  (mmBERT, LoRA Qwen3-8B "reason, then label", GLM; each family's seeds
+- **API models:** `llm_classify.py --backend api` runs a model behind an
+  OpenAI-compatible API (e.g. GLM-5.3-Flash on EPFL's RCP). Three opt-in
+  options: `--retry-cut-off` asks again, with more room, any answer that was
+  cut off; `--definition narrow` and `--base-rate-from` are prompt ablations.
+  The shared prompt is unchanged (see RUNS.md step 3b).
+- **English data and saved models:** training mmBERT with the English
+  benchmarks next to HIPE (`--source-tag`, two stages with `--init-from`),
+  predicting from saved weights (`--predict-only`, `--load-adapter`), LoRA
+  with both dev sets and a pinned model commit (`--revision`), a seed
+  ensemble and a cross-validated threshold (`analyze_runs.py`, run on the
+  saved dev predictions: `results/runs/*_ensemble5/` and `results/analysis/`).
+  Commands: `RUNS.md`, step 8b.
+- **A vote of three systems:** `analyze_runs.py vote`, a majority vote of
+  mmBERT, LoRA Qwen3-8B "reason, then label" and GLM (each family's seeds
   averaged), fixed on dev, then scored once on test after the freeze (report
   only): `results/analysis/paired_tests_dev_vote.csv` and
   `paired_tests_test_vote.csv`. Commands: `RUNS.md`, end of step 8b.
+- **English data inside each family:** each system with ReLocaR and CoNLL
+  against its own model without them, on test and dev:
+  `results/analysis/english_pairs.json` and `paired_tests_{test,dev}_english.csv`.
+  Analysis only, after the freeze; commands: `RUNS.md`, end of step 8b.
+- **The new test set built by Group 3** (Impresso articles outside HIPE,
+  annotated by the three groups): `scripts/prepare_impresso.py` converts it
+  (the data stays out of Git), the systems were fixed before any score
+  (`results/analysis/impresso_pairs.json`), and `scripts/impresso_results.py`
+  scores them. Commands: `RUNS.md`, step 11.
 
-## First results on dev (24 Nov)
+## Early results on dev
 
 Macro-F1 on HIPE-2020 dev. Fine-tuned rows: mean ± standard deviation over
 5 seeds (42, 123, 456, 789, 2025). The per-seed scores are in
@@ -321,7 +319,7 @@ Outputs:
   800 other test sentences for comparison.
 - `results/baselines_summary.png`: both results in one figure.
 
-First results (12 Nov 2026, context-words baseline):
+First results (context-words baseline):
 
 - **Best in-domain score:** CoNLL to CoNLL, macro-F1 0.81.
 - **HIPE English dev:** every model is at or below "always literal" (0.44 to

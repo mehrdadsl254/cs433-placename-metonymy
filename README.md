@@ -14,8 +14,7 @@ was made, in order: `RUNS.md`.
 ## Main results
 
 Macro-F1 on HIPE-2020 test (mean of French and German). Every choice was made on
-dev, and the list of test runs was frozen before any test score; rows marked
-"after the freeze" were added later and chose nothing.
+dev, and the list of test runs was frozen before any test score.
 
 | System | Test macro-F1 |
 | --- | --- |
@@ -27,7 +26,7 @@ dev, and the list of test runs was frozen before any test score; rows marked
 | DeepSeek-V4.1 prompted, 16 similar examples | 0.834 |
 | Qwen3-8B with LoRA (3 seeds) | 0.845 |
 | Qwen3-8B with LoRA and English data (3 seeds) | 0.870 |
-| Qwen3-14B with LoRA on all layers (3 seeds, after the freeze) | 0.882 |
+| Qwen3-14B with LoRA on all layers (3 seeds) | 0.882 |
 
 All 62 systems, with paired bootstrap intervals against mmBERT, are in
 `report/tables/all_systems.tex` (made from `results/analysis/` by

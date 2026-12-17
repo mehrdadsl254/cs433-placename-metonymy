@@ -475,6 +475,75 @@ Copy the results to the Mac:
 rsync -av USER@kuma.hpc.epfl.ch:~/project2/results/ LOCAL/results/
 ```
 
+## 11. The new test set built by Group 3 (16 Dec, after the freeze)
+
+The three groups annotated place names in Impresso newspapers that are not in HIPE; Group 3
+split them, and `impresso_test` is the test set shared by all groups (lab guide, section 4.2):
+199 French (41 metonymic, 37 documents), 67 German (17, 13 documents) and 129 English (8, 28
+documents) mentions. Final evaluation only: never training, examples or any choice. The files
+stay out of GitHub (`data/`, and the per-mention predictions, are in `.gitignore`).
+
+Convert the lab's "processed" folder (Mac, seconds):
+```bash
+python scripts/prepare_impresso.py --source data/new_annotations/raw/processed
+```
+
+**Systems, fixed on 16 Dec before any score on this set.** Same settings and seeds as on
+the HIPE test; nothing is chosen on this set.
+- Before the freeze: always literal, name only and context words + LR (French, German);
+  mmBERT w64 (5 seeds, trained again); mmBERT with ReLocaR+CoNLL first (3 seeds, trained
+  again from the saved first stage); LoRA Qwen3-8B and LoRA Qwen3-8B + ReLocaR+CoNLL (3 seeds
+  each, saved adapters); GLM-5.3 full reasoning, narrow definition, 16 similar examples, and
+  DeepSeek-V4.1, 16 similar examples (French, German).
+- After the freeze (marked in the report): LoRA Qwen3-14B, Qwen3-14B + ReLocaR+CoNLL and
+  Qwen3-14B on all layers (3 seeds each, saved adapters).
+- Report per language: macro-F1, metonymic precision and recall with the class counts, and
+  paired intervals against mmBERT. English only for the fine-tuned models (one model for all
+  languages), as an extra: it has 8 metonymic mentions.
+
+Copy the code and the new files (Mac):
+```bash
+rsync -a --exclude __pycache__ scripts tests server manifests requirements.txt USER@kuma.hpc.epfl.ch:project2/
+rsync -a data/processed/impresso_*_test.jsonl USER@kuma.hpc.epfl.ch:project2/data/processed/
+rsync -a --exclude __pycache__ scripts server USER@dhlabsrv1.epfl.ch:~/project2/
+rsync -a data/processed/impresso_*_test.jsonl USER@dhlabsrv1.epfl.ch:~/project2/data/processed/
+```
+
+Kuma, four jobs (one GPU each). Qwen3-14B is cached in `/scratch/$USER/hf` (too big for
+/home), so its job points there; the first try, without it, stopped at the start. mmBERT is trained again (no weights were saved), and also
+labels the HIPE test again, to check that it matches the frozen runs:
+```bash
+bash server/kuma_run.sh impresso_mmbert --time 1:30:00 bash -c 'set -e; for seed in 42 123 456 789 2025; do python scripts/train_encoder.py --train hipe_fr_train hipe_de_train --dev hipe_fr_dev hipe_de_dev --final-test hipe_fr_test hipe_de_test impresso_fr_test impresso_de_test impresso_en_test --seed $seed --run-name encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed$seed; done'
+bash server/kuma_run.sh impresso_mmbert_english --time 1:30:00 bash -c 'set -e; for seed in 42 123 456; do python scripts/train_encoder.py --init-from results/runs/encoder_mmBERT-base_relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_seed$seed --train hipe_fr_train hipe_de_train --dev hipe_fr_dev hipe_de_dev --final-test hipe_fr_test hipe_de_test impresso_fr_test impresso_de_test impresso_en_test --seed $seed --run-name encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed$seed; done'
+bash server/kuma_run.sh impresso_lora8b --time 3:00:00 bash -c 'set -e; for base in llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64 llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64; do for seed in 42 123 456; do python scripts/train_llm_lora.py --model Qwen/Qwen3-8B --revision b968826d9c46dd6066d109eabc6255188de91218 --load-adapter results/runs/${base}_seed$seed --dev hipe_fr_dev hipe_de_dev --final-test impresso_fr_test impresso_de_test impresso_en_test --run-name ${base}_impresso_seed$seed; done; done'
+bash server/kuma_run.sh impresso_lora14b --time 4:00:00 bash -c 'export HF_HUB_CACHE=/scratch/$USER/hf; set -e; for base in llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64 llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64; do for seed in 42 123 456; do python scripts/train_llm_lora.py --model Qwen/Qwen3-14B --revision 40c069824f4251a91eefaf281ebe4c544efd3e18 --load-adapter results/runs/${base}_seed$seed --dev hipe_fr_dev hipe_de_dev --final-test impresso_fr_test impresso_de_test impresso_en_test --run-name ${base}_impresso_seed$seed; done; done; base=llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64; for seed in 42 123 456; do python scripts/train_llm_lora.py --model Qwen/Qwen3-14B --revision 40c069824f4251a91eefaf281ebe4c544efd3e18 --targets q_proj k_proj v_proj o_proj gate_proj up_proj down_proj --load-adapter results/runs/${base}_seed$seed --dev hipe_fr_dev hipe_de_dev --final-test impresso_fr_test impresso_de_test impresso_en_test --run-name ${base}_impresso_seed$seed; done'
+```
+
+The lab server, the two API models (CPU only). Each run first gets a copy of its frozen run's
+answer cache, so the dev answers are read back, not asked again; only the new mentions call
+the API (check `new_api_calls` in the log):
+```bash
+for language in fr de; do for base in llm_GLM-5.3-Flash_hipe_${language}_dev_16shot_hipe_${language}_train_similar_defnarrow_retry8192_w64 llm_DeepSeek-V4.1-Flash-1017_hipe_${language}_dev_16shot_hipe_${language}_train_similar_retry8192_w64; do cp logs/api_cache/${base}_final_seed42.jsonl logs/api_cache/${base}_impresso_seed42.jsonl; done; done
+bash server/run.sh impresso_api bash -c 'set -e; for language in fr de; do python scripts/llm_classify.py --backend api --model zai-org/GLM-5.3-Flash --dev hipe_${language}_dev --train hipe_${language}_train --shots 16 --shot-selection similar --definition narrow --retry-cut-off 8192 --final-test impresso_${language}_test --run-name llm_GLM-5.3-Flash_hipe_${language}_dev_16shot_hipe_${language}_train_similar_defnarrow_retry8192_w64_impresso_seed42; python scripts/llm_classify.py --backend api --model deepseek-ai/DeepSeek-V4.1-Flash-1017 --dev hipe_${language}_dev --train hipe_${language}_train --shots 16 --shot-selection similar --retry-cut-off 8192 --final-test impresso_${language}_test --run-name llm_DeepSeek-V4.1-Flash-1017_hipe_${language}_dev_16shot_hipe_${language}_train_similar_retry8192_w64_impresso_seed42; done'
+```
+
+The baselines (Mac, seconds; a separate folder, so the frozen HIPE files stay as they are):
+```bash
+for language in fr de; do python scripts/baselines.py --hipe $language --final-test --extra-test impresso_${language}_test --output-dir results/impresso_test; done
+```
+
+Score (Mac, CPU, seconds), with the comparisons fixed before any score in
+`results/analysis/impresso_pairs.json` (each system against mmBERT; English data inside each family):
+```bash
+python scripts/paired_tests.py --pairs results/analysis/impresso_pairs.json --sets impresso_fr_test impresso_de_test impresso_en_test --mean-sets impresso_fr_test impresso_de_test --output results/analysis/paired_tests_impresso.csv
+```
+
+Copy back only the new runs (Mac):
+```bash
+rsync -av "USER@kuma.hpc.epfl.ch:project2/results/runs/*_impresso_seed*" results/runs/
+rsync -av "USER@dhlabsrv1.epfl.ch:~/project2/results/runs/*_impresso_seed*" results/runs/
+```
+
 ## What each run writes
 
 `results/runs/<run name>/`:
@@ -485,6 +554,14 @@ rsync -av USER@kuma.hpc.epfl.ch:~/project2/results/ LOCAL/results/
   `mean_label_mass`.
 - `predictions_<set>.jsonl`: one line per mention, keyed by the mention ID,
   with `prob_metonymic` (and, for the LLM, both log-likelihoods).
+
+English data inside each family (16 Dec, analysis after the freeze; CPU, seconds): each system
+trained with ReLocaR and CoNLL against its own model without them, as listed in
+`results/analysis/english_pairs.json`:
+
+```bash
+for split in test dev; do python scripts/paired_tests.py --pairs results/analysis/english_pairs.json --sets hipe_fr_$split hipe_de_$split --mean-sets hipe_fr_$split hipe_de_$split --output results/analysis/paired_tests_${split}_english.csv; done
+```
 
 No model weights are saved unless `--save-model` (mmBERT, 1.2 GB) or
 `--save-adapter` (LoRA) is given. Saved weights are what `--init-from`,

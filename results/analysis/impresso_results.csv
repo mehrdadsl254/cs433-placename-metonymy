@@ -1,0 +1,32 @@
+system,set,seeds,macro_f1,precision_metonymic,recall_metonymic
+Always literal,impresso_fr_test,1,0.4426,0.0,0.0
+Name only,impresso_fr_test,1,0.5262,0.5714,0.0976
+Context words + LR,impresso_fr_test,1,0.756,0.6571,0.561
+Always literal,impresso_de_test,1,0.4274,0.0,0.0
+Name only,impresso_de_test,1,0.6955,0.8571,0.3529
+Context words + LR,impresso_de_test,1,0.7486,0.6111,0.6471
+mmBERT,impresso_fr_test,5,0.9276,0.896,0.878
+mmBERT,impresso_de_test,5,0.8959,0.9196,0.7765
+mmBERT,impresso_en_test,5,0.7427,0.95,0.35
+mmBERT + English first,impresso_fr_test,3,0.864,0.7284,0.878
+mmBERT + English first,impresso_de_test,3,0.8759,0.9524,0.7059
+mmBERT + English first,impresso_en_test,3,0.7227,0.8056,0.3333
+LoRA Qwen3-8B,impresso_fr_test,3,0.9367,0.9388,0.8618
+LoRA Qwen3-8B,impresso_de_test,3,0.8811,1.0,0.6863
+LoRA Qwen3-8B,impresso_en_test,3,0.6273,1.0,0.1667
+LoRA Qwen3-8B + English,impresso_fr_test,3,0.9455,0.881,0.9512
+LoRA Qwen3-8B + English,impresso_de_test,3,0.9154,0.9762,0.7843
+LoRA Qwen3-8B + English,impresso_en_test,3,0.7045,0.9167,0.2917
+"GLM-5.3 full, narrow, 16 similar",impresso_fr_test,1,0.8897,0.76,0.9268
+"GLM-5.3 full, narrow, 16 similar",impresso_de_test,1,0.9551,0.9412,0.9412
+"DeepSeek-V4.1, 16 similar",impresso_fr_test,1,0.8569,0.6786,0.9268
+"DeepSeek-V4.1, 16 similar",impresso_de_test,1,0.9807,0.9444,1.0
+LoRA Qwen3-14B (after the freeze),impresso_fr_test,3,0.9117,0.9332,0.7967
+LoRA Qwen3-14B (after the freeze),impresso_de_test,3,0.8804,0.9762,0.7059
+LoRA Qwen3-14B (after the freeze),impresso_en_test,3,0.5971,1.0,0.125
+LoRA Qwen3-14B + English (after the freeze),impresso_fr_test,3,0.9452,0.9722,0.8618
+LoRA Qwen3-14B + English (after the freeze),impresso_de_test,3,0.9245,0.9344,0.8431
+LoRA Qwen3-14B + English (after the freeze),impresso_en_test,3,0.7493,0.9333,0.375
+"LoRA Qwen3-14B, all layers (after the freeze)",impresso_fr_test,3,0.9483,0.9337,0.9024
+"LoRA Qwen3-14B, all layers (after the freeze)",impresso_de_test,3,0.9443,1.0,0.8431
+"LoRA Qwen3-14B, all layers (after the freeze)",impresso_en_test,3,0.7128,1.0,0.2917

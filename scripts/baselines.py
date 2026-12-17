@@ -278,13 +278,15 @@ def print_rows(rows):
         print(f"{train_name:14s} {model_name:15s} " + "  ".join(cells))
 
 
-def run_hipe(language, final_test=False, data_dir=None, output_dir=None):
-    """HIPE: train on the training split, choose on dev, score dev (and test)."""
+def run_hipe(language, final_test=False, data_dir=None, output_dir=None, extra_test=()):
+    """HIPE: train on the training split, choose on dev, score dev (and test, and the extra test sets)."""
     train = load_examples(f"hipe_{language}_train", data_dir)
     dev = load_examples(f"hipe_{language}_dev", data_dir)
     sets = {f"hipe_{language}_dev": dev}
     if final_test:
         sets[f"hipe_{language}_test"] = load_examples(f"hipe_{language}_test", data_dir)
+    for set_name in extra_test:  # e.g. impresso_fr_test, the new test set built by Group 3
+        sets[set_name] = load_examples(set_name, data_dir)
     name = f"hipe_{language}_train"
     print(f"Training set {name}: {len(train)} mentions")
     name_model = train_name_only(train)
@@ -306,11 +308,12 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--hipe", choices=["fr", "de"], help="HIPE language (default: English benchmarks)")
     parser.add_argument("--final-test", action="store_true", help="HIPE: also score the test set (final only)")
+    parser.add_argument("--extra-test", nargs="*", default=[], help="HIPE: more test sets to score (final only)")
     parser.add_argument("--data-dir", help="default: data/processed")
     parser.add_argument("--output-dir", help="default: results")
     args = parser.parse_args(argv)
     if args.hipe:
-        return run_hipe(args.hipe, args.final_test, args.data_dir, args.output_dir)
+        return run_hipe(args.hipe, args.final_test, args.data_dir, args.output_dir, args.extra_test)
     return run_english(args.data_dir, args.output_dir)
 
 

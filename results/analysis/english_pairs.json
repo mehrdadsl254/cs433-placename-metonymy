@@ -1,0 +1,114 @@
+[
+ {
+  "label": "mmBERT: ReLocaR+CoNLL first, then HIPE",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_final_seed456"
+  ]
+ },
+ {
+  "label": "mmBERT: HIPE+ReLocaR+CoNLL, mixed",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "mmBERT: HIPE+ReLocaR+CoNLL, tagged",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_tag_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_tag_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_tag_final_seed456"
+  ]
+ },
+ {
+  "label": "mmBERT: HIPE+ReLocaR+CoNLL, per-dataset heads",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_final_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_heads_final_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_heads_final_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_lr5e-05_ep20_mean_w64_heads_final_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-8B: + ReLocaR+CoNLL",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-8B: + ReLocaR+CoNLL + collection line",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL",
+  "reference": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_final_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL + collection line",
+  "reference": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_final_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_coll_w64_final_seed456"
+  ]
+ }
+]

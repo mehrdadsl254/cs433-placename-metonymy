@@ -66,6 +66,14 @@ section below says how to get the data.
   `--retry-cut-off` asks again, with more room, any answer that was cut off.
   `--definition narrow` and `--base-rate-from` are prompt ablations. The
   shared prompt is unchanged (see RUNS.md step 3b).
+- **Added 16 Dec:** the new test set built by Group 3 (Impresso articles outside HIPE, annotated by
+  the three groups): `scripts/prepare_impresso.py` converts it (the data stays out of Git),
+  the systems were fixed before any score (`results/analysis/impresso_pairs.json`), and
+  `scripts/impresso_results.py` scores them. Commands: `RUNS.md`, step 11.
+- **Added 16 Dec:** the effect of English data inside each family (each system with
+  ReLocaR and CoNLL against its own model without them), on test and dev:
+  `results/analysis/english_pairs.json` and `paired_tests_{test,dev}_english.csv`.
+  Analysis only, after the freeze; commands: `RUNS.md`, end of step 8b.
 - **Added 8 Dec:** `analyze_runs.py vote`, a majority vote of three systems
   (mmBERT, LoRA Qwen3-8B "reason, then label", GLM; each family's seeds
   averaged), fixed on dev, then scored once on test after the freeze (report
@@ -175,21 +183,20 @@ weights stay out of Git too.
 
 ## Report
 
-The report is in `report/` (IEEE template). Its figures and the table of all
-systems are made from the saved results in `results/`; no model is run.
-`report/report_acl.tex` is the same report in the ACL template (with `acl.sty`
-and `acl_natbib.bst` from github.com/acl-org/acl-style-files), shortened so its
-main text also fits in 4 pages (the training settings are in an appendix). It
-shares the figures, tables and references, so keep the two `.tex` files in step.
-Both also read the same appendix sections in `report/appendix/` (paired bootstrap
-test, prompts, hardware) and the prompts in `report/prompts/`, which
+The report is `report/report_acl.tex` (ACL template, with `acl.sty` and
+`acl_natbib.bst` from github.com/acl-org/acl-style-files); its main text fits in
+4 pages. The figures and tables are made from the saved results in
+`results/`; no model is run. The appendix sections are in `report/appendix/`
+(paired bootstrap test, prompts, hardware, the new test set built by Group 3) and the
+prompts in `report/prompts/`, which
 `make_prompts.py` writes from the scripts' own strings (with placeholders for passages).
 
 ```bash
 python3 report/make_figures.py   # report/figures/path.pdf, precision_recall.pdf
 python3 report/make_tables.py    # report/tables/all_systems.tex
+python3 scripts/impresso_results.py  # report/tables/impresso.tex (needs the new test set, not in Git)
 python3 report/make_prompts.py   # report/prompts/*.txt (needs numpy and scipy)
-cd report && latexmk -pdf report.tex   # or report_acl.tex
+cd report && latexmk -pdf report_acl.tex
 ```
 
 Every run folder in `results/runs/` holds its `config.json`, data checksums,

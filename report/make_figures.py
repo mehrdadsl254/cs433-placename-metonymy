@@ -18,7 +18,8 @@ OUT = ROOT / "report" / "figures"
 BLUE, ORANGE, GRAY = "#2a6ebb", "#d9822b", "#8a8f98"
 
 plt.rcParams.update({"font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8, "font.family": "serif",
-                     "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42})
+                     "axes.spines.top": False, "axes.spines.right": False, "pdf.fonttype": 42,
+                     "font.serif": ["Times New Roman", "Times", "Nimbus Roman", "DejaVu Serif"]})  # the paper's font
 
 
 def test_table():
@@ -48,27 +49,35 @@ def path_figure(table):
         ("Qwen3-8B, 0 examples", float(table[q + "hipe_L_dev_zeroshot_w64"]["test_mean"]), ORANGE),
         ("0 ex., GLM instruction", float(table[q + "hipe_L_dev_zeroshot_inst-GLM-5.3-Flash_Qwen3-8B_seed42_w64"]["test_mean"]), ORANGE),
         ("16 similar examples", float(table[q + "hipe_L_dev_16shot_hipe_L_train_similar_w64"]["test_mean"]), ORANGE),
-        ("16 ex. + thinking†", thinking("16", "macro_f1"), ORANGE),
+        ("16 ex. + reasoning", thinking("16", "macro_f1"), ORANGE),
         ("GLM-5.3 API, 16 ex.", float(table["llm_GLM-5.3-Flash_hipe_L_dev_16shot_hipe_L_train_similar_defnarrow_retry8192_w64"]["test_mean"]), ORANGE),
         ("Qwen3-8B LoRA", float(table[lora + "_w64"]["test_mean"]), BLUE),
         ("LoRA + English data", float(table[lora + "+relocar_train+conll_train_clean_w64"]["test_mean"]), BLUE),
         ("mmBERT (5 seeds)", float(table["encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64"]["test_mean"]), BLUE),
     ]
-    fig, ax = plt.subplots(figsize=(3.45, 2.55))
+    # Dots, not bars: the axis does not start at 0, and a bar's length would then exaggerate gaps.
+    fig, ax = plt.subplots(figsize=(3.03, 1.7))
     labels, values, colours = zip(*rows)
-    y = range(len(rows))[::-1]
-    ax.barh(list(y), values, color=colours, height=0.62)
+    y = list(range(len(rows)))[::-1]
+    for yi in y:
+        ax.axhline(yi, color="#ececec", lw=0.5, zorder=0)
+    ax.axvline(values[-1], color=BLUE, lw=0.7, ls="--", zorder=1)
+    ax.scatter(values, y, s=26, c=colours, edgecolor="white", linewidth=0.6, zorder=3)
     for yi, value in zip(y, values):
-        ax.text(value + 0.008, yi, f"{value:.3f}", va="center", fontsize=7)
-    ax.set_yticks(list(y))
-    ax.set_yticklabels(labels)
-    ax.axvline(values[-1], color=BLUE, lw=0.7, ls="--", zorder=0)
-    ax.set_xlim(0.3, 1.0)
+        ax.text(value + 0.014, yi, f"{value:.3f}", va="center", fontsize=6.5)
+    ax.set_yticks(y)
+    ax.set_yticklabels(labels, fontsize=7)
+    ax.set_xlim(0.35, 1.0)
+    ax.set_ylim(-0.6, len(rows) - 0.4)
     ax.set_xticks([0.4, 0.6, 0.8, 1.0])
-    ax.set_xlabel("Test macro-F1, mean of FR and DE")
-    ax.set_title("From prompting to fine-tuning")
+    ax.tick_params(axis="x", labelsize=7)
+    ax.set_xlabel("Test macro-F1, mean of FR and DE", fontsize=7)
     ax.tick_params(axis="y", length=0)
-    fig.subplots_adjust(left=0.41, right=0.94, top=0.91, bottom=0.17)
+    ax.spines["left"].set_visible(False)
+    for colour, name in ((GRAY, "baseline"), (ORANGE, "prompted"), (BLUE, "fine-tuned")):
+        ax.scatter([], [], s=20, color=colour, label=name)
+    ax.legend(loc="lower left", frameon=False, fontsize=6.5, handletextpad=0.1, borderaxespad=0.2, labelspacing=0.25)
+    fig.subplots_adjust(left=0.33, right=0.97, top=0.99, bottom=0.2)
     fig.savefig(OUT / "path.pdf")
 
 
@@ -86,22 +95,21 @@ def precision_recall_figure():
         ("GLM, narrow, 16 ex.", "GLM full, narrow, 16 similar", ORANGE, (5, -1)),
         ("DeepSeek", "DeepSeek, no examples", ORANGE, (4, -3)),
     ]
-    fig, ax = plt.subplots(figsize=(3.45, 2.45))
+    fig, ax = plt.subplots(figsize=(3.03, 2.0))
     for label, name, colour, offset in points:
         p, r = float(rows[name]["precision_met_mean"]), float(rows[name]["recall_met_mean"])
         ax.scatter(r, p, s=22, color=colour, edgecolor="white", linewidth=0.6, zorder=3)
         ax.annotate(label, (r, p), textcoords="offset points", xytext=offset, fontsize=6.5)
     p, r = thinking("16", "precision_metonymic"), thinking("16", "recall_metonymic")
     ax.scatter(r, p, s=22, color=ORANGE, marker="^", edgecolor="white", linewidth=0.6, zorder=3)
-    ax.annotate("Qwen3-8B, 16 ex., thinking†", (r, p), textcoords="offset points", xytext=(4, -3), fontsize=6.5)
+    ax.annotate("Qwen3-8B, 16 ex., reasoning", (r, p), textcoords="offset points", xytext=(4, -3), fontsize=6.5)
     ax.scatter([], [], color=BLUE, s=22, label="fine-tuned")
     ax.scatter([], [], color=ORANGE, s=22, label="prompted")
     ax.legend(loc="lower left", frameon=False, fontsize=7)
     ax.set_xlim(0.35, 0.95)
     ax.set_ylim(0.1, 0.9)
-    ax.set_xlabel("Recall of the metonymic class")
-    ax.set_ylabel("Precision of the metonymic class")
-    ax.set_title("Prompted LLMs over-predict metonymy (test)")
+    ax.set_xlabel("Recall, metonymic class")
+    ax.set_ylabel("Precision, metonymic class")
     ax.grid(color="#e5e5e5", lw=0.5)
     fig.tight_layout(pad=0.3)
     fig.savefig(OUT / "precision_recall.pdf", bbox_inches="tight", pad_inches=0.02)

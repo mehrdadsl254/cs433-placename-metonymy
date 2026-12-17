@@ -3,7 +3,7 @@
 
 All prompts are in English, whatever the language of the passage, and each is sent as one user message. Angle brackets stand for what is filled in for each mention: a passage is the mention's context (by default up to 64 tokens on each side, within its article) with the name marked as \texttt{[TARGET]}\ldots\texttt{[/TARGET]}. The files are made from the code's own strings by \texttt{report/make\_prompts.py}.
 
-\textbf{Prompted LLMs and LoRA.} The shared prompt with $k$ similar examples ($k=0$ leaves out the examples, and LoRA always uses $k=0$):
+\textbf{Prompted LLMs and LoRA.} Similar examples are the training passages of the same language whose TF-IDF vectors over lower-case words (fitted on training text only) have the highest cosine with the input's; the most similar comes last, next to the question. The shared prompt with $k$ similar examples ($k=0$ leaves out the examples, and the LoRA models always use $k=0$):
 \lstinputlisting{prompts/llm_prompt.txt}
 Qwen3 gets this message in its chat template with thinking off (on in the reasoning mode), and we score the two labels as the start of its reply (after its reasoning, in the reasoning mode). The API models get the same message and write a reply at temperature 0; the label is the reply's first word (an ``Answer:'' prefix, quotes and markdown are skipped), and any other reply is unusable.
 
@@ -18,7 +18,7 @@ Qwen3 gets this message in its chat template with thinking off (on in the reason
 
 \textbf{Collection line.} The LoRA variant with a collection line adds a second line to the shared prompt, such as \texttt{Collection: HIPE-2020, French historical newspapers.} The other collections are \texttt{HIPE-2020, German historical newspapers}, \texttt{ReLocaR, English Wikipedia} and \texttt{CoNLL-2003, English news}.
 
-\textbf{Reason, then label\pf.} The prompt of the reason model:
+\textbf{Reason, then label.} The prompt of the reason model:
 \lstinputlisting{prompts/reason_prompt.txt}
 The 8 answers scored after it; the first 4 add up to $P(\text{literal})$, the last 4 to $P(\text{metonymic})$:
 \lstinputlisting{prompts/reason_answers.txt}
@@ -29,7 +29,7 @@ The control has the same first block, but the question and the two answers of th
 For a metonymic mention, the four options are:
 \lstinputlisting{prompts/gold_reason_metonymic_options.txt}
 
-\textbf{Label check.} The message given to Astra 6.2 (in ChatGPT) with the 69 dev passages (Appendix~\ref{app:labels}), in parts; its rules summarise how the training data is labelled, and each item adds two neutral readings that we wrote by hand:
+\textbf{Label check.} The message given to Astra 6.2 (OpenAI) with the 69 dev passages (Appendix~\ref{app:labels}), in parts; its rules summarise how the training data is labelled, and each item adds two neutral readings that we wrote by hand:
 \lstinputlisting{prompts/label_check.txt}
 In the debate rounds, a new chat got the same rules, then this note, and for each item the passage and the two readers' views (label, rule and reason) in random order:
 \lstinputlisting{prompts/label_check_debate_note.txt}

@@ -1,0 +1,25 @@
+run,set,run_macro_f1,reference_macro_f1,difference,low,high,share_run_better,interval_excludes_zero,invalid,runs,reference_seeds
+"mmBERT: ReLocaR+CoNLL first, then HIPE",hipe_fr_test,0.8783,0.8337,0.0445,-0.0136,0.0897,0.84,False,0,3,5
+"mmBERT: ReLocaR+CoNLL first, then HIPE",hipe_de_test,0.8636,0.858,0.0056,-0.0059,0.0217,0.831,False,0,3,5
+"mmBERT: ReLocaR+CoNLL first, then HIPE",mean of hipe_fr_test and hipe_de_test,0.871,0.8458,0.0251,-0.0054,0.0498,0.906,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, mixed",hipe_fr_test,0.8765,0.8337,0.0427,-0.0021,0.0761,0.961,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, mixed",hipe_de_test,0.8588,0.858,0.0008,-0.0414,0.0258,0.548,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, mixed",mean of hipe_fr_test and hipe_de_test,0.8677,0.8458,0.0218,-0.0115,0.0434,0.893,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, tagged",hipe_fr_test,0.863,0.8337,0.0293,-0.0196,0.0608,0.767,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, tagged",hipe_de_test,0.8624,0.858,0.0044,-0.0158,0.0197,0.71,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, tagged",mean of hipe_fr_test and hipe_de_test,0.8627,0.8458,0.0168,-0.0105,0.0348,0.812,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, per-dataset heads",hipe_fr_test,0.8341,0.8337,0.0004,-0.0135,0.0173,0.498,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, per-dataset heads",hipe_de_test,0.8647,0.858,0.0067,-0.0304,0.0338,0.661,False,0,3,5
+"mmBERT: HIPE+ReLocaR+CoNLL, per-dataset heads",mean of hipe_fr_test and hipe_de_test,0.8494,0.8458,0.0036,-0.0162,0.0186,0.642,False,0,3,5
+LoRA Qwen3-8B: + ReLocaR+CoNLL,hipe_fr_test,0.8639,0.8267,0.0372,-0.0024,0.0625,0.966,False,0,3,3
+LoRA Qwen3-8B: + ReLocaR+CoNLL,hipe_de_test,0.8764,0.8636,0.0128,-0.007,0.0312,0.907,False,0,3,3
+LoRA Qwen3-8B: + ReLocaR+CoNLL,mean of hipe_fr_test and hipe_de_test,0.8701,0.8452,0.025,0.0024,0.041,0.985,True,0,3,3
+LoRA Qwen3-8B: + ReLocaR+CoNLL + collection line,hipe_fr_test,0.8674,0.8267,0.0407,0.0013,0.0666,0.978,True,0,3,3
+LoRA Qwen3-8B: + ReLocaR+CoNLL + collection line,hipe_de_test,0.8752,0.8636,0.0116,-0.001,0.0251,0.968,False,0,3,3
+LoRA Qwen3-8B: + ReLocaR+CoNLL + collection line,mean of hipe_fr_test and hipe_de_test,0.8713,0.8452,0.0261,0.0042,0.0405,0.99,True,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL,hipe_fr_test,0.8631,0.8559,0.0072,-0.0052,0.0309,0.851,False,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL,hipe_de_test,0.8844,0.8659,0.0185,0.0004,0.0426,0.977,True,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL,mean of hipe_fr_test and hipe_de_test,0.8738,0.8609,0.0129,0.0016,0.029,0.988,True,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL + collection line,hipe_fr_test,0.8601,0.8559,0.0043,-0.0092,0.0144,0.763,False,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL + collection line,hipe_de_test,0.8851,0.8659,0.0192,-0.01,0.043,0.927,False,0,3,3
+LoRA Qwen3-14B (after the freeze): + ReLocaR+CoNLL + collection line,mean of hipe_fr_test and hipe_de_test,0.8726,0.8609,0.0117,-0.004,0.0241,0.941,False,0,3,3

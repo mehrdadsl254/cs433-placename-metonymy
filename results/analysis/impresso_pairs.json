@@ -1,0 +1,161 @@
+[
+ {
+  "label": "mmBERT + English first vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-8B vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-8B + English vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "GLM-5.3 full, narrow, 16 similar vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_GLM-5.3-Flash_hipe_fr_dev_16shot_hipe_fr_train_similar_defnarrow_retry8192_w64_impresso_seed42",
+   "llm_GLM-5.3-Flash_hipe_de_dev_16shot_hipe_de_train_similar_defnarrow_retry8192_w64_impresso_seed42"
+  ]
+ },
+ {
+  "label": "DeepSeek-V4.1, 16 similar vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_DeepSeek-V4.1-Flash-1017_hipe_fr_dev_16shot_hipe_fr_train_similar_retry8192_w64_impresso_seed42",
+   "llm_DeepSeek-V4.1-Flash-1017_hipe_de_dev_16shot_hipe_de_train_similar_retry8192_w64_impresso_seed42"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-14B (after the freeze) vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-14B + English (after the freeze) vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "LoRA Qwen3-14B, all layers (after the freeze) vs mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_impresso_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_impresso_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep4_hipe_fr_train+hipe_de_train_q+k+v+o+gate+up+down_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "English inside mmBERT",
+  "reference": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed456",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed789",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_impresso_seed2025"
+  ],
+  "runs": [
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed42",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed123",
+   "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64_init-relocar_train+conll_train_clean_impresso_seed456"
+  ]
+ },
+ {
+  "label": "English inside LoRA Qwen3-8B",
+  "reference": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed42",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed123",
+   "llm_Qwen3-8B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed456"
+  ]
+ },
+ {
+  "label": "English inside LoRA Qwen3-14B (after the freeze)",
+  "reference": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train_w64_impresso_seed456"
+  ],
+  "runs": [
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed42",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed123",
+   "llm_Qwen3-14B_lora_r16_lr0.0001_ep2_hipe_fr_train+hipe_de_train+relocar_train+conll_train_clean_w64_impresso_seed456"
+  ]
+ }
+]

@@ -25,3 +25,6 @@ report/*.fdb_latexmk
 report/*.fls
 report/*.log
 report/*.out
+
+# The lab's new shared test set: per-mention files hold its gold labels (lab guide: no annotated data on GitHub)
+results/runs/*/predictions_impresso_*.jsonl

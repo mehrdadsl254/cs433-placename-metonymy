@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parents[1]
 ANALYSIS = ROOT / "results" / "analysis"
 OUT = ROOT / "report" / "tables"
 MMBERT = "encoder_mmBERT-base_hipe_fr_train+hipe_de_train_lr5e-05_ep20_mean_w64"
-POST_FREEZE = ("14B", "thinking", "reason, then label")
 
 
 def read(name):
@@ -85,9 +84,6 @@ def main():
         system = row["system"].replace("&", r"\&").replace("_", r"\_")
         if row["seeds"] not in ("1", ""):
             system += f" ({row['seeds']} seeds)"
-        post = row["size"] == "14B" or any(word in row["system"] for word in POST_FREEZE[1:])
-        if post:
-            system += r"$^\dagger$"
         if row["key"] == MMBERT:
             difference = "reference"
         elif row["key"] in found:

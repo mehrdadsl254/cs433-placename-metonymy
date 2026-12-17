@@ -1,0 +1,10 @@
+train,model,settings,test,mentions,metonymic,macro_f1,macro_f1_low,macro_f1_high,f1_metonymic,accuracy
+-,always literal,,hipe_de_dev,588,87,0.4601,0.4246,0.4858,0.0,0.852
+-,always literal,,hipe_de_test,595,118,0.445,0.4069,0.4767,0.0,0.8017
+-,always literal,,impresso_de_test,67,17,0.4274,0.3688,0.4787,0.0,0.7463
+hipe_de_train,name only,,hipe_de_dev,588,87,0.5885,0.5082,0.6576,0.2623,0.8469
+hipe_de_train,name only,,hipe_de_test,595,118,0.6921,0.5677,0.7862,0.4845,0.8319
+hipe_de_train,name only,,impresso_de_test,67,17,0.6955,0.4827,0.7747,0.5,0.8209
+hipe_de_train,context words,lambda=0.0001,hipe_de_dev,588,87,0.6952,0.5533,0.7667,0.495,0.8265
+hipe_de_train,context words,lambda=0.0001,hipe_de_test,595,118,0.6592,0.5573,0.7313,0.4622,0.7731
+hipe_de_train,context words,lambda=0.0001,impresso_de_test,67,17,0.7486,0.6695,0.8174,0.6286,0.806

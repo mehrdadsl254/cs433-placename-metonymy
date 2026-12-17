@@ -1,0 +1,21 @@
+% Shared by report.tex and report_acl.tex. Numbers from scripts/impresso_results.py and
+% results/analysis/paired_tests_impresso.csv (RUNS.md step 11).
+\section{A new test set: Impresso articles outside HIPE}\label{app:impresso}
+
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccccc}
+\toprule
+System & FR & DE & EN & Mean & vs mmBERT \\
+\midrule
+\csname @@input\endcsname tables/impresso.tex % primitive input: \input in a tabular breaks \bottomrule
+\bottomrule
+\end{tabular}
+\caption{The new test set built by Group~3: macro-F1 (metonymic precision/recall), each the mean over seeds, the mean of French and German, and the paired difference of that mean to fine-tuned mmBERT [95\% interval]; $^*$: interval excludes 0. Prompted models and baselines are per language, so they have no English column.}\label{tab:impresso}
+\end{table*}
+
+Group~3, another student team on this project, built this test set from Impresso newspaper articles that are not in HIPE; members of the other two groups, ourselves included, helped annotate it. Its test part is shared by all three groups. It holds 199 French (41 metonymic, 37 articles), 67 German (17, 13 articles) and 129 English (8, 28 articles) mentions from 1798 to 2000; 158 of the 266 French and German mentions come from newspapers that HIPE does not include. About three quarters of them were retrieved as similar to HIPE's metonymic mentions and the rest at random; the similar part holds 55 of the 58 French and German metonymic mentions (62 of 66 with English), so this is a targeted set, not a sample of the newspapers. The passages come pre-cut (49--160 words); 11 French mentions (2 articles) share a 10-word sequence with HIPE training text, none with HIPE dev or test. New labels do not rule out that the LLMs saw these texts in pretraining. The systems are those of the HIPE test, chosen before any score on this set. The LoRA and prompted models are the same (their dev scores are unchanged); mmBERT was trained again with the same settings, data and seeds, as its weights had not been kept: on the HIPE test, single seeds differ from the original by up to about 0.04 in one language, and the five-seed mean is 0.841 instead of 0.846. With 13 German articles, the intervals are wide and small gaps do not rank systems.
+
+\textbf{Results.} Most systems score higher here than on the HIPE test (Table~\ref{tab:impresso}): the retrained mmBERT reaches 0.912 against 0.841, and context words with logistic regression 0.752 against 0.664, so the set is easier. No system differs clearly from mmBERT on the mean of French and German ($-$0.042 to +0.035, all intervals include zero), and the prompted GLM-5.3 and DeepSeek-V4.1 are as close to it as on HIPE (+0.011 and +0.007). The two error profiles of Section~\ref{sec:errors} hold in French: the prompted models have a higher recall and a lower precision (0.93 and 0.68--0.76, against 0.88 and 0.90 for mmBERT), and the LoRA models keep a high precision (0.88--1.00 in all three languages). English data helps both LoRA models, clearly for Qwen3-14B (+0.039 [+0.011, +0.097]; Qwen3-8B: +0.022 [$-$0.038, +0.099]), but not mmBERT ($-$0.042 [$-$0.098, +0.004]). On the English mentions, recall is low (0.12--0.38), and English training data raises it for both LoRA models (Qwen3-8B from 0.17 to 0.29, Qwen3-14B from 0.12 to 0.38). With 17 metonymic German and 8 metonymic English mentions, a single error moves those scores by several hundredths, so small gaps there rank nothing.
